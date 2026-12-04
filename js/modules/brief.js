@@ -1,6 +1,6 @@
 import { Store } from '../core/store.js';
 import { escapeHTML } from '../core/security.js';
-import { recordWordReview, getWordRecord } from '../engines/memory-srs.js?v=35';
+import { recordWordReview, getWordRecord } from '../engines/memory-srs.js?v=36';
 
 const CONTEXTUAL_STORIES = [
   {
@@ -176,6 +176,28 @@ function svgIcon(name) {
   return icons[name] || '';
 }
 
+function getShuffledQuizQuestion(storyId, qIdx, qObj) {
+  const opts = Array.isArray(qObj.options) ? qObj.options : [];
+  const indexed = opts.map((text, origIdx) => ({ text, origIdx }));
+  const seedStr = `${storyId}:${qIdx}:${qObj.q || ''}`;
+  let hash = 2166136261;
+  for (let i = 0; i < seedStr.length; i++) {
+    hash ^= seedStr.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  const arr = [...indexed];
+  for (let i = arr.length - 1; i > 0; i--) {
+    hash = (Math.imul(hash ^ (hash >>> 15), 2246822507) + 1013904223) >>> 0;
+    const j = hash % (i + 1);
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  const correctDisplayIdx = arr.findIndex((item) => item.origIdx === qObj.answerIndex);
+  return {
+    options: arr.map((item) => item.text),
+    answerIndex: correctDisplayIdx >= 0 ? correctDisplayIdx : 0
+  };
+}
+
 export function renderBrief(containerEl) {
   const root =
     (containerEl && containerEl.nodeType === 1 ? containerEl : null) ||
@@ -306,23 +328,29 @@ export function renderBrief(containerEl) {
         </div>
 
         ${story.questions
-          .map(
-            (qObj, qIdx) => `
+          .map((qObj, qIdx) => {
+            const shuffled = getShuffledQuizQuestion(story.id, qIdx, qObj);
+            const letters = ['A', 'B', 'C', 'D'];
+            return `
             <div style="margin-bottom:14px;">
               <div style="font-size:13.5px;font-weight:700;margin-bottom:4px;">${qIdx + 1}. ${escapeHTML(qObj.q)}</div>
-              ${qObj.options
+              ${shuffled.options
                 .map((opt, optIdx) => {
                   const picked = userAns[qIdx] === optIdx;
                   let cls = 'brf-quiz-opt';
                   if (feedback) {
-                    if (optIdx === qObj.answerIndex) cls += ' correct';
+                    if (optIdx === shuffled.answerIndex) cls += ' correct';
                     else if (picked) cls += ' wrong';
                   } else if (picked) {
                     cls += ' selected';
                   }
-                  return `<button type="button" class="${cls}" data-brf-q="${qIdx}" data-brf-opt="${optIdx}">${escapeHTML(opt)}</button>`;
+                  return `<button type="button" class="${cls}" data-brf-q="${qIdx}" data-brf-opt="${optIdx}"><strong>${letters[optIdx] || ''}.</strong> ${escapeHTML(opt)}</button>`;
                 })
                 .join('')}
+            </div>
+          `;
+          })
+          .join('')}
             </div>
           `
           )
@@ -430,7 +458,8 @@ function bindBriefEvents(root) {
       const ans = brfState.answers[story.id] || {};
       let correctCount = 0;
       story.questions.forEach((qObj, idx) => {
-        if (ans[idx] === qObj.answerIndex) correctCount += 1;
+        const shuffled = getShuffledQuizQuestion(story.id, idx, qObj);
+        if (ans[idx] === shuffled.answerIndex) correctCount += 1;
       });
       const total = story.questions.length;
       const scorePercent = Math.round((correctCount / total) * 100);

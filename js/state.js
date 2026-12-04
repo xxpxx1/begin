@@ -1,4 +1,4 @@
-import { Store, getLocalDateKey } from './core/store.js?v=35';
+import { Store, getLocalDateKey } from './core/store.js?v=36';
 
 function buildCompatState() {
   const s = Store.getState();

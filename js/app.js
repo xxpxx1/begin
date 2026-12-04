@@ -1,10 +1,10 @@
 import { escapeHTML } from './core/security.js';
-import { store } from './state.js?v=35';
-import { initSpeak, speakText, stopSpeech, playTone, startRecognition, evaluateSpeech, getEnglishVoices, formatAccentTag } from './modules/speak.js?v=35';
-import { initPathModule } from './modules/path.js?v=35';
-import { initBriefModule } from './modules/brief.js?v=35';
-import { initLexiconModule } from './modules/lexicon.js?v=35';
-import { renderToday } from './modules/today.js?v=35';
+import { store } from './state.js?v=36';
+import { initSpeak, speakText, stopSpeech, playTone, startRecognition, evaluateSpeech, getEnglishVoices, formatAccentTag } from './modules/speak.js?v=36';
+import { initPathModule } from './modules/path.js?v=36';
+import { initBriefModule } from './modules/brief.js?v=36';
+import { initLexiconModule } from './modules/lexicon.js?v=36';
+import { renderToday } from './modules/today.js?v=36';
 
 let toastTimer = null;
 let isLandingMode = true;
@@ -70,8 +70,11 @@ function setAppMode(openApp, targetTab = 'today') {
     if (meta) meta.setAttribute('content', isDark ? '#071326' : '#E2DBD0');
   };
   syncLandingTheme();
-  new MutationObserver(syncLandingTheme).observe(document.documentElement, { attributes: true });
-  new MutationObserver(syncLandingTheme).observe(document.body, { attributes: true });
+  if (!window.__beginThemeObserverAttached) {
+    window.__beginThemeObserverAttached = true;
+    new MutationObserver(syncLandingTheme).observe(document.documentElement, { attributes: true });
+    new MutationObserver(syncLandingTheme).observe(document.body, { attributes: true });
+  }
 
 
   document.querySelectorAll('.tab-view').forEach((v) => {
@@ -263,7 +266,7 @@ function initSpeakStudio(scenariosData) {
 
 async function bootstrap() {
   document.documentElement.setAttribute('data-theme', store.state.theme);
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js?v=35').catch(() => {});
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js?v=36').catch(() => {});
   if ('speechSynthesis' in window) window.speechSynthesis.onvoiceschanged = () => getEnglishVoices();
 
   let landingSlangPool = [
@@ -315,10 +318,10 @@ async function bootstrap() {
   });
 
   const [levelsData, briefsData, scenariosData, dictData] = await Promise.all([
-    fetch('./data/levels.json?v=35').then((r) => r.json()),
-    fetch('./data/briefs.json?v=35').then((r) => r.json()),
-    fetch('./data/scenarios.json?v=35').then((r) => r.json()),
-    fetch('./data/dictionary.json?v=35').then((r) => r.json())
+    fetch('./data/levels.json?v=36').then((r) => r.json()),
+    fetch('./data/briefs.json?v=36').then((r) => r.json()),
+    fetch('./data/scenarios.json?v=36').then((r) => r.json()),
+    fetch('./data/dictionary.json?v=36').then((r) => r.json())
   ]);
   initPathModule(levelsData, notifyIsland, openSheet, closeSheet);
   initBriefModule(briefsData, notifyIsland, openSheet);

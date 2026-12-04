@@ -11,12 +11,12 @@ import {
   savePersonalExample,
   evaluateRecallAnswer,
   normalizeWordKey
-} from '../engines/memory-srs.js?v=35';
+} from '../engines/memory-srs.js?v=36';
 import {
   analyzeVocabularyState,
   buildSmartWordQueue,
   buildRecallOptions
-} from '../engines/smart-engine.js?v=35';
+} from '../engines/smart-engine.js?v=36';
 
 let externalDictData = null;
 
@@ -68,6 +68,9 @@ export function getAllVocabularyPool() {
     seen.add(k);
     unique.push(w);
   }
+  unique.sort((a, b) =>
+    a.word.replace(/^[^a-z0-9]+/i, '').localeCompare(b.word.replace(/^[^a-z0-9]+/i, ''), 'en', { sensitivity: 'base' })
+  );
   return unique;
 }
 
@@ -129,6 +132,10 @@ const uiState = {
   bankFilter: 'all',
   bankLevelFilter: 'ALL',
   bankSearch: '',
+  bankLetter: 'ALL',
+  bankLimit: 120,
+  personalDrafts: {},
+  personalSavedWordKey: null,
   editingWordKey: null
 };
 
@@ -181,6 +188,10 @@ function renderBankResultsHTML(allWords) {
       ) {
         return false;
       }
+      if (uiState.bankLetter && uiState.bankLetter !== 'ALL') {
+        const firstChar = w.word.replace(/^[^a-z0-9]+/i, '').charAt(0).toUpperCase();
+        if (firstChar !== uiState.bankLetter) return false;
+      }
       if (uiState.bankLevelFilter !== 'ALL') {
         if (uiState.bankLevelFilter === 'SLANG') {
           if (!String(w.category || '').toLowerCase().includes('slang')) return false;
@@ -197,11 +208,11 @@ function renderBankResultsHTML(allWords) {
 
   if (filtered.length === 0) {
     return `<div class="mem-card" style="text-align:center;color:var(--text-secondary,#64748B);font-size:13.5px;">
-      Tidak ada kosakata yang cocok dengan pencarian "${escapeHTML(uiState.bankSearch)}".
+      Tidak ada kosakata yang cocok dengan filter saat ini.
     </div>`;
   }
 
-  const shown = filtered.slice(0, 80);
+  const shown = filtered.slice(0, uiState.bankLimit);
   const countBanner = `<div style="font-size:12px;font-weight:700;color:var(--text-secondary,#64748B);padding:0 2px;">
     Menampilkan ${shown.length} dari ${filtered.length} kosakata
   </div>`;
@@ -256,7 +267,12 @@ function renderBankResultsHTML(allWords) {
           </div>
         `;
       })
-      .join('')
+      .join('') +
+    (filtered.length > shown.length
+      ? `<button type="button" class="mem-btn mem-btn-ghost" style="width:100%;margin-top:4px;" data-mem-action="load-more-bank">
+          Muat Lebih Banyak (${shown.length} / ${filtered.length} kata A–Z)
+        </button>`
+      : '')
   );
 }
 
@@ -278,7 +294,7 @@ export function renderLexicon(containerEl) {
   const currentRec = currentItem ? getWordRecord(currentItem) : null;
   const masteryMeta = currentRec ? getMasteryMeta(currentRec) : null;
 
-  const deckFilterChips = ['ALL', 'A1', 'A2', 'B1', 'B2', 'SLANG']
+  const deckFilterChips = ['ALL', 'A1', 'A2', 'B1', 'B2', 'C1', 'SLANG']
     .map(
       (tag) =>
         `<button type="button" class="mem-filter-chip ${uiState.deckFilter === tag ? 'active' : ''}" data-mem-deck="${tag}">${tag === 'ALL' ? `Semua (${allWords.length})` : tag}</button>`
@@ -380,8 +396,17 @@ export function renderLexicon(containerEl) {
                 </div>
 
                 <div class="mem-personal-box">
-                  <div style="font-size:11.5px;font-weight:700;color:var(--text-secondary,#64748B);margin-bottom:6px;">
-                    CONTOH KALIMAT PERSONALMU
+                  <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:6px;">
+                    <span style="font-size:11.5px;font-weight:700;color:var(--text-secondary,#64748B);">
+                      CONTOH KALIMAT PERSONALMU
+                    </span>
+                    ${
+                      uiState.personalSavedWordKey === normalizeWordKey(currentItem.word)
+                        ? `<span style="font-size:11.5px;font-weight:800;color:#059669;">✓ Tersimpan di Peta Memori</span>`
+                        : currentRec.personalExample
+                        ? `<span style="font-size:11px;font-weight:700;color:var(--ios-blue,#1A6DFF);">Tersimpan</span>`
+                        : ''
+                    }
                   </div>
                   <div style="display:flex;gap:6px;">
                     <input
@@ -389,12 +414,19 @@ export function renderLexicon(containerEl) {
                       id="memPersonalInput"
                       class="mem-input"
                       placeholder="Tulis kalimatmu sendiri memakai kata ini..."
-                      value="${escapeHTML(currentRec.personalExample || '')}"
+                      value="${escapeHTML(uiState.personalDrafts[normalizeWordKey(currentItem.word)] ?? currentRec.personalExample ?? '')}"
                     />
                     <button type="button" class="mem-btn mem-btn-primary" data-mem-action="save-personal">
                       Simpan
                     </button>
                   </div>
+                  ${
+                    currentRec.personalExample
+                      ? `<div style="margin-top:8px;padding:8px 10px;border-radius:10px;background:rgba(5,150,105,0.1);font-size:12.5px;color:var(--text-primary,#0F172A);">
+                          <strong>Kalimat tersimpan:</strong> "${escapeHTML(currentRec.personalExample)}"
+                        </div>`
+                      : ''
+                  }
                 </div>
 
                 <div style="font-size:12px;font-weight:700;color:var(--text-secondary,#64748B);margin-top:14px;">
@@ -543,10 +575,18 @@ export function renderLexicon(containerEl) {
         <button type="button" class="mem-filter-chip ${uiState.bankFilter === 'personal' ? 'active' : ''}" data-mem-filter="personal">Kalimat Personal (${personalCount})</button>
       </div>
       <div class="mem-filter-row" style="margin-top:-4px;">
-        ${['ALL', 'A1', 'A2', 'B1', 'B2', 'SLANG']
+        ${['ALL', 'A1', 'A2', 'B1', 'B2', 'C1', 'SLANG']
           .map(
             (lvl) =>
               `<button type="button" class="mem-filter-chip ${uiState.bankLevelFilter === lvl ? 'active' : ''}" data-mem-bank-lvl="${lvl}">${lvl === 'ALL' ? 'Semua Level' : lvl}</button>`
+          )
+          .join('')}
+      </div>
+      <div class="mem-filter-row" style="margin-top:-4px;">
+        ${['ALL', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')]
+          .map(
+            (ltr) =>
+              `<button type="button" class="mem-filter-chip ${uiState.bankLetter === ltr ? 'active' : ''}" style="min-width:34px;padding:5px 8px;" data-mem-bank-letter="${ltr}">${ltr === 'ALL' ? 'A–Z' : ltr}</button>`
           )
           .join('')}
       </div>
@@ -639,6 +679,15 @@ function bindLexiconEvents(root) {
     const bankLvlBtn = e.target.closest('[data-mem-bank-lvl]');
     if (bankLvlBtn) {
       uiState.bankLevelFilter = bankLvlBtn.getAttribute('data-mem-bank-lvl');
+      uiState.bankLimit = 120;
+      renderLexicon(root);
+      return;
+    }
+
+    const bankLetterBtn = e.target.closest('[data-mem-bank-letter]');
+    if (bankLetterBtn) {
+      uiState.bankLetter = bankLetterBtn.getAttribute('data-mem-bank-letter');
+      uiState.bankLimit = 120;
       renderLexicon(root);
       return;
     }
@@ -738,7 +787,14 @@ function bindLexiconEvents(root) {
       renderLexicon(root);
     } else if (action === 'save-personal' && cur) {
       const inp = document.getElementById('memPersonalInput');
-      if (inp) savePersonalExample(cur, inp.value);
+      const wKey = normalizeWordKey(cur.word);
+      const rawVal = inp ? inp.value : (uiState.personalDrafts[wKey] || '');
+      const saved = savePersonalExample(cur, rawVal);
+      uiState.personalDrafts[wKey] = saved;
+      uiState.personalSavedWordKey = wKey;
+      renderLexicon(root);
+    } else if (action === 'load-more-bank') {
+      uiState.bankLimit += 120;
       renderLexicon(root);
     } else if (action === 'toggle-audio-only') {
       uiState.recallAudioOnly = !uiState.recallAudioOnly;
@@ -780,6 +836,12 @@ function bindLexiconEvents(root) {
       }
     } else if (e.target.id === 'memRecallInput') {
       uiState.recallDraft = e.target.value;
+    } else if (e.target.id === 'memPersonalInput') {
+      const cur = uiState.queue[uiState.cursor];
+      if (cur) {
+        uiState.personalDrafts[normalizeWordKey(cur.word)] = e.target.value;
+        uiState.personalSavedWordKey = null;
+      }
     }
   });
 
@@ -788,6 +850,10 @@ function bindLexiconEvents(root) {
       e.preventDefault();
       const submitBtn = root.querySelector('[data-mem-action="submit-recall"]');
       if (submitBtn) submitBtn.click();
+    } else if (e.key === 'Enter' && e.target.id === 'memPersonalInput') {
+      e.preventDefault();
+      const saveBtn = root.querySelector('[data-mem-action="save-personal"]');
+      if (saveBtn) saveBtn.click();
     }
   });
 }

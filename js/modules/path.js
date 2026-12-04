@@ -1,6 +1,6 @@
 import { escapeHTML } from '../core/security.js';
-import { store } from '../state.js?v=35';
-import { speakText, playTone, startRecognition, evaluateSpeech } from './speak.js?v=35';
+import { store } from '../state.js?v=36';
+import { speakText, playTone, startRecognition, evaluateSpeech } from './speak.js?v=36';
 
 export function initPathModule(levelsData, notifyIsland, openSheet, closeSheet) {
   const pillsEl = document.getElementById('levelPills');
@@ -54,37 +54,80 @@ export function initPathModule(levelsData, notifyIsland, openSheet, closeSheet) 
   }
 
   function launchUnit(levelObj, unit) {
+    if (!unit || !Array.isArray(unit.exercises) || unit.exercises.length === 0) return;
     let step = 0;
     const isHard = ['B2', 'C1'].includes(levelObj.id);
     const minPass = isHard ? 80 : 65;
 
+    const exitUnit = () => {
+      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+        try { window.speechSynthesis.cancel(); } catch {}
+      }
+      closeSheet();
+      render();
+    };
+
+    const skipExercise = () => {
+      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+        try { window.speechSynthesis.cancel(); } catch {}
+      }
+      step += 1;
+      if (typeof notifyIsland === 'function') notifyIsland('Soal dilewati');
+      renderExercise();
+    };
+
+    const sheetNavHeader = (badgeText, badgeColor, rightNote = '') => `
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+        <span class="card-label" style="color:${badgeColor};margin:0;">${badgeText}</span>
+        <div style="display:flex;align-items:center;gap:6px;">
+          ${rightNote ? `<span style="font-size:11px;font-weight:700;color:var(--text-secondary);">${rightNote}</span>` : ''}
+          <button type="button" class="btn-secondary" id="unitSkipBtn" style="padding:5px 10px;font-size:11.5px;min-height:30px;">Lewati →</button>
+          <button type="button" class="btn-secondary" id="unitExitBtn" style="padding:5px 9px;font-size:12px;min-height:30px;" aria-label="Keluar latihan">✕</button>
+        </div>
+      </div>
+    `;
+
+    const bindSheetNav = () => {
+      const exitBtn = document.getElementById('unitExitBtn');
+      const skipBtn = document.getElementById('unitSkipBtn');
+      if (exitBtn) exitBtn.onclick = exitUnit;
+      if (skipBtn) skipBtn.onclick = skipExercise;
+    };
+
     function showAppreciation(sentence, xpGain, onContinue, isSimulated = false) {
       playTone('fanfare');
       if (navigator.vibrate) navigator.vibrate([15, 40, 25]);
+      const nextLabel = step + 1 < unit.exercises.length ? 'Lanjut Soal Berikutnya →' : 'Selesaikan Unit ✓';
       openSheet(`
+        <div style="display:flex;justify-content:flex-end;margin-bottom:4px;">
+          <button type="button" class="btn-secondary" id="unitExitBtn" style="padding:5px 9px;font-size:12px;min-height:30px;" aria-label="Tutup">✕ Tutup</button>
+        </div>
         <div class="praise-stage">
           <div class="praise-badge">
             <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
           </div>
           ${isSimulated ? '<div class="card-label" style="color:var(--text-secondary);">MODE SIMULASI · 0 XP (TIDAK TERCATAT)</div>' : `<div class="card-label" style="color:var(--ios-green);">+${xpGain} XP EARNED</div>`}
           <h2 class="jakarta-heading" style="font-size:26px;margin:4px 0 6px;">${isHard ? 'Outstanding!' : 'Perfect!'}</h2>
-          <p style="font-size:14.5px;font-weight:700;color:var(--text-primary);margin-bottom:14px;">"${sentence}"</p>
+          <p style="font-size:14.5px;font-weight:700;color:var(--text-primary);margin-bottom:14px;">"${escapeHTML(sentence)}"</p>
           <div style="display:grid;grid-template-columns:1fr 1.8fr;gap:8px;">
-            <button class="btn-secondary" id="replayPraiseBtn">Dengar Ulang</button>
-            <button class="btn-primary" id="nextAfterAudioBtn" disabled style="opacity:0.65;">Menyimak AI...</button>
+            <button type="button" class="btn-secondary" id="replayPraiseBtn">Dengar Ulang</button>
+            <button type="button" class="btn-primary" id="nextAfterAudioBtn">${nextLabel}</button>
           </div>
         </div>
       `);
+      bindSheetNav();
+      speakText(sentence);
+      const replayBtn = document.getElementById('replayPraiseBtn');
       const nextBtn = document.getElementById('nextAfterAudioBtn');
-      const unlockNext = () => {
-        if (!nextBtn) return;
-        nextBtn.disabled = false;
-        nextBtn.style.opacity = '1';
-        nextBtn.textContent = step + 1 < unit.exercises.length ? 'Lanjut Soal Berikutnya →' : 'Selesaikan Unit ✓';
-      };
-      speakText(sentence, null, unlockNext);
-      document.getElementById('replayPraiseBtn').onclick = () => speakText(sentence);
-      nextBtn.onclick = onContinue;
+      if (replayBtn) replayBtn.onclick = () => speakText(sentence);
+      if (nextBtn) {
+        nextBtn.onclick = () => {
+          if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+            try { window.speechSynthesis.cancel(); } catch {}
+          }
+          onContinue();
+        };
+      }
     }
 
     function renderExercise() {
@@ -99,43 +142,57 @@ export function initPathModule(levelsData, notifyIsland, openSheet, closeSheet) 
       if (ex.type === 'arrange') {
         const distractors = isHard ? ['however', 'nearly'] : [];
         const pool = [...ex.tokens, ...distractors].sort(() => Math.random() - 0.5);
-        let picked = []; // { token, idx }
+        let picked = [];
         let checked = false;
 
         const drawArrange = () => {
           openSheet(`
-            <div style="display:flex;justify-content:space-between;align-items:center;">
-              <span class="card-label" style="color:var(--ios-blue);">Soal ${step + 1} dari ${unit.exercises.length} · Susun Kalimat</span>
-              <span style="font-size:11px;font-weight:700;color:var(--text-secondary);">Level ${levelObj.id}</span>
-            </div>
-            <h3 style="font-size:18px;margin:8px 0 6px;line-height:1.4;">${ex.prompt}</h3>
+            ${sheetNavHeader(`Soal ${step + 1} dari ${unit.exercises.length} · Susun Kalimat`, 'var(--ios-blue)', `Level ${levelObj.id}`)}
+            <h3 style="font-size:18px;margin:6px 0 6px;line-height:1.4;">${escapeHTML(ex.prompt)}</h3>
             <p style="font-size:12px;color:var(--text-secondary);margin-bottom:12px;">Ketuk kata untuk menyusun. Hijau = posisi tepat, merah = urutan salah.</p>
             <div class="answer-box" id="ansBox">
               ${picked.length ? picked.map((item, i) => {
                 let cls = 'word-token';
                 if (checked) cls += item.token === ex.answer[i] ? ' token-correct' : ' token-wrong';
-                return `<span class="${cls}" data-rem="${i}">${item.token}</span>`;
+                return `<span class="${cls}" data-rem="${i}">${escapeHTML(item.token)}</span>`;
               }).join('') : '<span style="color:var(--text-tertiary);font-size:13px;">Ketuk kata di bawah untuk menyusun kalimat...</span>'}
             </div>
             <div class="token-pool" id="poolBox">
-              ${pool.map((tok, i) => `<span class="word-token ${picked.some((p) => p.idx === i) ? 'used' : ''}" data-add="${i}">${tok}</span>`).join('')}
+              ${pool.map((tok, i) => `<span class="word-token ${picked.some((p) => p.idx === i) ? 'used' : ''}" data-add="${i}">${escapeHTML(tok)}</span>`).join('')}
             </div>
-            <button class="btn-primary" id="checkArrangeBtn">Periksa Susunan</button>
+            <div style="display:grid;grid-template-columns:auto 1fr;gap:8px;">
+              <button type="button" class="btn-secondary" id="resetArrangeBtn" style="padding:0 14px;">Reset</button>
+              <button type="button" class="btn-primary" id="checkArrangeBtn">Periksa Susunan</button>
+            </div>
           `);
 
+          bindSheetNav();
           document.querySelectorAll('[data-add]').forEach((el) => {
-            el.onclick = () => { checked = false; const idx = Number(el.dataset.add); picked.push({ token: pool[idx], idx }); drawArrange(); };
+            el.onclick = () => {
+              const idx = Number(el.dataset.add);
+              if (picked.some((p) => p.idx === idx)) return;
+              checked = false;
+              picked.push({ token: pool[idx], idx });
+              drawArrange();
+            };
           });
           document.querySelectorAll('[data-rem]').forEach((el) => {
             el.onclick = () => { checked = false; picked.splice(Number(el.dataset.rem), 1); drawArrange(); };
           });
+          const resetBtn = document.getElementById('resetArrangeBtn');
+          if (resetBtn) {
+            resetBtn.onclick = () => { picked = []; checked = false; drawArrange(); };
+          }
           document.getElementById('checkArrangeBtn').onclick = () => {
-            if (!picked.length) return;
+            if (!picked.length) {
+              if (typeof notifyIsland === 'function') notifyIsland('Pilih kata terlebih dahulu');
+              return;
+            }
             checked = true;
             const isAllRight = picked.length === ex.answer.length && picked.every((p, i) => p.token === ex.answer[i]);
             if (isAllRight) {
               drawArrange();
-              setTimeout(() => showAppreciation(ex.answer.join(' '), 15, () => { step++; renderExercise(); }), 420);
+              setTimeout(() => showAppreciation(ex.answer.join(' '), 15, () => { step++; renderExercise(); }), 380);
             } else {
               playTone('error');
               if (navigator.vibrate) navigator.vibrate(35);
@@ -146,42 +203,44 @@ export function initPathModule(levelsData, notifyIsland, openSheet, closeSheet) 
         drawArrange();
       } else {
         openSheet(`
-          <div style="display:flex;justify-content:space-between;align-items:center;">
-            <span class="card-label" style="color:var(--ios-green);">Soal ${step + 1} dari ${unit.exercises.length} · Pelafalan</span>
-            <span style="font-size:11px;font-weight:700;color:var(--text-secondary);">Min. Skor ${minPass}%</span>
-          </div>
-          <h3 style="font-size:17px;margin:8px 0 6px;">${ex.prompt}</h3>
-          <div class="ios-card" style="background:var(--bg-grouped);font-size:18px;font-weight:800;margin-bottom:10px;">"${ex.target}"</div>
+          ${sheetNavHeader(`Soal ${step + 1} dari ${unit.exercises.length} · Pelafalan`, 'var(--ios-green)', `Min. ${minPass}%`)}
+          <h3 style="font-size:17px;margin:6px 0 6px;">${escapeHTML(ex.prompt)}</h3>
+          <div class="ios-card" style="background:var(--bg-grouped);font-size:18px;font-weight:800;margin-bottom:10px;">"${escapeHTML(ex.target)}"</div>
           <div class="waveform" id="unitWave"><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div></div>
           <div id="unitSpeakFeedback" style="margin-bottom:10px;"></div>
           <div style="display:grid;grid-template-columns:1fr 1.4fr 0.8fr;gap:8px;">
-            <button class="btn-secondary" id="unitListenBtn">Dengar</button>
-            <button class="btn-primary" id="unitRecBtn">Rekam Suara</button>
-            <button class="btn-secondary" id="unitSimBtn">Simulasi</button>
+            <button type="button" class="btn-secondary" id="unitListenBtn">Dengar</button>
+            <button type="button" class="btn-primary" id="unitRecBtn">Rekam Suara</button>
+            <button type="button" class="btn-secondary" id="unitSimBtn">Simulasi</button>
           </div>
         `);
+
+        bindSheetNav();
 
         const handleEval = (spoken, isSimulated = false) => {
           const res = evaluateSpeech(ex.target, spoken);
           const passed = res.accuracy >= minPass;
-          document.getElementById('unitSpeakFeedback').innerHTML = `
-            <div style="margin-bottom:6px;font-size:13px;">
-              Skor: <strong style="color:${passed ? 'var(--ios-green)' : 'var(--ios-red)'};">${res.accuracy}%</strong>
-              ${isSimulated ? '<span style="margin-left:6px;font-size:11px;padding:2px 8px;border-radius:99px;background:rgba(148,163,184,0.2);color:var(--text-secondary);">Simulasi · 0 XP</span>' : ''}
-            </div>
-            <div>${res.wordAnalysis.map((w) => `<span class="word-chip-result ${w.ok ? 'word-ok' : 'word-miss'}">${escapeHTML(w.word)}</span>`).join('')}</div>
-          `;
+          const fbEl = document.getElementById('unitSpeakFeedback');
+          if (fbEl) {
+            fbEl.innerHTML = `
+              <div style="margin-bottom:6px;font-size:13px;">
+                Skor: <strong style="color:${passed ? 'var(--ios-green)' : 'var(--ios-red)'};">${res.accuracy}%</strong>
+                ${isSimulated ? '<span style="margin-left:6px;font-size:11px;padding:2px 8px;border-radius:99px;background:rgba(148,163,184,0.2);color:var(--text-secondary);">Simulasi · 0 XP</span>' : ''}
+              </div>
+              <div>${res.wordAnalysis.map((w) => `<span class="word-chip-result ${w.ok ? 'word-ok' : 'word-miss'}">${escapeHTML(w.word)}</span>`).join('')}</div>
+            `;
+          }
           if (isSimulated) {
             if (typeof store.recordSpeechAttempt === 'function') {
               store.recordSpeechAttempt({ id: `${unit.id}:${step}`, target: ex.target, transcript: spoken, simulated: true });
             }
-            setTimeout(() => showAppreciation(ex.target, 0, () => { step++; renderExercise(); }, true), 550);
+            setTimeout(() => showAppreciation(ex.target, 0, () => { step++; renderExercise(); }, true), 450);
             return;
           }
           if (passed) {
             const reward = store.incrementRing('speaking', 1, 15, `path-speak:${unit.id}:${step}`);
             const gained = reward && reward.awarded ? reward.xpAwarded : 0;
-            setTimeout(() => showAppreciation(ex.target, gained, () => { step++; renderExercise(); }, false), 550);
+            setTimeout(() => showAppreciation(ex.target, gained, () => { step++; renderExercise(); }, false), 450);
           } else {
             playTone('error');
             if (navigator.vibrate) navigator.vibrate(35);
@@ -190,8 +249,18 @@ export function initPathModule(levelsData, notifyIsland, openSheet, closeSheet) 
 
         document.getElementById('unitListenBtn').onclick = () => speakText(ex.target);
         document.getElementById('unitRecBtn').onclick = () => {
-          const w = document.getElementById('unitWave'); w.classList.add('active');
-          startRecognition({ onResult: (txt) => handleEval(txt, false), onError: () => {}, onEnd: () => w.classList.remove('active') });
+          const w = document.getElementById('unitWave');
+          const fbEl = document.getElementById('unitSpeakFeedback');
+          if (w) w.classList.add('active');
+          if (fbEl) fbEl.innerHTML = '<div style="font-size:12.5px;color:var(--ios-blue);font-weight:700;">Mendengarkan... Ucapkan kalimat di atas sekarang.</div>';
+          startRecognition({
+            onResult: (txt) => handleEval(txt, false),
+            onError: (err) => {
+              if (w) w.classList.remove('active');
+              if (fbEl) fbEl.innerHTML = `<div style="font-size:12.5px;color:#D97706;font-weight:600;">Mikrofon: ${escapeHTML(String(err))}. Gunakan tombol "Simulasi" atau "Lewati →" jika mikrofon diblokir.</div>`;
+            },
+            onEnd: () => { if (w) w.classList.remove('active'); }
+          });
         };
         document.getElementById('unitSimBtn').onclick = () => handleEval(ex.target, true);
       }
