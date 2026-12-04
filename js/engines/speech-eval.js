@@ -169,6 +169,7 @@ export class AudioRecorderController {
     this.stream = null;
     this.chunks = [];
     this.lastAudioUrl = '';
+    this.lastAudioSize = 0;
     this.isRecording = false;
   }
 
@@ -182,6 +183,18 @@ export class AudioRecorderController {
     );
   }
 
+  static pickMimeType() {
+    if (typeof window === 'undefined' || typeof window.MediaRecorder === 'undefined') return '';
+    if (typeof window.MediaRecorder.isTypeSupported !== 'function') return '';
+    const candidates = [
+      'audio/webm;codecs=opus',
+      'audio/webm',
+      'audio/mp4',
+      'audio/ogg;codecs=opus'
+    ];
+    return candidates.find((t) => window.MediaRecorder.isTypeSupported(t)) || '';
+  }
+
   async start() {
     if (!AudioRecorderController.isSupported()) {
       return { ok: false, reason: 'unsupported' };
@@ -189,16 +202,30 @@ export class AudioRecorderController {
     try {
       this.stopStream();
       this.chunks = [];
-      this.stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      this.mediaRecorder = new MediaRecorder(this.stream);
+      this.lastAudioSize = 0;
+      this.stream = await navigator.mediaDevices.getUserMedia({
+        audio: {
+          echoCancellation: true,
+          noiseSuppression: true,
+          autoGainControl: true
+        }
+      });
+      const mimeType = AudioRecorderController.pickMimeType();
+      this.mediaRecorder = mimeType
+        ? new MediaRecorder(this.stream, { mimeType })
+        : new MediaRecorder(this.stream);
       this.mediaRecorder.ondataavailable = (ev) => {
-        if (ev.data && ev.data.size > 0) this.chunks.push(ev.data);
+        if (ev.data && ev.data.size > 0) {
+          this.chunks.push(ev.data);
+          this.lastAudioSize += ev.data.size;
+        }
       };
-      this.mediaRecorder.start();
+      this.mediaRecorder.start(250);
       this.isRecording = true;
       return { ok: true };
     } catch {
       this.isRecording = false;
+      this.stopStream();
       return { ok: false, reason: 'permission_denied' };
     }
   }
@@ -210,23 +237,37 @@ export class AudioRecorderController {
         resolve(this.lastAudioUrl || '');
         return;
       }
-      this.mediaRecorder.onstop = () => {
-        if (this.lastAudioUrl) {
-          try { URL.revokeObjectURL(this.lastAudioUrl); } catch {}
-        }
-        const mimeType = this.mediaRecorder.mimeType || 'audio/webm';
+      let settled = false;
+      const finish = () => {
+        if (settled) return;
+        settled = true;
+        const mimeType = (this.mediaRecorder && this.mediaRecorder.mimeType) || 'audio/webm';
         const blob = new Blob(this.chunks, { type: mimeType });
-        this.lastAudioUrl = blob.size > 0 ? URL.createObjectURL(blob) : '';
+        if (blob.size > 0) {
+          this.lastAudioUrl = URL.createObjectURL(blob);
+          this.lastAudioSize = blob.size;
+        } else {
+          this.lastAudioUrl = '';
+          this.lastAudioSize = 0;
+        }
         this.isRecording = false;
         this.stopStream();
         resolve(this.lastAudioUrl);
       };
+
+      const guardTimer = setTimeout(finish, 900);
+      this.mediaRecorder.onstop = () => {
+        clearTimeout(guardTimer);
+        finish();
+      };
       try {
+        if (this.mediaRecorder.state === 'recording' && typeof this.mediaRecorder.requestData === 'function') {
+          try { this.mediaRecorder.requestData(); } catch {}
+        }
         this.mediaRecorder.stop();
       } catch {
-        this.isRecording = false;
-        this.stopStream();
-        resolve(this.lastAudioUrl || '');
+        clearTimeout(guardTimer);
+        finish();
       }
     });
   }

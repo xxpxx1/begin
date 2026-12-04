@@ -1,290 +1,510 @@
 {
   "words": [
     {
-      "word": "no cap",
+      "word": "abandon",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Actions",
+      "phonetic": "/əˈbændən/",
+      "meaning": "meninggalkan / menghentikan sesuatu",
+      "example": "They had to abandon the hike due to heavy rain.",
+      "collocations": [
+        "abandon a plan",
+        "abandon ship"
+      ]
+    },
+    {
+      "word": "ability",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Skills",
+      "phonetic": "/əˈbɪləti/",
+      "meaning": "kemampuan / kecakapan",
+      "example": "She has the ability to explain complex ideas clearly.",
+      "collocations": [
+        "natural ability",
+        "ability to learn"
+      ]
+    },
+    {
+      "word": "abroad",
+      "pos": "adverb",
+      "level": "A2",
+      "topic": "Travel",
+      "phonetic": "/əˈbrɔːd/",
+      "meaning": "di luar negeri / ke luar negeri",
+      "example": "He plans to study abroad next year.",
+      "collocations": [
+        "travel abroad",
+        "live abroad"
+      ]
+    },
+    {
+      "word": "accelerate",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Growth",
+      "phonetic": "/əkˈseləreɪt/",
+      "meaning": "mempercepat",
+      "example": "Practice accelerates fluency.",
+      "collocations": [
+        "accelerate growth"
+      ],
+      "wordFamily": [
+        "acceleration"
+      ]
+    },
+    {
+      "word": "accomplish",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Actions",
+      "phonetic": "/əˈkɑːmplɪʃ/",
+      "meaning": "menyelesaikan / mencapai",
+      "example": "You can accomplish big goals.",
+      "collocations": [
+        "accomplish a goal"
+      ],
+      "wordFamily": [
+        "accomplishment"
+      ]
+    },
+    {
+      "word": "accurate",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Work",
+      "phonetic": "/ˈækjərət/",
+      "meaning": "akurat / tepat sasaran",
+      "example": "Please make sure the figures in the report are accurate.",
+      "collocations": [
+        "accurate information",
+        "highly accurate"
+      ]
+    },
+    {
+      "word": "achieve",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Goals",
+      "phonetic": "/əˈtʃiːv/",
+      "meaning": "mencapai / meraih",
+      "example": "Consistent practice helps you achieve fluency.",
+      "collocations": [
+        "achieve a goal",
+        "achieve success"
+      ]
+    },
+    {
+      "word": "acknowledge",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Communication",
+      "phonetic": "/əkˈnɒlɪdʒ/",
+      "meaning": "mengakui / mengonfirmasi penerimaan",
+      "example": "The team acknowledged the bug and released a fix.",
+      "collocations": [
+        "acknowledge a mistake",
+        "widely acknowledged"
+      ]
+    },
+    {
+      "word": "acquire",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Learning",
+      "phonetic": "/əˈkwaɪər/",
+      "meaning": "memperoleh / menguasai",
+      "example": "Children acquire new languages remarkably fast.",
+      "collocations": [
+        "acquire skills",
+        "acquire knowledge"
+      ]
+    },
+    {
+      "word": "adapt",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Growth",
+      "phonetic": "/əˈdæpt/",
+      "meaning": "beradaptasi",
+      "example": "Great teams adapt to change.",
+      "collocations": [
+        "adapt quickly"
+      ],
+      "wordFamily": [
+        "adaptation"
+      ]
+    },
+    {
+      "word": "adequate",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Evaluation",
+      "phonetic": "/ˈædɪkwət/",
+      "meaning": "memadai / cukup",
+      "example": "Make sure you get adequate rest before the exam.",
+      "collocations": [
+        "adequate time",
+        "more than adequate"
+      ]
+    },
+    {
+      "word": "afford",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Finance",
+      "phonetic": "/əˈfɔːrd/",
+      "meaning": "mampu membeli / sanggup menanggung",
+      "example": "We cannot afford to waste any more time.",
+      "collocations": [
+        "can afford",
+        "afford to lose"
+      ]
+    },
+    {
+      "word": "agile",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Work",
+      "phonetic": "/ˈædʒl/",
+      "meaning": "lincah / cepat bergerak",
+      "example": "Small teams stay agile.",
+      "collocations": [
+        "agile mindset"
+      ],
+      "wordFamily": [
+        "agility"
+      ]
+    },
+    {
+      "word": "algorithm",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Tech",
+      "phonetic": "/ˈælɡərɪðəm/",
+      "meaning": "algoritma",
+      "example": "The search algorithm runs locally.",
+      "collocations": [
+        "smart algorithm"
+      ],
+      "wordFamily": [
+        "algorithmic"
+      ]
+    },
+    {
+      "word": "ambiguous",
+      "pos": "adjective",
+      "level": "C1",
+      "topic": "Logic",
+      "phonetic": "/æmˈbɪɡjuəs/",
+      "meaning": "bermakna ganda / kabur",
+      "example": "Avoid ambiguous instructions.",
+      "collocations": [
+        "slightly ambiguous"
+      ],
+      "wordFamily": [
+        "ambiguity"
+      ]
+    },
+    {
+      "word": "ambitious",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Personality",
+      "phonetic": "/æmˈbɪʃəs/",
+      "meaning": "bercita-cita tinggi / ambisius",
+      "example": "Launching the product in three months is an ambitious target.",
+      "collocations": [
+        "ambitious goal",
+        "highly ambitious"
+      ]
+    },
+    {
+      "word": "anticipate",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Planning",
+      "phonetic": "/ænˈtɪsɪpeɪt/",
+      "meaning": "mengantisipasi",
+      "example": "Anticipate edge cases early.",
+      "collocations": [
+        "anticipate needs"
+      ],
+      "wordFamily": [
+        "anticipation"
+      ]
+    },
+    {
+      "word": "anxious",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Emotions",
+      "phonetic": "/ˈæŋkʃəs/",
+      "meaning": "cemas / gelisah",
+      "example": "It is normal to feel anxious before speaking in public.",
+      "collocations": [
+        "feel anxious",
+        "anxious about"
+      ]
+    },
+    {
+      "word": "apologize",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Social",
+      "phonetic": "/əˈpɒlədʒaɪz/",
+      "meaning": "meminta maaf",
+      "example": "I apologize for the delay in replying to your message.",
+      "collocations": [
+        "apologize for",
+        "sincerely apologize"
+      ]
+    },
+    {
+      "word": "appliance",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Objects",
+      "phonetic": "/əˈplaɪəns/",
+      "meaning": "peralatan elektronik",
+      "example": "Modern kitchen appliances save time.",
+      "collocations": [
+        "home appliance"
+      ],
+      "wordFamily": [
+        "apply"
+      ]
+    },
+    {
+      "word": "appreciate",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Social",
+      "phonetic": "/əˈpriːʃieɪt/",
+      "meaning": "menghargai / berterima kasih",
+      "example": "I really appreciate your detailed feedback.",
+      "collocations": [
+        "appreciate the help",
+        "greatly appreciate"
+      ]
+    },
+    {
+      "word": "approach",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Strategy",
+      "phonetic": "/əˈproʊtʃ/",
+      "meaning": "pendekatan / cara menangani",
+      "example": "Let us try a simpler approach to solve this bug.",
+      "collocations": [
+        "practical approach",
+        "new approach"
+      ]
+    },
+    {
+      "word": "appropriate",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Communication",
+      "phonetic": "/əˈproʊpriət/",
+      "meaning": "sesuai / pantas / tepat",
+      "example": "Choose an appropriate tone for formal emails.",
+      "collocations": [
+        "appropriate response",
+        "as appropriate"
+      ]
+    },
+    {
+      "word": "architecture",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Tech",
+      "phonetic": "/ˈɑːrkɪtektʃər/",
+      "meaning": "arsitektur / struktur",
+      "example": "Clean architecture scales easily.",
+      "collocations": [
+        "system architecture"
+      ],
+      "wordFamily": [
+        "architect"
+      ]
+    },
+    {
+      "word": "arrange",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Planning",
+      "phonetic": "/əˈreɪndʒ/",
+      "meaning": "mengatur / menyusun jadwal",
+      "example": "Can we arrange a short call tomorrow morning?",
+      "collocations": [
+        "arrange a meeting",
+        "arrange travel"
+      ]
+    },
+    {
+      "word": "articulate",
+      "pos": "verb",
+      "level": "C1",
+      "topic": "Speech",
+      "phonetic": "/ɑːrˈtɪkjuleɪt/",
+      "meaning": "mengungkapkan dengan jelas",
+      "example": "Articulate your thoughts concisely.",
+      "collocations": [
+        "clearly articulate"
+      ],
+      "wordFamily": [
+        "articulation"
+      ]
+    },
+    {
+      "word": "ASAP",
       "pos": "slang",
+      "level": "A2",
+      "topic": "Urgency",
+      "phonetic": "/ˌeɪ es eɪ ˈpiː/",
+      "meaning": "secepat mungkin (As Soon As Possible)",
+      "example": "Send me the link ASAP when it is live.",
+      "collocations": [
+        "reply ASAP"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "assess",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Analysis",
+      "phonetic": "/əˈses/",
+      "meaning": "menilai / mengevaluasi",
+      "example": "We need to assess the impact of this change.",
+      "collocations": [
+        "assess the risk",
+        "assess performance"
+      ]
+    },
+    {
+      "word": "authentic",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Character",
+      "phonetic": "/ɔːˈθentɪk/",
+      "meaning": "asli / tulus",
+      "example": "Speak in an authentic voice.",
+      "collocations": [
+        "authentic tone"
+      ],
+      "wordFamily": [
+        "authenticity"
+      ]
+    },
+    {
+      "word": "back up",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Tech",
+      "phonetic": "/bæk ʌp/",
+      "meaning": "mencadangkan data / mendukung",
+      "example": "Always back up your progress before updating.",
+      "collocations": [
+        "back up files",
+        "back someone up"
+      ]
+    },
+    {
+      "word": "balance",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Lifestyle",
+      "phonetic": "/ˈbæləns/",
+      "meaning": "keseimbangan / saldo",
+      "example": "Finding a healthy balance between work and rest is essential.",
+      "collocations": [
+        "work-life balance",
+        "keep balance"
+      ]
+    },
+    {
+      "word": "bandwidth",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Tech",
+      "phonetic": "/ˈbændwɪdθ/",
+      "meaning": "kapasitas jalur data",
+      "example": "Caching saves server bandwidth.",
+      "collocations": [
+        "high bandwidth"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "bargain",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Shopping",
+      "phonetic": "/ˈbɑːrɡən/",
+      "meaning": "barang murah / kesepakatan harga",
+      "example": "At half price, that laptop is a real bargain.",
+      "collocations": [
+        "good bargain",
+        "strike a bargain"
+      ]
+    },
+    {
+      "word": "barrier",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Communication",
+      "phonetic": "/ˈbæriər/",
+      "meaning": "hambatan / rintangan",
+      "example": "Confidence helps overcome the language barrier.",
+      "collocations": [
+        "language barrier",
+        "break down barriers"
+      ]
+    },
+    {
+      "word": "be into",
+      "pos": "phrasal verb",
       "level": "A2",
       "topic": "Daily Chat",
-      "phonetic": "/no\u028a k\u00e6p/",
-      "meaning": "serius / tidak bohong (beneran)",
-      "example": "That new update is super fast, no cap.",
+      "phonetic": "/biː ˈɪntuː/",
+      "meaning": "menyukai / tertarik pada sesuatu",
+      "example": "I am really into podcasts about science and tech.",
       "collocations": [
-        "for real, no cap"
-      ],
-      "wordFamily": [
-        "\u2014"
+        "really into",
+        "get into"
       ]
     },
     {
-      "word": "lowkey",
-      "pos": "slang",
+      "word": "behavior",
+      "pos": "noun",
       "level": "B1",
-      "topic": "Vibes",
-      "phonetic": "/\u02c8lo\u028aki\u02d0/",
-      "meaning": "diam-diam / agak / sebenarnya",
-      "example": "I am lowkey excited to try this feature.",
+      "topic": "Psychology",
+      "phonetic": "/bɪˈheɪvjər/",
+      "meaning": "perilaku / tindak-tanduk",
+      "example": "Small daily habits shape long-term behavior.",
       "collocations": [
-        "lowkey excited",
-        "lowkey tired"
-      ],
-      "wordFamily": [
-        "highkey"
+        "user behavior",
+        "good behavior"
       ]
     },
     {
-      "word": "highkey",
-      "pos": "slang",
-      "level": "B1",
-      "topic": "Vibes",
-      "phonetic": "/\u02c8ha\u026aki\u02d0/",
-      "meaning": "terang-terangan / sangat",
-      "example": "I highkey love studying with lo-fi music.",
-      "collocations": [
-        "highkey agree"
-      ],
-      "wordFamily": [
-        "lowkey"
-      ]
-    },
-    {
-      "word": "my bad",
-      "pos": "slang",
-      "level": "A1",
-      "topic": "Apology",
-      "phonetic": "/ma\u026a b\u00e6d/",
-      "meaning": "maaf salahku / khilaf",
-      "example": "My bad, I forgot to reply to your text.",
-      "collocations": [
-        "oops, my bad"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "no worries",
-      "pos": "slang",
-      "level": "A1",
-      "topic": "Friendly",
-      "phonetic": "/no\u028a \u02c8w\u025c\u02d0riz/",
-      "meaning": "santai saja / tidak masalah",
-      "example": "No worries at all, take your time!",
-      "collocations": [
-        "no worries mate"
-      ],
-      "wordFamily": [
-        "worry"
-      ]
-    },
-    {
-      "word": "hit me up",
-      "pos": "slang",
-      "level": "A2",
-      "topic": "Social",
-      "phonetic": "/h\u026at mi\u02d0 \u028cp/",
-      "meaning": "kabari aku / hubungi aku nanti",
-      "example": "Hit me up whenever you are free tonight.",
-      "collocations": [
-        "hit me up later"
-      ],
-      "wordFamily": [
-        "HMU"
-      ]
-    },
-    {
-      "word": "burned out",
-      "pos": "slang",
-      "level": "B1",
-      "topic": "Work & Study",
-      "phonetic": "/b\u025c\u02d0rnd a\u028at/",
-      "meaning": "kelelahan mental akibat terlalu memforsir",
-      "example": "Take a short break so you do not get burned out.",
-      "collocations": [
-        "feeling burned out"
-      ],
-      "wordFamily": [
-        "burnout"
-      ]
-    },
-    {
-      "word": "ghosting",
-      "pos": "slang",
-      "level": "B1",
-      "topic": "Social",
-      "phonetic": "/\u02c8\u0261o\u028ast\u026a\u014b/",
-      "meaning": "menghilang tiba-tiba tanpa kabar",
-      "example": "He stopped replying and started ghosting the group.",
-      "collocations": [
-        "stop ghosting"
-      ],
-      "wordFamily": [
-        "ghost"
-      ]
-    },
-    {
-      "word": "down to",
-      "pos": "slang",
-      "level": "A2",
-      "topic": "Plans",
-      "phonetic": "/da\u028an tu\u02d0/",
-      "meaning": "mau banget / ayo ikut",
-      "example": "Are you down to grab some iced coffee?",
-      "collocations": [
-        "down to hang out"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "chill",
-      "pos": "slang",
-      "level": "A1",
-      "topic": "Mood",
-      "phonetic": "/t\u0283\u026al/",
-      "meaning": "santai / asyik / rileks",
-      "example": "Let us just have a chill evening at home.",
-      "collocations": [
-        "stay chill",
-        "chill vibe"
-      ],
-      "wordFamily": [
-        "chilling"
-      ]
-    },
-    {
-      "word": "on point",
-      "pos": "slang",
-      "level": "B1",
-      "topic": "Compliment",
-      "phonetic": "/\u0251\u02d0n p\u0254\u026ant/",
-      "meaning": "pas banget / keren & akurat",
-      "example": "Your pronunciation was completely on point today!",
-      "collocations": [
-        "always on point"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "piece of cake",
-      "pos": "slang",
-      "level": "A2",
-      "topic": "Idiom",
-      "phonetic": "/pi\u02d0s \u0259v ke\u026ak/",
-      "meaning": "gampang banget",
-      "example": "Once you practice daily, speaking becomes a piece of cake.",
-      "collocations": [
-        "total piece of cake"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "spill the tea",
-      "pos": "slang",
-      "level": "B1",
-      "topic": "Chat",
-      "phonetic": "/sp\u026al \u00f0\u0259 ti\u02d0/",
-      "meaning": "ceritakan gosip / rahasia serunya",
-      "example": "Come on, spill the tea\u2014what happened at the meeting?",
-      "collocations": [
-        "spill the tea"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "flexing",
-      "pos": "slang",
-      "level": "B1",
-      "topic": "Social",
-      "phonetic": "/\u02c8fleks\u026a\u014b/",
-      "meaning": "pamer pencapaian atau barang",
-      "example": "He is subtly flexing his 30-day study streak.",
-      "collocations": [
-        "stop flexing"
-      ],
-      "wordFamily": [
-        "flex"
-      ]
-    },
-    {
-      "word": "cringe",
-      "pos": "slang",
-      "level": "A2",
-      "topic": "Reaction",
-      "phonetic": "/kr\u026and\u0292/",
-      "meaning": "bikin geli / malu sendiri melihatnya",
-      "example": "Looking at my old English notes feels so cringe.",
-      "collocations": [
-        "so cringe"
-      ],
-      "wordFamily": [
-        "cringey"
-      ]
-    },
-    {
-      "word": "hyped",
-      "pos": "slang",
-      "level": "A2",
-      "topic": "Excitement",
-      "phonetic": "/ha\u026apt/",
-      "meaning": "semangat banget / antusias",
-      "example": "Everyone is hyped for the weekend match.",
-      "collocations": [
-        "super hyped"
-      ],
-      "wordFamily": [
-        "hype"
-      ]
-    },
-    {
-      "word": "clutch",
-      "pos": "slang",
+      "word": "beneficial",
+      "pos": "adjective",
       "level": "B2",
-      "topic": "Sports & Gaming",
-      "phonetic": "/kl\u028ct\u0283/",
-      "meaning": "penyelamat di saat genting",
-      "example": "She scored a clutch goal in the final minute.",
+      "topic": "Health",
+      "phonetic": "/ˌbenɪˈfɪʃəl/",
+      "meaning": "bermanfaat / menguntungkan",
+      "example": "Reading aloud is beneficial for pronunciation.",
       "collocations": [
-        "came in clutch"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "salty",
-      "pos": "slang",
-      "level": "B1",
-      "topic": "Emotion",
-      "phonetic": "/\u02c8s\u0254\u02d0lti/",
-      "meaning": "kesal / baper karena kalah",
-      "example": "Do not be salty just because you missed one question.",
-      "collocations": [
-        "getting salty"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "GOAT",
-      "pos": "slang",
-      "level": "B1",
-      "topic": "Praise",
-      "phonetic": "/\u0261o\u028at/",
-      "meaning": "terbaik sepanjang masa (Greatest of All Time)",
-      "example": "Kipchoge is undeniably the GOAT of marathon running.",
-      "collocations": [
-        "the absolute GOAT"
-      ],
-      "wordFamily": [
-        "\u2014"
+        "mutually beneficial",
+        "highly beneficial"
       ]
     },
     {
@@ -299,22 +519,304 @@
         "alright, bet"
       ],
       "wordFamily": [
-        "\u2014"
+        "—"
       ]
     },
     {
-      "word": "slay",
-      "pos": "slang",
-      "level": "B1",
-      "topic": "Praise",
-      "phonetic": "/sle\u026a/",
-      "meaning": "tampil memukau / sukses besar",
-      "example": "You totally slayed that English presentation!",
+      "word": "beverage",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Food",
+      "phonetic": "/ˈbevərɪdʒ/",
+      "meaning": "minuman",
+      "example": "Would you like a hot beverage?",
       "collocations": [
-        "slay the day"
+        "cold beverage"
       ],
       "wordFamily": [
-        "\u2014"
+        "—"
+      ]
+    },
+    {
+      "word": "beyond",
+      "pos": "preposition",
+      "level": "B1",
+      "topic": "General",
+      "phonetic": "/bɪˈjɒnd/",
+      "meaning": "melampaui / di luar jangkauan",
+      "example": "The result went far beyond our expectations.",
+      "collocations": [
+        "beyond expectations",
+        "beyond control"
+      ]
+    },
+    {
+      "word": "borrow",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "Daily Life",
+      "phonetic": "/ˈbɒroʊ/",
+      "meaning": "meminjam (dari orang lain)",
+      "example": "May I borrow your charger for ten minutes?",
+      "collocations": [
+        "borrow money",
+        "borrow a book"
+      ]
+    },
+    {
+      "word": "bother",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Social",
+      "phonetic": "/ˈbɒðər/",
+      "meaning": "mengganggu / repot-repot",
+      "example": "Sorry to bother you, do you have a quick second?",
+      "collocations": [
+        "sorry to bother",
+        "don't bother"
+      ]
+    },
+    {
+      "word": "bottleneck",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Tech",
+      "phonetic": "/ˈbɑːtlnek/",
+      "meaning": "titik penghambat",
+      "example": "Slow queries caused a bottleneck.",
+      "collocations": [
+        "major bottleneck"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "bounce back",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "topic": "Mindset",
+      "phonetic": "/baʊns bæk/",
+      "meaning": "bangkit kembali",
+      "example": "Champions bounce back quickly.",
+      "collocations": [
+        "bounce back fast"
+      ],
+      "wordFamily": [
+        "bounce"
+      ]
+    },
+    {
+      "word": "break down",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Learning",
+      "phonetic": "/breɪk daʊn/",
+      "meaning": "memecah jadi bagian kecil",
+      "example": "Break down complex sentences.",
+      "collocations": [
+        "break down steps"
+      ],
+      "wordFamily": [
+        "break"
+      ]
+    },
+    {
+      "word": "breakthrough",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Tech",
+      "phonetic": "/ˈbreɪkθruː/",
+      "meaning": "terobosan besar",
+      "example": "This app is a major breakthrough.",
+      "collocations": [
+        "major breakthrough"
+      ],
+      "wordFamily": [
+        "break through"
+      ]
+    },
+    {
+      "word": "brief",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Communication",
+      "phonetic": "/briːf/",
+      "meaning": "singkat / ringkas",
+      "example": "Let us keep the status update brief and clear.",
+      "collocations": [
+        "brief summary",
+        "in brief"
+      ]
+    },
+    {
+      "word": "briefly",
+      "pos": "adverb",
+      "level": "A2",
+      "topic": "Time",
+      "phonetic": "/ˈbriːfli/",
+      "meaning": "secara singkat",
+      "example": "Summarize the news briefly.",
+      "collocations": [
+        "speak briefly"
+      ],
+      "wordFamily": [
+        "brief"
+      ]
+    },
+    {
+      "word": "bring up",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Speech",
+      "phonetic": "/brɪŋ ʌp/",
+      "meaning": "mengangkat topik",
+      "example": "Glad you brought up that point.",
+      "collocations": [
+        "bring up a topic"
+      ],
+      "wordFamily": [
+        "bring"
+      ]
+    },
+    {
+      "word": "broke",
+      "pos": "slang",
+      "level": "A2",
+      "topic": "Finance",
+      "phonetic": "/broʊk/",
+      "meaning": "lagi bokek / tidak punya uang",
+      "example": "I cannot buy a new phone right now, I am broke.",
+      "collocations": [
+        "dead broke"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "brush up on",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "topic": "Learning",
+      "phonetic": "/brʌʃ ʌp ɑːn/",
+      "meaning": "mengasah kembali",
+      "example": "Brush up on your English daily.",
+      "collocations": [
+        "brush up on skills"
+      ],
+      "wordFamily": [
+        "brush"
+      ]
+    },
+    {
+      "word": "budget",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Finance",
+      "phonetic": "/ˈbʌdʒɪt/",
+      "meaning": "anggaran",
+      "example": "Stick to your monthly budget.",
+      "collocations": [
+        "tight budget"
+      ],
+      "wordFamily": [
+        "budgetary"
+      ]
+    },
+    {
+      "word": "burned out",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Work & Study",
+      "phonetic": "/bɜːrnd aʊt/",
+      "meaning": "kelelahan mental akibat terlalu memforsir",
+      "example": "Take a short break so you do not get burned out.",
+      "collocations": [
+        "feeling burned out"
+      ],
+      "wordFamily": [
+        "burnout"
+      ]
+    },
+    {
+      "word": "calculate",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Math",
+      "phonetic": "/ˈkælkjuleɪt/",
+      "meaning": "menghitung / memperkirakan",
+      "example": "The app calculates your accuracy automatically.",
+      "collocations": [
+        "calculate the cost",
+        "calculate accurately"
+      ]
+    },
+    {
+      "word": "call it a day",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Work",
+      "phonetic": "/kɔːl ɪt ə deɪ/",
+      "meaning": "sudahi dulu aktivitas hari ini",
+      "example": "We finished five units—let us call it a day!",
+      "collocations": [
+        "let's call it a day"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "call off",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Plans",
+      "phonetic": "/kɔːl ɒf/",
+      "meaning": "membatalkan acara/rencana",
+      "example": "They called off the outdoor match because of lightning.",
+      "collocations": [
+        "call off a meeting",
+        "call it off"
+      ]
+    },
+    {
+      "word": "calm down",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "topic": "Emotions",
+      "phonetic": "/kɑːm daʊn/",
+      "meaning": "menenangkan diri / tenang",
+      "example": "Take a deep breath and calm down before answering.",
+      "collocations": [
+        "calm down first",
+        "try to calm down"
+      ]
+    },
+    {
+      "word": "capable",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Skills",
+      "phonetic": "/ˈkeɪpəbəl/",
+      "meaning": "mampu / cakap",
+      "example": "You are capable of mastering English with daily effort.",
+      "collocations": [
+        "capable of",
+        "highly capable"
+      ]
+    },
+    {
+      "word": "carry out",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Work",
+      "phonetic": "/ˈkæri aʊt/",
+      "meaning": "melaksanakan / menjalankan",
+      "example": "We carried out a full check on every button.",
+      "collocations": [
+        "carry out a test",
+        "carry out research"
       ]
     },
     {
@@ -322,14 +824,1464 @@
       "pos": "slang",
       "level": "A2",
       "topic": "Social",
-      "phonetic": "/k\u00e6t\u0283 \u028cp/",
+      "phonetic": "/kætʃ ʌp/",
       "meaning": "ngobrol melepas rindu / update kabar",
       "example": "Let us meet soon and catch up on life.",
       "collocations": [
         "catch up soon"
       ],
       "wordFamily": [
-        "\u2014"
+        "—"
+      ]
+    },
+    {
+      "word": "cautious",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Attitude",
+      "phonetic": "/ˈkɔːʃəs/",
+      "meaning": "berhati-hati / waspada",
+      "example": "Be cautious when sharing personal data online.",
+      "collocations": [
+        "cautious approach",
+        "remain cautious"
+      ]
+    },
+    {
+      "word": "challenge",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Growth",
+      "phonetic": "/ˈtʃælɪndʒ/",
+      "meaning": "tantangan",
+      "example": "Every new level brings a fun speaking challenge.",
+      "collocations": [
+        "accept a challenge",
+        "biggest challenge"
+      ]
+    },
+    {
+      "word": "chill",
+      "pos": "slang",
+      "level": "A1",
+      "topic": "Mood",
+      "phonetic": "/tʃɪl/",
+      "meaning": "santai / asyik / rileks",
+      "example": "Let us just have a chill evening at home.",
+      "collocations": [
+        "stay chill",
+        "chill vibe"
+      ],
+      "wordFamily": [
+        "chilling"
+      ]
+    },
+    {
+      "word": "clarify",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Speech",
+      "phonetic": "/ˈklærəfaɪ/",
+      "meaning": "memperjelas",
+      "example": "Let me clarify my main point.",
+      "collocations": [
+        "clarify a point"
+      ],
+      "wordFamily": [
+        "clarity"
+      ]
+    },
+    {
+      "word": "clarity",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Mindset",
+      "phonetic": "/ˈklærəti/",
+      "meaning": "kejernihan pikiran",
+      "example": "Writing brings clarity of thought.",
+      "collocations": [
+        "mental clarity"
+      ],
+      "wordFamily": [
+        "clarify"
+      ]
+    },
+    {
+      "word": "clutch",
+      "pos": "slang",
+      "level": "B2",
+      "topic": "Sports & Gaming",
+      "phonetic": "/klʌtʃ/",
+      "meaning": "penyelamat di saat genting",
+      "example": "She scored a clutch goal in the final minute.",
+      "collocations": [
+        "came in clutch"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "coherent",
+      "pos": "adjective",
+      "level": "C1",
+      "topic": "Speech",
+      "phonetic": "/koʊˈhɪrənt/",
+      "meaning": "runtut & masuk akal",
+      "example": "Build a coherent argument.",
+      "collocations": [
+        "coherent story"
+      ],
+      "wordFamily": [
+        "coherence"
+      ]
+    },
+    {
+      "word": "collaborate",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Work",
+      "phonetic": "/kəˈlæbəreɪt/",
+      "meaning": "berkolaborasi",
+      "example": "Collaborate across time zones.",
+      "collocations": [
+        "collaborate closely"
+      ],
+      "wordFamily": [
+        "collaboration"
+      ]
+    },
+    {
+      "word": "come across",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Discovery",
+      "phonetic": "/kʌm əˈkrɒs/",
+      "meaning": "menemukan secara kebetulan / terkesan",
+      "example": "I came across a great idiom while reading the news.",
+      "collocations": [
+        "come across an article",
+        "come across as confident"
+      ]
+    },
+    {
+      "word": "come up with",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Ideas",
+      "phonetic": "/kʌm ʌp wɪð/",
+      "meaning": "menemukan ide / menghasilkan solusi",
+      "example": "She came up with a clever shortcut for the workflow.",
+      "collocations": [
+        "come up with an idea",
+        "come up with a solution"
+      ]
+    },
+    {
+      "word": "comfortable",
+      "pos": "adjective",
+      "level": "A1",
+      "topic": "Daily Life",
+      "phonetic": "/ˈkʌmftəbəl/",
+      "meaning": "nyaman",
+      "example": "Speak at a pace that feels comfortable for you.",
+      "collocations": [
+        "feel comfortable",
+        "comfortable chair"
+      ]
+    },
+    {
+      "word": "commit",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Habits",
+      "phonetic": "/kəˈmɪt/",
+      "meaning": "berkomitmen / bertekad",
+      "example": "Commit to practicing for just ten minutes every day.",
+      "collocations": [
+        "commit to",
+        "fully committed"
+      ]
+    },
+    {
+      "word": "commute",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Daily",
+      "phonetic": "/kəˈmjuːt/",
+      "meaning": "perjalanan pulang-pergi",
+      "example": "I listen to podcasts on my commute.",
+      "collocations": [
+        "daily commute"
+      ],
+      "wordFamily": [
+        "commuter"
+      ]
+    },
+    {
+      "word": "compare",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Analysis",
+      "phonetic": "/kəmˈpeər/",
+      "meaning": "membandingkan",
+      "example": "Compare your recording with the reference audio.",
+      "collocations": [
+        "compare with",
+        "compare prices"
+      ]
+    },
+    {
+      "word": "compelling",
+      "pos": "adjective",
+      "level": "C1",
+      "topic": "Speech",
+      "phonetic": "/kəmˈpelɪŋ/",
+      "meaning": "menarik & meyakinkan",
+      "example": "Tell a compelling story.",
+      "collocations": [
+        "compelling reason"
+      ],
+      "wordFamily": [
+        "compel"
+      ]
+    },
+    {
+      "word": "comprehend",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Learning",
+      "phonetic": "/ˌkɑːmprɪˈhend/",
+      "meaning": "memahami sepenuhnya",
+      "example": "Read slowly to comprehend context.",
+      "collocations": [
+        "fully comprehend"
+      ],
+      "wordFamily": [
+        "comprehension"
+      ]
+    },
+    {
+      "word": "concentrate",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Focus",
+      "phonetic": "/ˈkɒnsəntreɪt/",
+      "meaning": "berkonsentrasi / memusatkan perhatian",
+      "example": "Turn off notifications so you can concentrate better.",
+      "collocations": [
+        "concentrate on",
+        "hard to concentrate"
+      ]
+    },
+    {
+      "word": "concise",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Speech",
+      "phonetic": "/kənˈsaɪs/",
+      "meaning": "ringkas dan padat",
+      "example": "Keep explanations clear and concise.",
+      "collocations": [
+        "clear and concise"
+      ],
+      "wordFamily": [
+        "concisely"
+      ]
+    },
+    {
+      "word": "confident",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "Mindset",
+      "phonetic": "/ˈkɒnfɪdənt/",
+      "meaning": "percaya diri",
+      "example": "The more you speak aloud, the more confident you become.",
+      "collocations": [
+        "feel confident",
+        "confident speaker"
+      ]
+    },
+    {
+      "word": "confirm",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Communication",
+      "phonetic": "/kənˈfɜːrm/",
+      "meaning": "memastikan / mengonfirmasi",
+      "example": "Please confirm if tomorrow at three works for you.",
+      "collocations": [
+        "confirm an appointment",
+        "confirm receipt"
+      ]
+    },
+    {
+      "word": "consistent",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Habits",
+      "phonetic": "/kənˈsɪstənt/",
+      "meaning": "konsisten / ajeg",
+      "example": "Consistent daily effort beats cramming once a week.",
+      "collocations": [
+        "stay consistent",
+        "consistent results"
+      ]
+    },
+    {
+      "word": "consistently",
+      "pos": "adverb",
+      "level": "B1",
+      "topic": "Habit",
+      "phonetic": "/kənˈsɪstəntli/",
+      "meaning": "secara konsisten",
+      "example": "Practice consistently every day.",
+      "collocations": [
+        "consistently deliver"
+      ],
+      "wordFamily": [
+        "consistent"
+      ]
+    },
+    {
+      "word": "consolidate",
+      "pos": "verb",
+      "level": "C1",
+      "topic": "Science",
+      "phonetic": "/kənˈsɑːlɪdeɪt/",
+      "meaning": "memperkuat / menyatukan",
+      "example": "Sleep consolidates new memories.",
+      "collocations": [
+        "consolidate memory"
+      ],
+      "wordFamily": [
+        "consolidation"
+      ]
+    },
+    {
+      "word": "convenient",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "Daily Life",
+      "phonetic": "/kənˈviːniənt/",
+      "meaning": "praktis / memudahkan",
+      "example": "Offline mode is very convenient when traveling.",
+      "collocations": [
+        "convenient time",
+        "super convenient"
+      ]
+    },
+    {
+      "word": "convince",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Persuasion",
+      "phonetic": "/kənˈvɪns/",
+      "meaning": "meyakinkan",
+      "example": "Clear examples will help convince the audience.",
+      "collocations": [
+        "convince someone",
+        "fully convinced"
+      ]
+    },
+    {
+      "word": "cringe",
+      "pos": "slang",
+      "level": "A2",
+      "topic": "Reaction",
+      "phonetic": "/krɪndʒ/",
+      "meaning": "bikin geli / malu sendiri melihatnya",
+      "example": "Looking at my old English notes feels so cringe.",
+      "collocations": [
+        "so cringe"
+      ],
+      "wordFamily": [
+        "cringey"
+      ]
+    },
+    {
+      "word": "crucial",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Importance",
+      "phonetic": "/ˈkruːʃəl/",
+      "meaning": "sangat penting / krusial",
+      "example": "Active recall is crucial for long-term memory.",
+      "collocations": [
+        "crucial role",
+        "crucial step"
+      ]
+    },
+    {
+      "word": "curiosity",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Mindset",
+      "phonetic": "/ˌkjʊriˈɑːsəti/",
+      "meaning": "rasa ingin tahu",
+      "example": "Curiosity fuels lifelong learning.",
+      "collocations": [
+        "natural curiosity"
+      ],
+      "wordFamily": [
+        "curious"
+      ]
+    },
+    {
+      "word": "curious",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "Character",
+      "phonetic": "/ˈkjʊriəs/",
+      "meaning": "penasaran / ingin tahu",
+      "example": "Stay curious every single day.",
+      "collocations": [
+        "genuinely curious"
+      ],
+      "wordFamily": [
+        "curiosity"
+      ]
+    },
+    {
+      "word": "currency",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Finance",
+      "phonetic": "/ˈkɜːrənsi/",
+      "meaning": "mata uang",
+      "example": "Exchange currency before flying.",
+      "collocations": [
+        "foreign currency"
+      ],
+      "wordFamily": [
+        "current"
+      ]
+    },
+    {
+      "word": "cut back on",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Health",
+      "phonetic": "/kʌt bæk ɑːn/",
+      "meaning": "mengurangi",
+      "example": "Cut back on late-night scrolling.",
+      "collocations": [
+        "cut back on sugar"
+      ],
+      "wordFamily": [
+        "cut"
+      ]
+    },
+    {
+      "word": "dead tired",
+      "pos": "slang",
+      "level": "A2",
+      "topic": "Energy",
+      "phonetic": "/ded ˈtaɪərd/",
+      "meaning": "capek banget",
+      "example": "I was dead tired after running ten kilometers.",
+      "collocations": [
+        "feeling dead tired"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "deadline",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Work",
+      "phonetic": "/ˈdedlaɪn/",
+      "meaning": "batas waktu",
+      "example": "We met the project deadline.",
+      "collocations": [
+        "tight deadline"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "deal with",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Problem Solving",
+      "phonetic": "/diːl wɪð/",
+      "meaning": "menangani / berurusan dengan",
+      "example": "Let us deal with the most urgent issue first.",
+      "collocations": [
+        "deal with stress",
+        "deal with a problem"
+      ]
+    },
+    {
+      "word": "decide",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "Choices",
+      "phonetic": "/dɪˈsaɪd/",
+      "meaning": "memutuskan",
+      "example": "Have you decided which topic to study next?",
+      "collocations": [
+        "decide to",
+        "hard to decide"
+      ]
+    },
+    {
+      "word": "decline",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Communication",
+      "phonetic": "/dɪˈklaɪn/",
+      "meaning": "menolak dengan sopan / menurun",
+      "example": "He politely declined the invitation due to work.",
+      "collocations": [
+        "politely decline",
+        "sharp decline"
+      ]
+    },
+    {
+      "word": "definite",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Certainty",
+      "phonetic": "/ˈdefɪnət/",
+      "meaning": "pasti / jelas",
+      "example": "We need a definite answer before Friday.",
+      "collocations": [
+        "definite plan",
+        "nothing definite"
+      ]
+    },
+    {
+      "word": "delay",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Travel",
+      "phonetic": "/dɪˈleɪ/",
+      "meaning": "penundaan / keterlambatan",
+      "example": "Apologies for the slight delay in responding.",
+      "collocations": [
+        "without delay",
+        "flight delay"
+      ]
+    },
+    {
+      "word": "deliberately",
+      "pos": "adverb",
+      "level": "B2",
+      "topic": "Focus",
+      "phonetic": "/dɪˈlɪbərətli/",
+      "meaning": "secara sengaja & sadar",
+      "example": "Practice deliberately, not blindly.",
+      "collocations": [
+        "deliberately slow"
+      ],
+      "wordFamily": [
+        "deliberate"
+      ]
+    },
+    {
+      "word": "deliver",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Work",
+      "phonetic": "/dɪˈlɪvər/",
+      "meaning": "mengantarkan / menyampaikan hasil",
+      "example": "Our goal is to deliver a smooth user experience.",
+      "collocations": [
+        "deliver results",
+        "deliver a package"
+      ]
+    },
+    {
+      "word": "demonstrate",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Presentation",
+      "phonetic": "/ˈdemənstreɪt/",
+      "meaning": "mendemonstrasikan / membuktikan",
+      "example": "This example demonstrates how the rule works.",
+      "collocations": [
+        "clearly demonstrate",
+        "demonstrate a skill"
+      ]
+    },
+    {
+      "word": "depend on",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "topic": "Conditions",
+      "phonetic": "/dɪˈpend ɒn/",
+      "meaning": "bergantung pada",
+      "example": "Progress depends on how often you review.",
+      "collocations": [
+        "it depends on",
+        "depend heavily on"
+      ]
+    },
+    {
+      "word": "describe",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "Communication",
+      "phonetic": "/dɪˈskraɪb/",
+      "meaning": "menggambarkan / mendeskripsikan",
+      "example": "Try to describe your daily routine in English.",
+      "collocations": [
+        "describe in detail",
+        "hard to describe"
+      ]
+    },
+    {
+      "word": "determine",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Analysis",
+      "phonetic": "/dɪˈtɜːrmɪn/",
+      "meaning": "menentukan / menetapkan",
+      "example": "Your test score determines the next review interval.",
+      "collocations": [
+        "determine the cause",
+        "strongly determined"
+      ]
+    },
+    {
+      "word": "develop",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Growth",
+      "phonetic": "/dɪˈveləp/",
+      "meaning": "mengembangkan / membangun",
+      "example": "Listening daily helps develop natural intuition.",
+      "collocations": [
+        "develop a habit",
+        "develop software"
+      ]
+    },
+    {
+      "word": "diagnose",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Tech",
+      "phonetic": "/ˌdaɪəɡˈnoʊs/",
+      "meaning": "mendiagnosis masalah",
+      "example": "Logs help diagnose errors fast.",
+      "collocations": [
+        "diagnose an issue"
+      ],
+      "wordFamily": [
+        "diagnosis"
+      ]
+    },
+    {
+      "word": "distract",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Focus",
+      "phonetic": "/dɪˈstrækt/",
+      "meaning": "mengalihkan perhatian / mengganggu fokus",
+      "example": "Do not let small noises distract you.",
+      "collocations": [
+        "easily distracted",
+        "distract attention"
+      ]
+    },
+    {
+      "word": "diverse",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Society",
+      "phonetic": "/daɪˈvɜːrs/",
+      "meaning": "beragam / bervariasi",
+      "example": "Reading diverse topics expands your vocabulary fast.",
+      "collocations": [
+        "diverse background",
+        "widely diverse"
+      ]
+    },
+    {
+      "word": "doubt",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Certainty",
+      "phonetic": "/daʊt/",
+      "meaning": "keraguan",
+      "example": "Without a doubt, practice improves fluency.",
+      "collocations": [
+        "no doubt",
+        "beyond a doubt"
+      ]
+    },
+    {
+      "word": "down to",
+      "pos": "slang",
+      "level": "A2",
+      "topic": "Plans",
+      "phonetic": "/daʊn tuː/",
+      "meaning": "mau banget / ayo ikut",
+      "example": "Are you down to grab some iced coffee?",
+      "collocations": [
+        "down to hang out"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "eager",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Emotions",
+      "phonetic": "/ˈiːɡər/",
+      "meaning": "bersemangat / sangat ingin",
+      "example": "She is eager to try the new speaking mode.",
+      "collocations": [
+        "eager to learn",
+        "eager to help"
+      ]
+    },
+    {
+      "word": "effective",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Productivity",
+      "phonetic": "/ɪˈfektɪv/",
+      "meaning": "efektif / berhasil guna",
+      "example": "Spaced repetition is a proven, effective method.",
+      "collocations": [
+        "highly effective",
+        "cost-effective"
+      ]
+    },
+    {
+      "word": "efficient",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Productivity",
+      "phonetic": "/ɪˈfɪʃənt/",
+      "meaning": "efisien / hemat waktu dan tenaga",
+      "example": "Short focused sessions are more efficient than long ones.",
+      "collocations": [
+        "time-efficient",
+        "energy efficient"
+      ]
+    },
+    {
+      "word": "effortlessly",
+      "pos": "adverb",
+      "level": "B2",
+      "topic": "Manner",
+      "phonetic": "/ˈefərtləsli/",
+      "meaning": "dengan mudah",
+      "example": "Words will flow effortlessly.",
+      "collocations": [
+        "flow effortlessly"
+      ],
+      "wordFamily": [
+        "effortless"
+      ]
+    },
+    {
+      "word": "elaborate",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Communication",
+      "phonetic": "/ɪˈlæbəreɪt/",
+      "meaning": "menjelaskan lebih rinci",
+      "example": "Could you elaborate on your second point?",
+      "collocations": [
+        "elaborate on",
+        "carefully elaborate"
+      ]
+    },
+    {
+      "word": "empathy",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Social",
+      "phonetic": "/ˈempəθi/",
+      "meaning": "empati",
+      "example": "Empathy improves communication.",
+      "collocations": [
+        "deep empathy"
+      ],
+      "wordFamily": [
+        "empathetic"
+      ]
+    },
+    {
+      "word": "emphasize",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Communication",
+      "phonetic": "/ˈemfəsaɪz/",
+      "meaning": "menekankan / menggarisbawahi",
+      "example": "The speaker emphasized the value of clear writing.",
+      "collocations": [
+        "strongly emphasize",
+        "emphasize the importance"
+      ]
+    },
+    {
+      "word": "encourage",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Support",
+      "phonetic": "/ɪnˈkʌrɪdʒ/",
+      "meaning": "mendorong / menyemangati",
+      "example": "Good teachers encourage students to speak without fear.",
+      "collocations": [
+        "encourage someone",
+        "strongly encourage"
+      ]
+    },
+    {
+      "word": "encryption",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Security",
+      "phonetic": "/ɪnˈkrɪpʃn/",
+      "meaning": "enkripsi data",
+      "example": "End-to-end encryption protects chats.",
+      "collocations": [
+        "strong encryption"
+      ],
+      "wordFamily": [
+        "encrypt"
+      ]
+    },
+    {
+      "word": "end up",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Outcomes",
+      "phonetic": "/end ʌp/",
+      "meaning": "akhirnya menjadi / berujung pada",
+      "example": "We ended up learning twenty new words today.",
+      "collocations": [
+        "end up doing",
+        "end up staying"
+      ]
+    },
+    {
+      "word": "endurance",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Sports",
+      "phonetic": "/ɪnˈdʊrəns/",
+      "meaning": "ketahanan fisik & mental",
+      "example": "Marathons test pure endurance.",
+      "collocations": [
+        "endurance training"
+      ],
+      "wordFamily": [
+        "endure"
+      ]
+    },
+    {
+      "word": "enhance",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Improvement",
+      "phonetic": "/ɪnˈhæns/",
+      "meaning": "meningkatkan / memperkaya",
+      "example": "Audio playback enhances listening comprehension.",
+      "collocations": [
+        "enhance performance",
+        "enhance quality"
+      ]
+    },
+    {
+      "word": "enormous",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Size",
+      "phonetic": "/ɪˈnɔːrməs/",
+      "meaning": "sangat besar / luar biasa",
+      "example": "You have made enormous progress this month.",
+      "collocations": [
+        "enormous impact",
+        "enormous amount"
+      ]
+    },
+    {
+      "word": "ensure",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Quality",
+      "phonetic": "/ɪnˈʃʊər/",
+      "meaning": "memastikan / menjamin",
+      "example": "Double-check your spelling to ensure accuracy.",
+      "collocations": [
+        "ensure safety",
+        "ensure quality"
+      ]
+    },
+    {
+      "word": "essential",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "Core",
+      "phonetic": "/ɪˈsenʃl/",
+      "meaning": "sangat penting",
+      "example": "Listening is essential for accent.",
+      "collocations": [
+        "absolutely essential"
+      ],
+      "wordFamily": [
+        "essentially"
+      ]
+    },
+    {
+      "word": "evaluate",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Analysis",
+      "phonetic": "/ɪˈvæljueɪt/",
+      "meaning": "mengevaluasi / menilai",
+      "example": "The engine evaluates your pronunciation word by word.",
+      "collocations": [
+        "evaluate results",
+        "carefully evaluate"
+      ]
+    },
+    {
+      "word": "eventually",
+      "pos": "adverb",
+      "level": "B1",
+      "topic": "Time",
+      "phonetic": "/ɪˈventʃuəli/",
+      "meaning": "pada akhirnya",
+      "example": "Keep practicing and it will eventually feel natural.",
+      "collocations": [
+        "eventually succeed",
+        "will eventually"
+      ]
+    },
+    {
+      "word": "evidence",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Science",
+      "phonetic": "/ˈevɪdəns/",
+      "meaning": "bukti / petunjuk",
+      "example": "There is clear evidence that active recall works.",
+      "collocations": [
+        "clear evidence",
+        "scientific evidence"
+      ]
+    },
+    {
+      "word": "expand",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Growth",
+      "phonetic": "/ɪkˈspænd/",
+      "meaning": "memperluas / mengembangkan",
+      "example": "Reading articles helps expand your vocabulary.",
+      "collocations": [
+        "expand vocabulary",
+        "expand rapidly"
+      ]
+    },
+    {
+      "word": "expectation",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Mindset",
+      "phonetic": "/ˌekspekˈteɪʃən/",
+      "meaning": "harapan / ekspektasi",
+      "example": "Set realistic expectations when learning a new skill.",
+      "collocations": [
+        "meet expectations",
+        "high expectations"
+      ]
+    },
+    {
+      "word": "experience",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Life",
+      "phonetic": "/ɪkˈspɪəriəns/",
+      "meaning": "pengalaman",
+      "example": "Hands-on practice is the best learning experience.",
+      "collocations": [
+        "user experience",
+        "gain experience"
+      ]
+    },
+    {
+      "word": "explore",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Discovery",
+      "phonetic": "/ɪkˈsplɔːr/",
+      "meaning": "menjelajahi / mengeksplorasi",
+      "example": "Explore all categories in the memory map.",
+      "collocations": [
+        "explore options",
+        "explore the world"
+      ]
+    },
+    {
+      "word": "fair enough",
+      "pos": "slang",
+      "level": "A2",
+      "topic": "Agreement",
+      "phonetic": "/fer ɪˈnʌf/",
+      "meaning": "masuk akal juga / bisa dimengerti",
+      "example": "You prefer dark mode at night? Fair enough.",
+      "collocations": [
+        "that's fair enough"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "familiar",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Knowledge",
+      "phonetic": "/fəˈmɪliər/",
+      "meaning": "akrab / sudah dikenal",
+      "example": "This phrase sounds very familiar to me.",
+      "collocations": [
+        "familiar with",
+        "look familiar"
+      ]
+    },
+    {
+      "word": "feasible",
+      "pos": "adjective",
+      "level": "C1",
+      "topic": "Planning",
+      "phonetic": "/ˈfiːzəbəl/",
+      "meaning": "layak dilakukan / masuk akal",
+      "example": "Finishing the update tonight is completely feasible.",
+      "collocations": [
+        "economically feasible",
+        "technically feasible"
+      ]
+    },
+    {
+      "word": "feature",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Tech",
+      "phonetic": "/ˈfiːtʃər/",
+      "meaning": "fitur / ciri khas",
+      "example": "Offline audio playback is my favorite feature.",
+      "collocations": [
+        "key feature",
+        "new feature"
+      ]
+    },
+    {
+      "word": "feedback",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Work",
+      "phonetic": "/ˈfiːdbæk/",
+      "meaning": "umpan balik / masukan",
+      "example": "Honest feedback accelerates growth.",
+      "collocations": [
+        "constructive feedback"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "figure out",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Logic",
+      "phonetic": "/ˈfɪɡjər aʊt/",
+      "meaning": "menemukan solusi",
+      "example": "Figure out the root cause.",
+      "collocations": [
+        "figure out how"
+      ],
+      "wordFamily": [
+        "figure"
+      ]
+    },
+    {
+      "word": "flexible",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Work",
+      "phonetic": "/ˈfleksəbəl/",
+      "meaning": "fleksibel / luwes",
+      "example": "A flexible schedule lets you study anytime.",
+      "collocations": [
+        "flexible hours",
+        "stay flexible"
+      ]
+    },
+    {
+      "word": "flexing",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Social",
+      "phonetic": "/ˈfleksɪŋ/",
+      "meaning": "pamer pencapaian atau barang",
+      "example": "He is subtly flexing his 30-day study streak.",
+      "collocations": [
+        "stop flexing"
+      ],
+      "wordFamily": [
+        "flex"
+      ]
+    },
+    {
+      "word": "fluency",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Language",
+      "phonetic": "/ˈfluːənsi/",
+      "meaning": "kefasihan / kelancaran berbahasa",
+      "example": "Fluency grows through consistent speaking practice.",
+      "collocations": [
+        "build fluency",
+        "spoken fluency"
+      ]
+    },
+    {
+      "word": "fluent",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Language",
+      "phonetic": "/ˈfluːənt/",
+      "meaning": "fasih / lancar",
+      "example": "Become fluent through daily reps.",
+      "collocations": [
+        "fluent speaker"
+      ],
+      "wordFamily": [
+        "fluency"
+      ]
+    },
+    {
+      "word": "focus on",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "topic": "Productivity",
+      "phonetic": "/ˈfoʊkəs ɒn/",
+      "meaning": "berfokus pada",
+      "example": "Focus on progress rather than perfection.",
+      "collocations": [
+        "focus on quality",
+        "focus on one task"
+      ]
+    },
+    {
+      "word": "follow through",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "topic": "Habit",
+      "phonetic": "/ˈfɑːloʊ θruː/",
+      "meaning": "menuntaskan komitmen",
+      "example": "Follow through on your goals.",
+      "collocations": [
+        "follow through with"
+      ],
+      "wordFamily": [
+        "follow"
+      ]
+    },
+    {
+      "word": "follow up",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Work",
+      "phonetic": "/ˈfɒloʊ ʌp/",
+      "meaning": "menindaklanjuti",
+      "example": "I will follow up with an email tomorrow morning.",
+      "collocations": [
+        "follow up on",
+        "follow-up message"
+      ]
+    },
+    {
+      "word": "FOMO",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Social",
+      "phonetic": "/ˈfoʊmoʊ/",
+      "meaning": "takut ketinggalan tren/momen",
+      "example": "Delete social media for a day to beat FOMO.",
+      "collocations": [
+        "pure FOMO"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "fortunate",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Life",
+      "phonetic": "/ˈfɔːrtʃənət/",
+      "meaning": "beruntung",
+      "example": "We are fortunate to have supportive teammates.",
+      "collocations": [
+        "feel fortunate",
+        "fortunate enough"
+      ]
+    },
+    {
+      "word": "foster",
+      "pos": "verb",
+      "level": "C1",
+      "topic": "Social",
+      "phonetic": "/ˈfɑːstər/",
+      "meaning": "menumbuhkan / mendorong",
+      "example": "Good leaders foster trust.",
+      "collocations": [
+        "foster growth"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "friction",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Design",
+      "phonetic": "/ˈfrɪkʃn/",
+      "meaning": "hambatan / gesekan",
+      "example": "Good UX removes user friction.",
+      "collocations": [
+        "reduce friction"
+      ],
+      "wordFamily": [
+        "frictional"
+      ]
+    },
+    {
+      "word": "frustrated",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Emotions",
+      "phonetic": "/ˈfrʌstreɪtɪd/",
+      "meaning": "frustrasi / kesal karena hambatan",
+      "example": "Do not get frustrated when you forget a new word.",
+      "collocations": [
+        "feel frustrated",
+        "frustrated with"
+      ]
+    },
+    {
+      "word": "fundamental",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Concepts",
+      "phonetic": "/ˌfʌndəˈmentəl/",
+      "meaning": "mendasar / pokok",
+      "example": "Clear pronunciation is a fundamental speaking skill.",
+      "collocations": [
+        "fundamental principle",
+        "fundamental change"
+      ]
+    },
+    {
+      "word": "generate",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Tech",
+      "phonetic": "/ˈdʒenəreɪt/",
+      "meaning": "menghasilkan / membangkitkan",
+      "example": "The smart engine generates a personalized review queue.",
+      "collocations": [
+        "generate ideas",
+        "generate revenue"
+      ]
+    },
+    {
+      "word": "genuine",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Character",
+      "phonetic": "/ˈdʒenjuɪn/",
+      "meaning": "tulus / asli",
+      "example": "She showed genuine interest in our project.",
+      "collocations": [
+        "genuine effort",
+        "genuine leather"
+      ]
+    },
+    {
+      "word": "genuinely",
+      "pos": "adverb",
+      "level": "B2",
+      "topic": "Emotion",
+      "phonetic": "/ˈdʒenjuɪnli/",
+      "meaning": "sungguh-sungguh",
+      "example": "Stay genuinely interested.",
+      "collocations": [
+        "genuinely curious"
+      ],
+      "wordFamily": [
+        "genuine"
+      ]
+    },
+    {
+      "word": "get along",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "topic": "Relationships",
+      "phonetic": "/ɡet əˈlɒŋ/",
+      "meaning": "akrab / rukun dengan orang lain",
+      "example": "Everyone on the team gets along really well.",
+      "collocations": [
+        "get along with",
+        "get along well"
+      ]
+    },
+    {
+      "word": "get rid of",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Actions",
+      "phonetic": "/ɡet rɪd ɒv/",
+      "meaning": "menyingkirkan / menghilangkan",
+      "example": "This update gets rid of the annoying navigation bug.",
+      "collocations": [
+        "get rid of clutter",
+        "get rid of a habit"
+      ]
+    },
+    {
+      "word": "ghosting",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Social",
+      "phonetic": "/ˈɡoʊstɪŋ/",
+      "meaning": "menghilang tiba-tiba tanpa kabar",
+      "example": "He stopped replying and started ghosting the group.",
+      "collocations": [
+        "stop ghosting"
+      ],
+      "wordFamily": [
+        "ghost"
+      ]
+    },
+    {
+      "word": "give up",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "topic": "Mindset",
+      "phonetic": "/ɡɪv ʌp/",
+      "meaning": "menyerah / berhenti mencoba",
+      "example": "Never give up when a sentence feels tricky at first.",
+      "collocations": [
+        "never give up",
+        "give up easily"
+      ]
+    },
+    {
+      "word": "GOAT",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Praise",
+      "phonetic": "/ɡoʊt/",
+      "meaning": "terbaik sepanjang masa (Greatest of All Time)",
+      "example": "Kipchoge is undeniably the GOAT of marathon running.",
+      "collocations": [
+        "the absolute GOAT"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "gradually",
+      "pos": "adverb",
+      "level": "B1",
+      "topic": "Time",
+      "phonetic": "/ˈɡrædʒuəli/",
+      "meaning": "secara bertahap",
+      "example": "Fluency builds gradually.",
+      "collocations": [
+        "gradually improve"
+      ],
+      "wordFamily": [
+        "gradual"
+      ]
+    },
+    {
+      "word": "grateful",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "Emotions",
+      "phonetic": "/ˈɡreɪtfəl/",
+      "meaning": "bersyukur / berterima kasih",
+      "example": "I am grateful for all your helpful suggestions.",
+      "collocations": [
+        "grateful for",
+        "deeply grateful"
+      ]
+    },
+    {
+      "word": "gritty",
+      "pos": "adjective",
+      "level": "C1",
+      "topic": "Sports",
+      "phonetic": "/ˈɡrɪti/",
+      "meaning": "penuh daya juang",
+      "example": "The team won a gritty comeback.",
+      "collocations": [
+        "gritty performance"
+      ],
+      "wordFamily": [
+        "grit"
+      ]
+    },
+    {
+      "word": "guarantee",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Business",
+      "phonetic": "/ˌɡærənˈtiː/",
+      "meaning": "menjamin / memastikan",
+      "example": "Daily repetition guarantees stronger recall.",
+      "collocations": [
+        "guarantee success",
+        "money-back guarantee"
+      ]
+    },
+    {
+      "word": "habit",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "Daily",
+      "phonetic": "/ˈhæbɪt/",
+      "meaning": "kebiasaan",
+      "example": "Daily reading is a great habit.",
+      "collocations": [
+        "build a habit"
+      ],
+      "wordFamily": [
+        "habitual"
+      ]
+    },
+    {
+      "word": "handle",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Work",
+      "phonetic": "/ˈhændəl/",
+      "meaning": "menangani / mengelola",
+      "example": "The app handles offline storage smoothly.",
+      "collocations": [
+        "handle pressure",
+        "handle a situation"
       ]
     },
     {
@@ -337,7 +2289,7 @@
       "pos": "slang",
       "level": "A1",
       "topic": "Social",
-      "phonetic": "/h\u00e6\u014b a\u028at/",
+      "phonetic": "/hæŋ aʊt/",
       "meaning": "nongkrong / main bareng",
       "example": "We usually hang out at the cafe after class.",
       "collocations": [
@@ -348,176 +2300,11 @@
       ]
     },
     {
-      "word": "wing it",
-      "pos": "slang",
-      "level": "B2",
-      "topic": "Action",
-      "phonetic": "/w\u026a\u014b \u026at/",
-      "meaning": "jalanin spontan tanpa persiapan panjang",
-      "example": "I did not prepare a script, so I will just wing it.",
-      "collocations": [
-        "just wing it"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "call it a day",
-      "pos": "slang",
-      "level": "B1",
-      "topic": "Work",
-      "phonetic": "/k\u0254\u02d0l \u026at \u0259 de\u026a/",
-      "meaning": "sudahi dulu aktivitas hari ini",
-      "example": "We finished five units\u2014let us call it a day!",
-      "collocations": [
-        "let's call it a day"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "under the weather",
-      "pos": "slang",
-      "level": "B1",
-      "topic": "Health",
-      "phonetic": "/\u02c8\u028cnd\u0259r \u00f0\u0259 \u02c8we\u00f0\u0259r/",
-      "meaning": "merasa kurang enak badan",
-      "example": "I am feeling a bit under the weather today.",
-      "collocations": [
-        "feeling under the weather"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "keep it real",
-      "pos": "slang",
-      "level": "B1",
-      "topic": "Honesty",
-      "phonetic": "/ki\u02d0p \u026at ri\u02d0l/",
-      "meaning": "jujur apa adanya / tidak dibuat-buat",
-      "example": "I appreciate friends who always keep it real.",
-      "collocations": [
-        "always keep it real"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "fair enough",
-      "pos": "slang",
-      "level": "A2",
-      "topic": "Agreement",
-      "phonetic": "/fer \u026a\u02c8n\u028cf/",
-      "meaning": "masuk akal juga / bisa dimengerti",
-      "example": "You prefer dark mode at night? Fair enough.",
-      "collocations": [
-        "that's fair enough"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "sounds good",
-      "pos": "slang",
-      "level": "A1",
-      "topic": "Agreement",
-      "phonetic": "/sa\u028andz \u0261\u028ad/",
-      "meaning": "oke sip / kedengarannya bagus",
-      "example": "Practice for five minutes? Sounds good to me!",
-      "collocations": [
-        "sounds good"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "my treat",
-      "pos": "slang",
-      "level": "A2",
-      "topic": "Friendly",
-      "phonetic": "/ma\u026a tri\u02d0t/",
-      "meaning": "aku yang traktir",
-      "example": "Put your wallet away\u2014today is my treat.",
-      "collocations": [
-        "lunch is my treat"
-      ],
-      "wordFamily": [
-        "treat"
-      ]
-    },
-    {
-      "word": "long story short",
-      "pos": "slang",
-      "level": "B1",
-      "topic": "Storytelling",
-      "phonetic": "/l\u0254\u02d0\u014b \u02c8st\u0254\u02d0ri \u0283\u0254\u02d0rt/",
-      "meaning": "singkat cerita",
-      "example": "Long story short, we missed the bus and walked.",
-      "collocations": [
-        "to make a long story short"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "out of the blue",
-      "pos": "slang",
-      "level": "B2",
-      "topic": "Surprise",
-      "phonetic": "/a\u028at \u0259v \u00f0\u0259 blu\u02d0/",
-      "meaning": "tiba-tiba tanpa diduga",
-      "example": "An old friend texted me out of the blue.",
-      "collocations": [
-        "came out of the blue"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "dead tired",
-      "pos": "slang",
-      "level": "A2",
-      "topic": "Energy",
-      "phonetic": "/ded \u02c8ta\u026a\u0259rd/",
-      "meaning": "capek banget",
-      "example": "I was dead tired after running ten kilometers.",
-      "collocations": [
-        "feeling dead tired"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "broke",
-      "pos": "slang",
-      "level": "A2",
-      "topic": "Finance",
-      "phonetic": "/bro\u028ak/",
-      "meaning": "lagi bokek / tidak punya uang",
-      "example": "I cannot buy a new phone right now, I am broke.",
-      "collocations": [
-        "dead broke"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
       "word": "hangry",
       "pos": "slang",
       "level": "A2",
       "topic": "Mood",
-      "phonetic": "/\u02c8h\u00e6\u014b\u0261ri/",
+      "phonetic": "/ˈhæŋɡri/",
       "meaning": "marah karena lapar",
       "example": "Sorry I snapped earlier, I was just hangry.",
       "collocations": [
@@ -528,18 +2315,2496 @@
       ]
     },
     {
-      "word": "FOMO",
-      "pos": "slang",
+      "word": "hesitate",
+      "pos": "verb",
       "level": "B1",
-      "topic": "Social",
-      "phonetic": "/\u02c8fo\u028amo\u028a/",
-      "meaning": "takut ketinggalan tren/momen",
-      "example": "Delete social media for a day to beat FOMO.",
+      "topic": "Actions",
+      "phonetic": "/ˈhezɪteɪt/",
+      "meaning": "ragu-ragu",
+      "example": "Do not hesitate to speak up.",
       "collocations": [
-        "pure FOMO"
+        "hesitate to ask"
       ],
       "wordFamily": [
-        "\u2014"
+        "hesitation"
+      ]
+    },
+    {
+      "word": "highkey",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Vibes",
+      "phonetic": "/ˈhaɪkiː/",
+      "meaning": "terang-terangan / sangat",
+      "example": "I highkey love studying with lo-fi music.",
+      "collocations": [
+        "highkey agree"
+      ],
+      "wordFamily": [
+        "lowkey"
+      ]
+    },
+    {
+      "word": "highlight",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Presentation",
+      "phonetic": "/ˈhaɪlaɪt/",
+      "meaning": "menyoroti / menandai bagian penting",
+      "example": "The feedback highlights which words need more practice.",
+      "collocations": [
+        "highlight key points",
+        "career highlight"
+      ]
+    },
+    {
+      "word": "hit me up",
+      "pos": "slang",
+      "level": "A2",
+      "topic": "Social",
+      "phonetic": "/hɪt miː ʌp/",
+      "meaning": "kabari aku / hubungi aku nanti",
+      "example": "Hit me up whenever you are free tonight.",
+      "collocations": [
+        "hit me up later"
+      ],
+      "wordFamily": [
+        "HMU"
+      ]
+    },
+    {
+      "word": "honest",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "Character",
+      "phonetic": "/ˈɒnɪst/",
+      "meaning": "jujur",
+      "example": "To be honest, this feature saves a lot of time.",
+      "collocations": [
+        "to be honest",
+        "honest feedback"
+      ]
+    },
+    {
+      "word": "hyped",
+      "pos": "slang",
+      "level": "A2",
+      "topic": "Excitement",
+      "phonetic": "/haɪpt/",
+      "meaning": "semangat banget / antusias",
+      "example": "Everyone is hyped for the weekend match.",
+      "collocations": [
+        "super hyped"
+      ],
+      "wordFamily": [
+        "hype"
+      ]
+    },
+    {
+      "word": "identify",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Analysis",
+      "phonetic": "/aɪˈdentɪfaɪ/",
+      "meaning": "mengidentifikasi / mengenali",
+      "example": "Quickly identify weak words using the memory map.",
+      "collocations": [
+        "identify a problem",
+        "clearly identify"
+      ]
+    },
+    {
+      "word": "ignore",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Behavior",
+      "phonetic": "/ɪɡˈnɔːr/",
+      "meaning": "mengabaikan",
+      "example": "Do not ignore small pronunciation errors.",
+      "collocations": [
+        "ignore warnings",
+        "completely ignore"
+      ]
+    },
+    {
+      "word": "illustrate",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Explanation",
+      "phonetic": "/ˈɪləstreɪt/",
+      "meaning": "mengilustrasikan / memberi contoh",
+      "example": "Personal sentences illustrate how a word is used.",
+      "collocations": [
+        "illustrate a point",
+        "clearly illustrate"
+      ]
+    },
+    {
+      "word": "immediate",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Time",
+      "phonetic": "/ɪˈmiːdiət/",
+      "meaning": "segera / langsung",
+      "example": "You get immediate feedback after every recording.",
+      "collocations": [
+        "immediate action",
+        "immediate response"
+      ]
+    },
+    {
+      "word": "implement",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Tech",
+      "phonetic": "/ˈɪmplɪment/",
+      "meaning": "menerapkan",
+      "example": "Implement offline caching first.",
+      "collocations": [
+        "implement a plan"
+      ],
+      "wordFamily": [
+        "implementation"
+      ]
+    },
+    {
+      "word": "improve",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "Growth",
+      "phonetic": "/ɪmˈpruːv/",
+      "meaning": "meningkatkan / membaik",
+      "example": "Your listening score will improve with daily briefs.",
+      "collocations": [
+        "improve skills",
+        "steadily improve"
+      ]
+    },
+    {
+      "word": "improvise",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Speech",
+      "phonetic": "/ˈɪmprəvaɪz/",
+      "meaning": "berimprovisasi",
+      "example": "Speakers learn to improvise smoothly.",
+      "collocations": [
+        "improvise replies"
+      ],
+      "wordFamily": [
+        "improvisation"
+      ]
+    },
+    {
+      "word": "in charge of",
+      "pos": "idiom",
+      "level": "B1",
+      "topic": "Work",
+      "phonetic": "/ɪn tʃɑːrdʒ ɒv/",
+      "meaning": "bertanggung jawab atas",
+      "example": "She is in charge of testing the mobile interface.",
+      "collocations": [
+        "put in charge of",
+        "person in charge"
+      ]
+    },
+    {
+      "word": "inevitable",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Logic",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "meaning": "tak terhindarkan",
+      "example": "Mistakes are inevitable when learning.",
+      "collocations": [
+        "almost inevitable"
+      ],
+      "wordFamily": [
+        "inevitably"
+      ]
+    },
+    {
+      "word": "influence",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Society",
+      "phonetic": "/ˈɪnfluəns/",
+      "meaning": "memengaruhi",
+      "example": "Good habits positively influence your confidence.",
+      "collocations": [
+        "strongly influence",
+        "positive influence"
+      ]
+    },
+    {
+      "word": "ingredient",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Food",
+      "phonetic": "/ɪnˈɡriːdiənt/",
+      "meaning": "bahan masakan",
+      "example": "Fresh ingredients make better food.",
+      "collocations": [
+        "key ingredient"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "initiative",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Work",
+      "phonetic": "/ɪˈnɪʃətɪv/",
+      "meaning": "inisiatif / prakarsa",
+      "example": "Taking initiative shows strong leadership.",
+      "collocations": [
+        "take the initiative",
+        "new initiative"
+      ]
+    },
+    {
+      "word": "insight",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Analysis",
+      "phonetic": "/ˈɪnsaɪt/",
+      "meaning": "wawasan mendalam / pemahaman",
+      "example": "Analytics give clear insight into your study streak.",
+      "collocations": [
+        "valuable insight",
+        "gain insight"
+      ]
+    },
+    {
+      "word": "inspire",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Motivation",
+      "phonetic": "/ɪnˈspaɪər/",
+      "meaning": "menginspirasi",
+      "example": "Great stories inspire people to keep growing.",
+      "collocations": [
+        "inspire confidence",
+        "deeply inspire"
+      ]
+    },
+    {
+      "word": "install",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Tech",
+      "phonetic": "/ɪnˈstɔːl/",
+      "meaning": "memasang / menginstal",
+      "example": "You can install this web app directly on your home screen.",
+      "collocations": [
+        "install an app",
+        "install updates"
+      ]
+    },
+    {
+      "word": "instinctively",
+      "pos": "adverb",
+      "level": "C1",
+      "topic": "Action",
+      "phonetic": "/ɪnˈstɪŋktɪvli/",
+      "meaning": "secara naluriah",
+      "example": "You will reply instinctively.",
+      "collocations": [
+        "react instinctively"
+      ],
+      "wordFamily": [
+        "instinct"
+      ]
+    },
+    {
+      "word": "intend",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Plans",
+      "phonetic": "/ɪnˈtend/",
+      "meaning": "bermaksud / berniat",
+      "example": "I intend to finish two units before lunch.",
+      "collocations": [
+        "intend to",
+        "fully intend"
+      ]
+    },
+    {
+      "word": "interpret",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Language",
+      "phonetic": "/ɪnˈtɜːrprət/",
+      "meaning": "menafsirkan / menerjemahkan lisan",
+      "example": "Context helps you interpret unfamiliar phrases.",
+      "collocations": [
+        "interpret data",
+        "correctly interpret"
+      ]
+    },
+    {
+      "word": "interrupt",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Conversation",
+      "phonetic": "/ˌɪntəˈrʌpt/",
+      "meaning": "menyela / memotong pembicaraan",
+      "example": "Sorry to interrupt, may I add one quick note?",
+      "collocations": [
+        "sorry to interrupt",
+        "interrupt a call"
+      ]
+    },
+    {
+      "word": "intuitive",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Design",
+      "phonetic": "/ɪnˈtuːɪtɪv/",
+      "meaning": "mudah dipahami",
+      "example": "Clean UI feels intuitive.",
+      "collocations": [
+        "intuitive design"
+      ],
+      "wordFamily": [
+        "intuitively"
+      ]
+    },
+    {
+      "word": "itinerary",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Travel",
+      "phonetic": "/aɪˈtɪnəreri/",
+      "meaning": "rencana perjalanan",
+      "example": "Check our flight itinerary first.",
+      "collocations": [
+        "travel itinerary"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "journal",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Writing",
+      "phonetic": "/ˈdʒɜːrnəl/",
+      "meaning": "jurnal / buku catatan harian",
+      "example": "Writing a short daily journal builds active vocabulary.",
+      "collocations": [
+        "keep a journal",
+        "daily journal"
+      ]
+    },
+    {
+      "word": "justify",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Logic",
+      "phonetic": "/ˈdʒʌstɪfaɪ/",
+      "meaning": "membenarkan / memberi alasan kuat",
+      "example": "Can you justify why this option is better?",
+      "collocations": [
+        "justify a decision",
+        "hard to justify"
+      ]
+    },
+    {
+      "word": "keen on",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Preferences",
+      "phonetic": "/kiːn ɒn/",
+      "meaning": "sangat tertarik / gemar",
+      "example": "He is very keen on learning conversational English.",
+      "collocations": [
+        "keen on learning",
+        "not very keen"
+      ]
+    },
+    {
+      "word": "keep in mind",
+      "pos": "idiom",
+      "level": "B1",
+      "topic": "Memory",
+      "phonetic": "/kiːp ɪn maɪnd/",
+      "meaning": "mengingat / memperhatikan",
+      "example": "Keep in mind that pronunciation improves with repetition.",
+      "collocations": [
+        "always keep in mind",
+        "worth keeping in mind"
+      ]
+    },
+    {
+      "word": "keep it real",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Honesty",
+      "phonetic": "/kiːp ɪt riːl/",
+      "meaning": "jujur apa adanya / tidak dibuat-buat",
+      "example": "I appreciate friends who always keep it real.",
+      "collocations": [
+        "always keep it real"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "keep up",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Habit",
+      "phonetic": "/kiːp ʌp/",
+      "meaning": "mempertahankan ritme",
+      "example": "Keep up the daily streak!",
+      "collocations": [
+        "keep up with"
+      ],
+      "wordFamily": [
+        "keep"
+      ]
+    },
+    {
+      "word": "knowledge",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Learning",
+      "phonetic": "/ˈnɒlɪdʒ/",
+      "meaning": "pengetahuan",
+      "example": "Sharing knowledge strengthens your own understanding.",
+      "collocations": [
+        "general knowledge",
+        "practical knowledge"
+      ]
+    },
+    {
+      "word": "launch",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Tech",
+      "phonetic": "/lɔːntʃ/",
+      "meaning": "meluncurkan / memulai",
+      "example": "We are ready to launch the updated version.",
+      "collocations": [
+        "launch a product",
+        "launch a campaign"
+      ]
+    },
+    {
+      "word": "legit",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Authenticity",
+      "phonetic": "/lɪˈdʒɪt/",
+      "meaning": "asli / beneran keren / terpercaya",
+      "example": "This offline dictionary is legit helpful.",
+      "collocations": [
+        "legit good"
+      ],
+      "wordFamily": [
+        "legitimate"
+      ]
+    },
+    {
+      "word": "leverage",
+      "pos": "verb",
+      "level": "C1",
+      "topic": "Business",
+      "phonetic": "/ˈlevərɪdʒ/",
+      "meaning": "memanfaatkan secara maksimal",
+      "example": "Leverage small tools for big wins.",
+      "collocations": [
+        "leverage technology"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "likely",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Probability",
+      "phonetic": "/ˈlaɪkli/",
+      "meaning": "kemungkinan besar",
+      "example": "You are more likely to remember words you use in sentences.",
+      "collocations": [
+        "most likely",
+        "highly likely"
+      ]
+    },
+    {
+      "word": "limit",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Rules",
+      "phonetic": "/ˈlɪmɪt/",
+      "meaning": "batas / batasan",
+      "example": "Push your comfort limit a little bit every day.",
+      "collocations": [
+        "time limit",
+        "no limit"
+      ]
+    },
+    {
+      "word": "long story short",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Storytelling",
+      "phonetic": "/lɔːŋ ˈstɔːri ʃɔːrt/",
+      "meaning": "singkat cerita",
+      "example": "Long story short, we missed the bus and walked.",
+      "collocations": [
+        "to make a long story short"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "look forward to",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "topic": "Communication",
+      "phonetic": "/lʊk ˈfɔːrwərd tuː/",
+      "meaning": "menantikan dengan antusias",
+      "example": "I look forward to hearing your thoughts.",
+      "collocations": [
+        "look forward to seeing",
+        "look forward to hearing"
+      ]
+    },
+    {
+      "word": "look into",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Research",
+      "phonetic": "/lʊk ˈɪntuː/",
+      "meaning": "menyelidiki / mendalami",
+      "example": "I will look into that topic.",
+      "collocations": [
+        "look into details"
+      ],
+      "wordFamily": [
+        "look"
+      ]
+    },
+    {
+      "word": "lowkey",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Vibes",
+      "phonetic": "/ˈloʊkiː/",
+      "meaning": "diam-diam / agak / sebenarnya",
+      "example": "I am lowkey excited to try this feature.",
+      "collocations": [
+        "lowkey excited",
+        "lowkey tired"
+      ],
+      "wordFamily": [
+        "highkey"
+      ]
+    },
+    {
+      "word": "luggage",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Travel",
+      "phonetic": "/ˈlʌɡɪdʒ/",
+      "meaning": "bagasi / koper",
+      "example": "Pack light luggage for short trips.",
+      "collocations": [
+        "carry-on luggage"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "maintain",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Habits",
+      "phonetic": "/meɪnˈteɪn/",
+      "meaning": "mempertahankan / merawat",
+      "example": "Reviewing daily helps maintain a long study streak.",
+      "collocations": [
+        "maintain a streak",
+        "maintain quality"
+      ]
+    },
+    {
+      "word": "make sense",
+      "pos": "idiom",
+      "level": "A2",
+      "topic": "Logic",
+      "phonetic": "/meɪk sens/",
+      "meaning": "masuk akal / mudah dipahami",
+      "example": "The explanation makes complete sense now.",
+      "collocations": [
+        "make total sense",
+        "does not make sense"
+      ]
+    },
+    {
+      "word": "manage",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Work",
+      "phonetic": "/ˈmænɪdʒ/",
+      "meaning": "mengelola / berhasil melakukan",
+      "example": "How do you manage your study time every day?",
+      "collocations": [
+        "manage time",
+        "manage to finish"
+      ]
+    },
+    {
+      "word": "mandatory",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Rules",
+      "phonetic": "/ˈmændətɔːri/",
+      "meaning": "wajib / harus dilakukan",
+      "example": "Safety checks are mandatory before deployment.",
+      "collocations": [
+        "mandatory requirement",
+        "make mandatory"
+      ]
+    },
+    {
+      "word": "meanwhile",
+      "pos": "adverb",
+      "level": "B1",
+      "topic": "Time",
+      "phonetic": "/ˈmiːnwaɪl/",
+      "meaning": "sementara itu",
+      "example": "The audio is loading; meanwhile, read the transcript.",
+      "collocations": [
+        "in the meanwhile",
+        "meanwhile back"
+      ]
+    },
+    {
+      "word": "measure",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Analysis",
+      "phonetic": "/ˈmeʒər/",
+      "meaning": "mengukur",
+      "example": "Three separate metrics measure your speaking accuracy.",
+      "collocations": [
+        "measure progress",
+        "measure performance"
+      ]
+    },
+    {
+      "word": "memorize",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Learning",
+      "phonetic": "/ˈmeməraɪz/",
+      "meaning": "menghafal",
+      "example": "Do not just memorize words; use them in context.",
+      "collocations": [
+        "memorize vocabulary",
+        "easy to memorize"
+      ]
+    },
+    {
+      "word": "mention",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Communication",
+      "phonetic": "/ˈmenʃən/",
+      "meaning": "menyebutkan",
+      "example": "As mentioned earlier, all words are sorted alphabetically.",
+      "collocations": [
+        "worth mentioning",
+        "not to mention"
+      ]
+    },
+    {
+      "word": "meticulous",
+      "pos": "adjective",
+      "level": "C1",
+      "topic": "Character",
+      "phonetic": "/məˈtɪkjələs/",
+      "meaning": "sangat teliti",
+      "example": "Meticulous notes aid revision.",
+      "collocations": [
+        "meticulous attention"
+      ],
+      "wordFamily": [
+        "meticulously"
+      ]
+    },
+    {
+      "word": "milestone",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Progress",
+      "phonetic": "/ˈmaɪlstoʊn/",
+      "meaning": "tonggak pencapaian",
+      "example": "Reaching 100 words is a milestone.",
+      "collocations": [
+        "key milestone"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "mindset",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Psychology",
+      "phonetic": "/ˈmaɪndset/",
+      "meaning": "pola pikir",
+      "example": "A growth mindset turns errors into learning fuel.",
+      "collocations": [
+        "growth mindset",
+        "positive mindset"
+      ]
+    },
+    {
+      "word": "mitigate",
+      "pos": "verb",
+      "level": "C1",
+      "topic": "Risk",
+      "phonetic": "/ˈmɪtɪɡeɪt/",
+      "meaning": "mengurangi risiko",
+      "example": "Backups mitigate data loss.",
+      "collocations": [
+        "mitigate risk"
+      ],
+      "wordFamily": [
+        "mitigation"
+      ]
+    },
+    {
+      "word": "momentum",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Growth",
+      "phonetic": "/moʊˈmentəm/",
+      "meaning": "momentum / dorongan",
+      "example": "Keep your learning momentum alive.",
+      "collocations": [
+        "gain momentum"
+      ],
+      "wordFamily": [
+        "momentous"
+      ]
+    },
+    {
+      "word": "motivate",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Psychology",
+      "phonetic": "/ˈmoʊtɪveɪt/",
+      "meaning": "memotivasi",
+      "example": "Seeing visible progress motivates you to keep going.",
+      "collocations": [
+        "highly motivated",
+        "motivate others"
+      ]
+    },
+    {
+      "word": "my bad",
+      "pos": "slang",
+      "level": "A1",
+      "topic": "Apology",
+      "phonetic": "/maɪ bæd/",
+      "meaning": "maaf salahku / khilaf",
+      "example": "My bad, I forgot to reply to your text.",
+      "collocations": [
+        "oops, my bad"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "my treat",
+      "pos": "slang",
+      "level": "A2",
+      "topic": "Friendly",
+      "phonetic": "/maɪ triːt/",
+      "meaning": "aku yang traktir",
+      "example": "Put your wallet away—today is my treat.",
+      "collocations": [
+        "lunch is my treat"
+      ],
+      "wordFamily": [
+        "treat"
+      ]
+    },
+    {
+      "word": "navigate",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Tech",
+      "phonetic": "/ˈnævɪɡeɪt/",
+      "meaning": "menavigasi / berpindah menu",
+      "example": "A clean bar makes it easy to navigate the app.",
+      "collocations": [
+        "navigate smoothly",
+        "navigate a menu"
+      ]
+    },
+    {
+      "word": "necessary",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "Importance",
+      "phonetic": "/ˈnesəseri/",
+      "meaning": "perlu / dibutuhkan",
+      "example": "Only keep the features that are truly necessary.",
+      "collocations": [
+        "if necessary",
+        "necessary steps"
+      ]
+    },
+    {
+      "word": "negotiate",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Work",
+      "phonetic": "/nɪˈɡoʊʃieɪt/",
+      "meaning": "bernegosiasi",
+      "example": "Learn to negotiate calmly.",
+      "collocations": [
+        "negotiate terms"
+      ],
+      "wordFamily": [
+        "negotiation"
+      ]
+    },
+    {
+      "word": "no cap",
+      "pos": "slang",
+      "level": "A2",
+      "topic": "Daily Chat",
+      "phonetic": "/noʊ kæp/",
+      "meaning": "serius / tidak bohong (beneran)",
+      "example": "That new update is super fast, no cap.",
+      "collocations": [
+        "for real, no cap"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "no worries",
+      "pos": "slang",
+      "level": "A1",
+      "topic": "Friendly",
+      "phonetic": "/noʊ ˈwɜːriz/",
+      "meaning": "santai saja / tidak masalah",
+      "example": "No worries at all, take your time!",
+      "collocations": [
+        "no worries mate"
+      ],
+      "wordFamily": [
+        "worry"
+      ]
+    },
+    {
+      "word": "notice",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Perception",
+      "phonetic": "/ˈnoʊtɪs/",
+      "meaning": "memperhatikan / menyadari",
+      "example": "Did you notice how much faster the page loads now?",
+      "collocations": [
+        "notice a difference",
+        "hard not to notice"
+      ]
+    },
+    {
+      "word": "nuance",
+      "pos": "noun",
+      "level": "C1",
+      "topic": "Language",
+      "phonetic": "/ˈnuːɑːns/",
+      "meaning": "nuansa makna halus",
+      "example": "Context reveals subtle nuances.",
+      "collocations": [
+        "subtle nuance"
+      ],
+      "wordFamily": [
+        "nuanced"
+      ]
+    },
+    {
+      "word": "objective",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Goals",
+      "phonetic": "/əbˈdʒektɪv/",
+      "meaning": "tujuan utama / sasaran",
+      "example": "Our main objective is effortless daily speaking.",
+      "collocations": [
+        "clear objective",
+        "achieve an objective"
+      ]
+    },
+    {
+      "word": "observe",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Science",
+      "phonetic": "/əbˈzɜːrv/",
+      "meaning": "mengamati",
+      "example": "Observe how native speakers link words together.",
+      "collocations": [
+        "observe closely",
+        "observe patterns"
+      ]
+    },
+    {
+      "word": "obstacle",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Growth",
+      "phonetic": "/ˈɒbstəkəl/",
+      "meaning": "rintangan / penghalang",
+      "example": "Turn every obstacle into a stepping stone.",
+      "collocations": [
+        "overcome an obstacle",
+        "major obstacle"
+      ]
+    },
+    {
+      "word": "obvious",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Clarity",
+      "phonetic": "/ˈɒbviəs/",
+      "meaning": "jelas terlihat / nyata",
+      "example": "The improvement in your pronunciation is obvious.",
+      "collocations": [
+        "obvious reason",
+        "fairly obvious"
+      ]
+    },
+    {
+      "word": "on point",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Compliment",
+      "phonetic": "/ɑːn pɔɪnt/",
+      "meaning": "pas banget / keren & akurat",
+      "example": "Your pronunciation was completely on point today!",
+      "collocations": [
+        "always on point"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "on the same page",
+      "pos": "idiom",
+      "level": "B1",
+      "topic": "Teamwork",
+      "phonetic": "/ɒn ðə seɪm peɪdʒ/",
+      "meaning": "sepaham / satu pemikiran",
+      "example": "Let us have a quick sync to make sure we are on the same page.",
+      "collocations": [
+        "get on the same page",
+        "stay on the same page"
+      ]
+    },
+    {
+      "word": "opportunity",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Career",
+      "phonetic": "/ˌɒpərˈtuːnəti/",
+      "meaning": "kesempatan / peluang",
+      "example": "Every conversation is an opportunity to practice.",
+      "collocations": [
+        "great opportunity",
+        "miss an opportunity"
+      ]
+    },
+    {
+      "word": "organize",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Productivity",
+      "phonetic": "/ˈɔːrɡənaɪz/",
+      "meaning": "mengatur / mengorganisasi",
+      "example": "Organize your vocabulary list from A to Z.",
+      "collocations": [
+        "well organized",
+        "organize notes"
+      ]
+    },
+    {
+      "word": "out of the blue",
+      "pos": "slang",
+      "level": "B2",
+      "topic": "Surprise",
+      "phonetic": "/aʊt əv ðə bluː/",
+      "meaning": "tiba-tiba tanpa diduga",
+      "example": "An old friend texted me out of the blue.",
+      "collocations": [
+        "came out of the blue"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "outcome",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Work",
+      "phonetic": "/ˈaʊtkʌm/",
+      "meaning": "hasil akhir",
+      "example": "Focus on the long-term outcome.",
+      "collocations": [
+        "positive outcome"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "overcome",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Growth",
+      "phonetic": "/ˌoʊvərˈkʌm/",
+      "meaning": "mengatasi",
+      "example": "Overcome speaking anxiety daily.",
+      "collocations": [
+        "overcome fear"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "paradox",
+      "pos": "noun",
+      "level": "C1",
+      "topic": "Logic",
+      "phonetic": "/ˈpærədɑːks/",
+      "meaning": "paradoks",
+      "example": "Choice overload is a modern paradox.",
+      "collocations": [
+        "interesting paradox"
+      ],
+      "wordFamily": [
+        "paradoxical"
+      ]
+    },
+    {
+      "word": "participate",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Social",
+      "phonetic": "/pɑːrˈtɪsɪpeɪt/",
+      "meaning": "berpartisipasi / ikut serta",
+      "example": "Everyone is welcome to participate in the discussion.",
+      "collocations": [
+        "participate actively",
+        "participate in"
+      ]
+    },
+    {
+      "word": "patient",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "Character",
+      "phonetic": "/ˈpeɪʃənt/",
+      "meaning": "sabar",
+      "example": "Be patient with yourself while building a new skill.",
+      "collocations": [
+        "be patient",
+        "patient listener"
+      ]
+    },
+    {
+      "word": "pattern",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Analysis",
+      "phonetic": "/ˈpætərn/",
+      "meaning": "pola / corak",
+      "example": "Notice the sentence pattern in these examples.",
+      "collocations": [
+        "common pattern",
+        "recognize a pattern"
+      ]
+    },
+    {
+      "word": "pedestrian",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "City",
+      "phonetic": "/pəˈdestriən/",
+      "meaning": "pejalan kaki",
+      "example": "Pedestrians have the right of way.",
+      "collocations": [
+        "pedestrian zone"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "perceive",
+      "pos": "verb",
+      "level": "C1",
+      "topic": "Psychology",
+      "phonetic": "/pərˈsiːv/",
+      "meaning": "memandang / menangkap kesan",
+      "example": "How we perceive mistakes affects how fast we learn.",
+      "collocations": [
+        "widely perceived",
+        "perceive differently"
+      ]
+    },
+    {
+      "word": "permanent",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Time",
+      "phonetic": "/ˈpɜːrmənənt/",
+      "meaning": "permanen / tetap",
+      "example": "Spaced repetition moves words into permanent memory.",
+      "collocations": [
+        "permanent memory",
+        "permanent solution"
+      ]
+    },
+    {
+      "word": "persist",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Mindset",
+      "phonetic": "/pərˈsɪst/",
+      "meaning": "bertahan / gigih",
+      "example": "Persist even when progress feels slow.",
+      "collocations": [
+        "persist in"
+      ],
+      "wordFamily": [
+        "persistence"
+      ]
+    },
+    {
+      "word": "perspective",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Mindset",
+      "phonetic": "/pərˈspektɪv/",
+      "meaning": "sudut pandang",
+      "example": "Travel gives a fresh perspective.",
+      "collocations": [
+        "fresh perspective"
+      ],
+      "wordFamily": [
+        "perspectively"
+      ]
+    },
+    {
+      "word": "piece of cake",
+      "pos": "slang",
+      "level": "A2",
+      "topic": "Idiom",
+      "phonetic": "/piːs əv keɪk/",
+      "meaning": "gampang banget",
+      "example": "Once you practice daily, speaking becomes a piece of cake.",
+      "collocations": [
+        "total piece of cake"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "pivotal",
+      "pos": "adjective",
+      "level": "C1",
+      "topic": "History",
+      "phonetic": "/ˈpɪvətl/",
+      "meaning": "sangat menentukan",
+      "example": "That match was a pivotal moment.",
+      "collocations": [
+        "pivotal role"
+      ],
+      "wordFamily": [
+        "pivot"
+      ]
+    },
+    {
+      "word": "point out",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Speech",
+      "phonetic": "/pɔɪnt aʊt/",
+      "meaning": "menunjukkan / menyoroti",
+      "example": "Thanks for pointing that out.",
+      "collocations": [
+        "point out details"
+      ],
+      "wordFamily": [
+        "point"
+      ]
+    },
+    {
+      "word": "practical",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Utility",
+      "phonetic": "/ˈpræktɪkəl/",
+      "meaning": "praktis / berguna langsung",
+      "example": "Learn practical phrases you can use right away.",
+      "collocations": [
+        "practical advice",
+        "practical example"
+      ]
+    },
+    {
+      "word": "pragmatic",
+      "pos": "adjective",
+      "level": "C1",
+      "topic": "Mindset",
+      "phonetic": "/præɡˈmætɪk/",
+      "meaning": "praktis & realistis",
+      "example": "Take a pragmatic approach first.",
+      "collocations": [
+        "pragmatic solution"
+      ],
+      "wordFamily": [
+        "pragmatically"
+      ]
+    },
+    {
+      "word": "precise",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Accuracy",
+      "phonetic": "/prɪˈsaɪs/",
+      "meaning": "tepat / presisi",
+      "example": "Try to use precise words when describing bugs.",
+      "collocations": [
+        "precise timing",
+        "to be precise"
+      ]
+    },
+    {
+      "word": "predict",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Analysis",
+      "phonetic": "/prɪˈdɪkt/",
+      "meaning": "memprediksi / meramalkan",
+      "example": "The algorithm predicts when you might forget a word.",
+      "collocations": [
+        "predict the future",
+        "hard to predict"
+      ]
+    },
+    {
+      "word": "predominantly",
+      "pos": "adverb",
+      "level": "C1",
+      "topic": "Degree",
+      "phonetic": "/prɪˈdɑːmɪnəntli/",
+      "meaning": "sebagian besar",
+      "example": "Focus predominantly on speaking.",
+      "collocations": [
+        "predominantly used"
+      ],
+      "wordFamily": [
+        "predominant"
+      ]
+    },
+    {
+      "word": "prefer",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "Preferences",
+      "phonetic": "/prɪˈfɜːr/",
+      "meaning": "lebih menyukai",
+      "example": "Do you prefer studying in the morning or at night?",
+      "collocations": [
+        "prefer to",
+        "would prefer"
+      ]
+    },
+    {
+      "word": "prioritize",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Work",
+      "phonetic": "/praɪˈɔːrətaɪz/",
+      "meaning": "memprioritaskan",
+      "example": "Prioritize high-impact habits.",
+      "collocations": [
+        "prioritize tasks"
+      ],
+      "wordFamily": [
+        "priority"
+      ]
+    },
+    {
+      "word": "priority",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Productivity",
+      "phonetic": "/praɪˈɒrəti/",
+      "meaning": "prioritas / hal utama",
+      "example": "Weak words get top priority in your review queue.",
+      "collocations": [
+        "top priority",
+        "set priorities"
+      ]
+    },
+    {
+      "word": "procedure",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Work",
+      "phonetic": "/prəˈsiːdʒər/",
+      "meaning": "prosedur / tata cara",
+      "example": "Follow the step-by-step procedure carefully.",
+      "collocations": [
+        "standard procedure",
+        "follow a procedure"
+      ]
+    },
+    {
+      "word": "proficient",
+      "pos": "adjective",
+      "level": "C1",
+      "topic": "Skills",
+      "phonetic": "/prəˈfɪʃənt/",
+      "meaning": "mahir / cakap sekali",
+      "example": "She became proficient in English within a year.",
+      "collocations": [
+        "proficient in",
+        "highly proficient"
+      ]
+    },
+    {
+      "word": "profound",
+      "pos": "adjective",
+      "level": "C1",
+      "topic": "Mindset",
+      "phonetic": "/prəˈfaʊnd/",
+      "meaning": "mendalam",
+      "example": "Small habits have profound impact.",
+      "collocations": [
+        "profound impact"
+      ],
+      "wordFamily": [
+        "profoundly"
+      ]
+    },
+    {
+      "word": "pull off",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "topic": "Sports",
+      "phonetic": "/pʊl ɔːf/",
+      "meaning": "berhasil melakukan hal sulit",
+      "example": "They pulled off a huge comeback.",
+      "collocations": [
+        "pull off a win"
+      ],
+      "wordFamily": [
+        "pull"
+      ]
+    },
+    {
+      "word": "purpose",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Goals",
+      "phonetic": "/ˈpɜːrpəs/",
+      "meaning": "tujuan / maksud",
+      "example": "Every button in the app serves a clear purpose.",
+      "collocations": [
+        "sense of purpose",
+        "on purpose"
+      ]
+    },
+    {
+      "word": "put off",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Habits",
+      "phonetic": "/pʊt ɒf/",
+      "meaning": "menunda-nunda",
+      "example": "Do not put off today's review until tomorrow.",
+      "collocations": [
+        "put off a task",
+        "stop putting off"
+      ]
+    },
+    {
+      "word": "qualified",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Career",
+      "phonetic": "/ˈkwɒlɪfaɪd/",
+      "meaning": "memenuhi syarat / kompeten",
+      "example": "She is well qualified to lead the engineering team.",
+      "collocations": [
+        "highly qualified",
+        "qualified for"
+      ]
+    },
+    {
+      "word": "quick fix",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Problem Solving",
+      "phonetic": "/kwɪk fɪks/",
+      "meaning": "perbaikan cepat / solusi instan",
+      "example": "We need a lasting solution, not just a quick fix.",
+      "collocations": [
+        "no quick fix",
+        "temporary quick fix"
+      ]
+    },
+    {
+      "word": "random",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Math",
+      "phonetic": "/ˈrændəm/",
+      "meaning": "acak",
+      "example": "Quiz options are shuffled so the order is never predictable.",
+      "collocations": [
+        "random order",
+        "at random"
+      ]
+    },
+    {
+      "word": "rapidly",
+      "pos": "adverb",
+      "level": "B1",
+      "topic": "Speed",
+      "phonetic": "/ˈræpɪdli/",
+      "meaning": "dengan cepat / pesat",
+      "example": "Your vocabulary grows rapidly when you read daily.",
+      "collocations": [
+        "grow rapidly",
+        "change rapidly"
+      ]
+    },
+    {
+      "word": "realistic",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Mindset",
+      "phonetic": "/ˌriːəˈlɪstɪk/",
+      "meaning": "realistis / masuk akal",
+      "example": "Set realistic daily targets you can keep.",
+      "collocations": [
+        "realistic goal",
+        "be realistic"
+      ]
+    },
+    {
+      "word": "receipt",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "Shopping",
+      "phonetic": "/rɪˈsiːt/",
+      "meaning": "struk / tanda terima",
+      "example": "Keep the receipt for warranty.",
+      "collocations": [
+        "sales receipt"
+      ],
+      "wordFamily": [
+        "receive"
+      ]
+    },
+    {
+      "word": "recognize",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Memory",
+      "phonetic": "/ˈrekəɡnaɪz/",
+      "meaning": "mengenali / mengakui",
+      "example": "I immediately recognized that idiom from yesterday.",
+      "collocations": [
+        "easily recognize",
+        "recognize a face"
+      ]
+    },
+    {
+      "word": "recommend",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Advice",
+      "phonetic": "/ˌrekəˈmend/",
+      "meaning": "merekomendasikan / menyarankan",
+      "example": "I strongly recommend listening at 0.75x speed first.",
+      "collocations": [
+        "highly recommend",
+        "recommend doing"
+      ]
+    },
+    {
+      "word": "recover",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Health",
+      "phonetic": "/rɪˈkʌvər/",
+      "meaning": "pulih / memulihkan",
+      "example": "You can recover your progress anytime from JSON backup.",
+      "collocations": [
+        "recover quickly",
+        "recover data"
+      ]
+    },
+    {
+      "word": "reduce",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Change",
+      "phonetic": "/rɪˈduːs/",
+      "meaning": "mengurangi",
+      "example": "A clean interface reduces visual clutter.",
+      "collocations": [
+        "reduce stress",
+        "significantly reduce"
+      ]
+    },
+    {
+      "word": "reflect",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Thinking",
+      "phonetic": "/rɪˈflekt/",
+      "meaning": "merenungkan / mencerminkan",
+      "example": "Take a minute to reflect on what you learned today.",
+      "collocations": [
+        "reflect on",
+        "reflect progress"
+      ]
+    },
+    {
+      "word": "refuel",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Sports",
+      "phonetic": "/ˌriːˈfjuːəl/",
+      "meaning": "mengisi ulang energi",
+      "example": "Athletes refuel right after training.",
+      "collocations": [
+        "refuel energy"
+      ],
+      "wordFamily": [
+        "fuel"
+      ]
+    },
+    {
+      "word": "refund",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Shopping",
+      "phonetic": "/ˈriːfʌnd/",
+      "meaning": "pengembalian dana",
+      "example": "You can request a full refund.",
+      "collocations": [
+        "full refund"
+      ],
+      "wordFamily": [
+        "refundable"
+      ]
+    },
+    {
+      "word": "relevant",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Context",
+      "phonetic": "/ˈreləvənt/",
+      "meaning": "relevan / berkaitan",
+      "example": "Practice sentences that are relevant to your daily life.",
+      "collocations": [
+        "highly relevant",
+        "relevant experience"
+      ]
+    },
+    {
+      "word": "reliable",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "Tech",
+      "phonetic": "/rɪˈlaɪəbl/",
+      "meaning": "dapat diandalkan",
+      "example": "Offline apps feel super reliable.",
+      "collocations": [
+        "highly reliable"
+      ],
+      "wordFamily": [
+        "reliability"
+      ]
+    },
+    {
+      "word": "reluctant",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Emotion",
+      "phonetic": "/rɪˈlʌktənt/",
+      "meaning": "enggan / ragu",
+      "example": "Many are reluctant to speak aloud.",
+      "collocations": [
+        "reluctant to try"
+      ],
+      "wordFamily": [
+        "reluctance"
+      ]
+    },
+    {
+      "word": "remarkably",
+      "pos": "adverb",
+      "level": "B2",
+      "topic": "Degree",
+      "phonetic": "/rɪˈmɑːrkəbli/",
+      "meaning": "luar biasa",
+      "example": "The app loads remarkably fast.",
+      "collocations": [
+        "remarkably well"
+      ],
+      "wordFamily": [
+        "remarkable"
+      ]
+    },
+    {
+      "word": "remind",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Memory",
+      "phonetic": "/rɪˈmaɪnd/",
+      "meaning": "mengingatkan",
+      "example": "Personal examples remind you how to use a word.",
+      "collocations": [
+        "remind me of",
+        "gently remind"
+      ]
+    },
+    {
+      "word": "require",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Rules",
+      "phonetic": "/rɪˈkwaɪər/",
+      "meaning": "memerlukan / mewajibkan",
+      "example": "Mastering a language requires steady repetition.",
+      "collocations": [
+        "require effort",
+        "strictly required"
+      ]
+    },
+    {
+      "word": "resilience",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Mindset",
+      "phonetic": "/rɪˈzɪliəns/",
+      "meaning": "ketangguhan mental",
+      "example": "Resilience helps you bounce back.",
+      "collocations": [
+        "build resilience"
+      ],
+      "wordFamily": [
+        "resilient"
+      ]
+    },
+    {
+      "word": "resilient",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Character",
+      "phonetic": "/rɪˈzɪliənt/",
+      "meaning": "tangguh / cepat bangkit",
+      "example": "Remain resilient after mistakes.",
+      "collocations": [
+        "remarkably resilient"
+      ],
+      "wordFamily": [
+        "resilience"
+      ]
+    },
+    {
+      "word": "resolve",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Problem Solving",
+      "phonetic": "/rɪˈzɒlv/",
+      "meaning": "menyelesaikan / memecahkan masalah",
+      "example": "We resolved all reported bugs in one update.",
+      "collocations": [
+        "resolve an issue",
+        "resolve a conflict"
+      ]
+    },
+    {
+      "word": "resource",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Learning",
+      "phonetic": "/ˈriːsɔːrs/",
+      "meaning": "sumber daya / bahan belajar",
+      "example": "This dictionary is a great offline learning resource.",
+      "collocations": [
+        "valuable resource",
+        "learning resources"
+      ]
+    },
+    {
+      "word": "respond",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Communication",
+      "phonetic": "/rɪˈspɒnd/",
+      "meaning": "merespons / menanggapi",
+      "example": "Every button should respond immediately when tapped.",
+      "collocations": [
+        "respond quickly",
+        "respond to"
+      ]
+    },
+    {
+      "word": "retain",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Memory",
+      "phonetic": "/rɪˈteɪn/",
+      "meaning": "mengingat / menyimpan",
+      "example": "Active recall helps retain words.",
+      "collocations": [
+        "retain knowledge"
+      ],
+      "wordFamily": [
+        "retention"
+      ]
+    },
+    {
+      "word": "roughly",
+      "pos": "adverb",
+      "level": "B1",
+      "topic": "Estimate",
+      "phonetic": "/ˈrʌfli/",
+      "meaning": "kira-kira / sekitar",
+      "example": "It takes roughly five minutes.",
+      "collocations": [
+        "roughly speaking"
+      ],
+      "wordFamily": [
+        "rough"
+      ]
+    },
+    {
+      "word": "routine",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "Lifestyle",
+      "phonetic": "/ruːˈtiːn/",
+      "meaning": "rutinitas",
+      "example": "Make English a natural part of your daily routine.",
+      "collocations": [
+        "daily routine",
+        "morning routine"
+      ]
+    },
+    {
+      "word": "run into",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Daily",
+      "phonetic": "/rʌn ˈɪntuː/",
+      "meaning": "menemui kendala / bertemu",
+      "example": "I ran into a minor bug.",
+      "collocations": [
+        "run into trouble"
+      ],
+      "wordFamily": [
+        "run"
+      ]
+    },
+    {
+      "word": "run out of",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Daily Life",
+      "phonetic": "/rʌn aʊt ɒv/",
+      "meaning": "kehabisan",
+      "example": "We ran out of coffee beans this morning.",
+      "collocations": [
+        "run out of time",
+        "run out of ideas"
+      ]
+    },
+    {
+      "word": "salty",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Emotion",
+      "phonetic": "/ˈsɔːlti/",
+      "meaning": "kesal / baper karena kalah",
+      "example": "Do not be salty just because you missed one question.",
+      "collocations": [
+        "getting salty"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "satisfy",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Quality",
+      "phonetic": "/ˈsætɪsfaɪ/",
+      "meaning": "memuaskan / memenuhi",
+      "example": "Completing a full unit gives a satisfying sense of progress.",
+      "collocations": [
+        "satisfy requirements",
+        "fully satisfied"
+      ]
+    },
+    {
+      "word": "schedule",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Time",
+      "phonetic": "/ˈskedʒuːl/",
+      "meaning": "jadwal",
+      "example": "Reviewing on schedule locks words into memory.",
+      "collocations": [
+        "on schedule",
+        "busy schedule"
+      ]
+    },
+    {
+      "word": "scrutinize",
+      "pos": "verb",
+      "level": "C1",
+      "topic": "Logic",
+      "phonetic": "/ˈskruːtənaɪz/",
+      "meaning": "meneliti dengan cermat",
+      "example": "Scrutinize every line of code.",
+      "collocations": [
+        "closely scrutinize"
+      ],
+      "wordFamily": [
+        "scrutiny"
+      ]
+    },
+    {
+      "word": "seamless",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Design",
+      "phonetic": "/ˈsiːmləs/",
+      "meaning": "mulus tanpa jeda",
+      "example": "Aim for a seamless user flow.",
+      "collocations": [
+        "seamless experience"
+      ],
+      "wordFamily": [
+        "seamlessly"
+      ]
+    },
+    {
+      "word": "seldom",
+      "pos": "adverb",
+      "level": "B2",
+      "topic": "Frequency",
+      "phonetic": "/ˈseldəm/",
+      "meaning": "jarang sekali",
+      "example": "Cramming seldom works long term.",
+      "collocations": [
+        "very seldom"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "set up",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "topic": "Tech",
+      "phonetic": "/set ʌp/",
+      "meaning": "menyiapkan / mengatur",
+      "example": "It takes less than a minute to set up your daily goal.",
+      "collocations": [
+        "set up an account",
+        "set up a meeting"
+      ]
+    },
+    {
+      "word": "setback",
+      "pos": "noun",
+      "level": "B2",
+      "topic": "Growth",
+      "phonetic": "/ˈsetbæk/",
+      "meaning": "kemunduran sementara",
+      "example": "Every setback teaches a lesson.",
+      "collocations": [
+        "minor setback"
+      ],
+      "wordFamily": [
+        "set back"
+      ]
+    },
+    {
+      "word": "significant",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Analysis",
+      "phonetic": "/sɪɡˈnɪfɪkənt/",
+      "meaning": "signifikan / berarti besar",
+      "example": "There is a significant jump in your speaking score.",
+      "collocations": [
+        "significant improvement",
+        "statistically significant"
+      ]
+    },
+    {
+      "word": "simplify",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Design",
+      "phonetic": "/ˈsɪmplɪfaɪ/",
+      "meaning": "menyederhanakan",
+      "example": "We simplified the top bar so everything fits on one line.",
+      "collocations": [
+        "simplify the process",
+        "greatly simplify"
+      ]
+    },
+    {
+      "word": "simultaneously",
+      "pos": "adverb",
+      "level": "C1",
+      "topic": "Time",
+      "phonetic": "/ˌsaɪmlˈteɪniəsli/",
+      "meaning": "secara bersamaan",
+      "example": "Listen and read simultaneously.",
+      "collocations": [
+        "happen simultaneously"
+      ],
+      "wordFamily": [
+        "simultaneous"
+      ]
+    },
+    {
+      "word": "skip",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Actions",
+      "phonetic": "/skɪp/",
+      "meaning": "melewati / melompati",
+      "example": "You can skip a tricky exercise and come back later.",
+      "collocations": [
+        "skip a step",
+        "skip breakfast"
+      ]
+    },
+    {
+      "word": "slay",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Praise",
+      "phonetic": "/sleɪ/",
+      "meaning": "tampil memukau / sukses besar",
+      "example": "You totally slayed that English presentation!",
+      "collocations": [
+        "slay the day"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "solution",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Problem Solving",
+      "phonetic": "/səˈluːʃən/",
+      "meaning": "solusi / pemecahan",
+      "example": "Every bug has a clean, logical solution.",
+      "collocations": [
+        "find a solution",
+        "practical solution"
+      ]
+    },
+    {
+      "word": "sounds good",
+      "pos": "slang",
+      "level": "A1",
+      "topic": "Agreement",
+      "phonetic": "/saʊndz ɡʊd/",
+      "meaning": "oke sip / kedengarannya bagus",
+      "example": "Practice for five minutes? Sounds good to me!",
+      "collocations": [
+        "sounds good"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "specific",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Details",
+      "phonetic": "/spəˈsɪfɪk/",
+      "meaning": "spesifik / khusus",
+      "example": "Write a specific example sentence for each word.",
+      "collocations": [
+        "specific example",
+        "be specific"
+      ]
+    },
+    {
+      "word": "spill the tea",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Chat",
+      "phonetic": "/spɪl ðə tiː/",
+      "meaning": "ceritakan gosip / rahasia serunya",
+      "example": "Come on, spill the tea—what happened at the meeting?",
+      "collocations": [
+        "spill the tea"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "spontaneous",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Social",
+      "phonetic": "/spɑːnˈteɪniəs/",
+      "meaning": "spontan",
+      "example": "Spontaneous chats build fluency.",
+      "collocations": [
+        "spontaneous reply"
+      ],
+      "wordFamily": [
+        "spontaneously"
+      ]
+    },
+    {
+      "word": "stamina",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Sports",
+      "phonetic": "/ˈstæmɪnə/",
+      "meaning": "daya tahan tubuh",
+      "example": "Running builds mental stamina.",
+      "collocations": [
+        "build stamina"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "steadily",
+      "pos": "adverb",
+      "level": "B1",
+      "topic": "Growth",
+      "phonetic": "/ˈstedəli/",
+      "meaning": "dengan stabil",
+      "example": "Your vocabulary grows steadily.",
+      "collocations": [
+        "grow steadily"
+      ],
+      "wordFamily": [
+        "steady"
+      ]
+    },
+    {
+      "word": "strategy",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "Planning",
+      "phonetic": "/ˈstrætədʒi/",
+      "meaning": "strategi / siasat",
+      "example": "Active recall is the best strategy for exam prep.",
+      "collocations": [
+        "learning strategy",
+        "clear strategy"
+      ]
+    },
+    {
+      "word": "streamline",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Work",
+      "phonetic": "/ˈstriːmlaɪn/",
+      "meaning": "menyederhanakan alur",
+      "example": "Streamline your daily workflow.",
+      "collocations": [
+        "streamline process"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "struggle",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Challenges",
+      "phonetic": "/ˈstrʌɡəl/",
+      "meaning": "berjuang / mengalami kesulitan",
+      "example": "Do not worry if you struggle with fast native speech at first.",
+      "collocations": [
+        "struggle with",
+        "constant struggle"
+      ]
+    },
+    {
+      "word": "subtle",
+      "pos": "adjective",
+      "level": "C1",
+      "topic": "Detail",
+      "phonetic": "/ˈsʌtl/",
+      "meaning": "halus / tipis",
+      "example": "Notice the subtle tone shift.",
+      "collocations": [
+        "subtle difference"
+      ],
+      "wordFamily": [
+        "subtly"
+      ]
+    },
+    {
+      "word": "sufficient",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Quantity",
+      "phonetic": "/səˈfɪʃənt/",
+      "meaning": "cukup / memadai",
+      "example": "Ten minutes a day is sufficient to build momentum.",
+      "collocations": [
+        "sufficient evidence",
+        "more than sufficient"
+      ]
+    },
+    {
+      "word": "summarize",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "Writing",
+      "phonetic": "/ˈsʌməraɪz/",
+      "meaning": "meringkas / merangkum",
+      "example": "Try to summarize the story in two sentences.",
+      "collocations": [
+        "summarize the main points",
+        "briefly summarize"
+      ]
+    },
+    {
+      "word": "sustain",
+      "pos": "verb",
+      "level": "C1",
+      "topic": "Growth",
+      "phonetic": "/səˈsteɪn/",
+      "meaning": "mempertahankan secara berkelanjutan",
+      "example": "Small achievable wins help sustain motivation.",
+      "collocations": [
+        "sustain growth",
+        "sustain momentum"
+      ]
+    },
+    {
+      "word": "tackle",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Problem Solving",
+      "phonetic": "/ˈtækəl/",
+      "meaning": "menangani / menghadapi tugas berat",
+      "example": "Let us tackle the hardest pronunciation drills first.",
+      "collocations": [
+        "tackle a problem",
+        "tackle a challenge"
+      ]
+    },
+    {
+      "word": "take off",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "topic": "Growth",
+      "phonetic": "/teɪk ɔːf/",
+      "meaning": "lepas landas / melesat",
+      "example": "Her podcast really took off.",
+      "collocations": [
+        "take off quickly"
+      ],
+      "wordFamily": [
+        "take"
+      ]
+    },
+    {
+      "word": "temporary",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Time",
+      "phonetic": "/ˈtempəreri/",
+      "meaning": "sementara",
+      "example": "Use simulation mode as a temporary backup if your mic is busy.",
+      "collocations": [
+        "temporary fix",
+        "temporary job"
+      ]
+    },
+    {
+      "word": "thorough",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Quality",
+      "phonetic": "/ˈθɜːroʊ/",
+      "meaning": "menyeluruh / teliti",
+      "example": "We did a thorough check of every button and screen.",
+      "collocations": [
+        "thorough check",
+        "thorough understanding"
+      ]
+    },
+    {
+      "word": "thoroughly",
+      "pos": "adverb",
+      "level": "B2",
+      "topic": "Manner",
+      "phonetic": "/ˈθɜːroʊli/",
+      "meaning": "secara menyeluruh",
+      "example": "Review each unit thoroughly.",
+      "collocations": [
+        "thoroughly check"
+      ],
+      "wordFamily": [
+        "thorough"
+      ]
+    },
+    {
+      "word": "thrive",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Growth",
+      "phonetic": "/θraɪv/",
+      "meaning": "berkembang pesat",
+      "example": "Curious minds thrive on challenges.",
+      "collocations": [
+        "thrive under pressure"
+      ],
+      "wordFamily": [
+        "thriving"
+      ]
+    },
+    {
+      "word": "track",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "Progress",
+      "phonetic": "/træk/",
+      "meaning": "melacak / memantau",
+      "example": "The dashboard tracks your daily vocabulary and speaking rings.",
+      "collocations": [
+        "track progress",
+        "keep track of"
+      ]
+    },
+    {
+      "word": "tranquil",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Mood",
+      "phonetic": "/ˈtræŋkwɪl/",
+      "meaning": "tenang & damai",
+      "example": "A tranquil space helps focus.",
+      "collocations": [
+        "tranquil environment"
+      ],
+      "wordFamily": [
+        "tranquility"
+      ]
+    },
+    {
+      "word": "transform",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Change",
+      "phonetic": "/trænsˈfɔːrm/",
+      "meaning": "mengubah bentuk / mentransformasi",
+      "example": "Daily practice transforms passive words into active speech.",
+      "collocations": [
+        "completely transform",
+        "transform habits"
+      ]
+    },
+    {
+      "word": "transparent",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Communication",
+      "phonetic": "/trænsˈpærənt/",
+      "meaning": "transparan / terbuka dan jelas",
+      "example": "Clear metrics make your progress completely transparent.",
+      "collocations": [
+        "fully transparent",
+        "transparent process"
+      ]
+    },
+    {
+      "word": "trigger",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Tech",
+      "phonetic": "/ˈtrɪɡər/",
+      "meaning": "memicu / mengaktifkan",
+      "example": "Tapping Save immediately triggers local storage persistence.",
+      "collocations": [
+        "trigger an event",
+        "trigger a response"
+      ]
+    },
+    {
+      "word": "turn out",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "topic": "Outcomes",
+      "phonetic": "/tɜːrn aʊt/",
+      "meaning": "ternyata / berakhir dengan hasil tertentu",
+      "example": "The new layout turned out much cleaner than expected.",
+      "collocations": [
+        "turn out well",
+        "it turns out"
+      ]
+    },
+    {
+      "word": "ultimately",
+      "pos": "adverb",
+      "level": "B2",
+      "topic": "Logic",
+      "phonetic": "/ˈʌltɪmətli/",
+      "meaning": "pada akhirnya",
+      "example": "Ultimately, action beats theory.",
+      "collocations": [
+        "ultimately leads"
+      ],
+      "wordFamily": [
+        "ultimate"
+      ]
+    },
+    {
+      "word": "unanimous",
+      "pos": "adjective",
+      "level": "C1",
+      "topic": "Decisions",
+      "phonetic": "/juːˈnænɪməs/",
+      "meaning": "bulat / sepakat semua pihak",
+      "example": "The team reached a unanimous decision on the design.",
+      "collocations": [
+        "unanimous decision",
+        "unanimous support"
+      ]
+    },
+    {
+      "word": "under the weather",
+      "pos": "slang",
+      "level": "B1",
+      "topic": "Health",
+      "phonetic": "/ˈʌndər ðə ˈweðər/",
+      "meaning": "merasa kurang enak badan",
+      "example": "I am feeling a bit under the weather today.",
+      "collocations": [
+        "feeling under the weather"
+      ],
+      "wordFamily": [
+        "—"
+      ]
+    },
+    {
+      "word": "undergo",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Change",
+      "phonetic": "/ˌʌndərˈɡoʊ/",
+      "meaning": "menjalani / mengalami",
+      "example": "The app underwent a major usability upgrade.",
+      "collocations": [
+        "undergo testing",
+        "undergo changes"
+      ]
+    },
+    {
+      "word": "understand",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "Learning",
+      "phonetic": "/ˌʌndərˈstænd/",
+      "meaning": "memahami / mengerti",
+      "example": "Listen at 0.75x speed if you want to understand every syllable.",
+      "collocations": [
+        "clearly understand",
+        "easy to understand"
+      ]
+    },
+    {
+      "word": "unique",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "Identity",
+      "phonetic": "/juːˈniːk/",
+      "meaning": "unik / khas",
+      "example": "Every learner has a unique pace and style.",
+      "collocations": [
+        "unique approach",
+        "truly unique"
+      ]
+    },
+    {
+      "word": "urgent",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Priority",
+      "phonetic": "/ˈɜːrdʒənt/",
+      "meaning": "mendesak / darurat",
+      "example": "Fix the most urgent user bugs first.",
+      "collocations": [
+        "urgent matter",
+        "urgently needed"
+      ]
+    },
+    {
+      "word": "utilize",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Utility",
+      "phonetic": "/ˈjuːtəlaɪz/",
+      "meaning": "memanfaatkan / menggunakan",
+      "example": "Utilize personal sentences to anchor new vocabulary.",
+      "collocations": [
+        "effectively utilize",
+        "utilize resources"
       ]
     },
     {
@@ -547,14 +4812,68 @@
       "pos": "slang",
       "level": "B1",
       "topic": "Validation",
-      "phonetic": "/\u02c8v\u00e6l\u026ad/",
+      "phonetic": "/ˈvælɪd/",
       "meaning": "masuk akal / dapat dibenarkan",
       "example": "Feeling nervous before speaking is totally valid.",
       "collocations": [
         "that's so valid"
       ],
       "wordFamily": [
-        "\u2014"
+        "—"
+      ]
+    },
+    {
+      "word": "valuable",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "Value",
+      "phonetic": "/ˈvæljuəbəl/",
+      "meaning": "berharga / sangat berguna",
+      "example": "Your bug report provided valuable feedback.",
+      "collocations": [
+        "valuable feedback",
+        "valuable time"
+      ]
+    },
+    {
+      "word": "variety",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "Diversity",
+      "phonetic": "/vəˈraɪəti/",
+      "meaning": "berbagai macam / variasi",
+      "example": "The dictionary covers a wide variety of everyday topics.",
+      "collocations": [
+        "wide variety",
+        "variety of topics"
+      ]
+    },
+    {
+      "word": "verify",
+      "pos": "verb",
+      "level": "B2",
+      "topic": "Quality",
+      "phonetic": "/ˈverɪfaɪ/",
+      "meaning": "memverifikasi / memeriksa kebenaran",
+      "example": "Always verify that every button works after an update.",
+      "collocations": [
+        "verify accuracy",
+        "verify identity"
+      ]
+    },
+    {
+      "word": "versatile",
+      "pos": "adjective",
+      "level": "B2",
+      "topic": "Skills",
+      "phonetic": "/ˈvɜːrsətl/",
+      "meaning": "serba bisa",
+      "example": "Python is a versatile language.",
+      "collocations": [
+        "highly versatile"
+      ],
+      "wordFamily": [
+        "versatility"
       ]
     },
     {
@@ -562,7 +4881,7 @@
       "pos": "slang",
       "level": "A2",
       "topic": "Atmosphere",
-      "phonetic": "/va\u026ab/",
+      "phonetic": "/vaɪb/",
       "meaning": "suasana / aura / rasa nyaman",
       "example": "This warm color palette gives off a calm vibe.",
       "collocations": [
@@ -574,1173 +4893,29 @@
       ]
     },
     {
-      "word": "legit",
-      "pos": "slang",
+      "word": "visible",
+      "pos": "adjective",
       "level": "B1",
-      "topic": "Authenticity",
-      "phonetic": "/l\u026a\u02c8d\u0292\u026at/",
-      "meaning": "asli / beneran keren / terpercaya",
-      "example": "This offline dictionary is legit helpful.",
+      "topic": "Perception",
+      "phonetic": "/ˈvɪzəbəl/",
+      "meaning": "terlihat jelas / tampak",
+      "example": "Make sure the confirmation badge is clearly visible.",
       "collocations": [
-        "legit good"
-      ],
-      "wordFamily": [
-        "legitimate"
+        "clearly visible",
+        "visible progress"
       ]
     },
     {
-      "word": "ASAP",
-      "pos": "slang",
-      "level": "A2",
-      "topic": "Urgency",
-      "phonetic": "/\u02cce\u026a es e\u026a \u02c8pi\u02d0/",
-      "meaning": "secepat mungkin (As Soon As Possible)",
-      "example": "Send me the link ASAP when it is live.",
-      "collocations": [
-        "reply ASAP"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "breakthrough",
-      "pos": "noun",
-      "level": "B2",
-      "topic": "Tech",
-      "phonetic": "/\u02c8bre\u026ak\u03b8ru\u02d0/",
-      "meaning": "terobosan besar",
-      "example": "This app is a major breakthrough.",
-      "collocations": [
-        "major breakthrough"
-      ],
-      "wordFamily": [
-        "break through"
-      ]
-    },
-    {
-      "word": "habit",
-      "pos": "noun",
-      "level": "A1",
-      "topic": "Daily",
-      "phonetic": "/\u02c8h\u00e6b\u026at/",
-      "meaning": "kebiasaan",
-      "example": "Daily reading is a great habit.",
-      "collocations": [
-        "build a habit"
-      ],
-      "wordFamily": [
-        "habitual"
-      ]
-    },
-    {
-      "word": "perspective",
-      "pos": "noun",
-      "level": "B1",
-      "topic": "Mindset",
-      "phonetic": "/p\u0259r\u02c8spekt\u026av/",
-      "meaning": "sudut pandang",
-      "example": "Travel gives a fresh perspective.",
-      "collocations": [
-        "fresh perspective"
-      ],
-      "wordFamily": [
-        "perspectively"
-      ]
-    },
-    {
-      "word": "appliance",
-      "pos": "noun",
-      "level": "B1",
-      "topic": "Objects",
-      "phonetic": "/\u0259\u02c8pla\u026a\u0259ns/",
-      "meaning": "peralatan elektronik",
-      "example": "Modern kitchen appliances save time.",
-      "collocations": [
-        "home appliance"
-      ],
-      "wordFamily": [
-        "apply"
-      ]
-    },
-    {
-      "word": "architecture",
-      "pos": "noun",
-      "level": "B2",
-      "topic": "Tech",
-      "phonetic": "/\u02c8\u0251\u02d0rk\u026atekt\u0283\u0259r/",
-      "meaning": "arsitektur / struktur",
-      "example": "Clean architecture scales easily.",
-      "collocations": [
-        "system architecture"
-      ],
-      "wordFamily": [
-        "architect"
-      ]
-    },
-    {
-      "word": "milestone",
-      "pos": "noun",
-      "level": "B1",
-      "topic": "Progress",
-      "phonetic": "/\u02c8ma\u026alsto\u028an/",
-      "meaning": "tonggak pencapaian",
-      "example": "Reaching 100 words is a milestone.",
-      "collocations": [
-        "key milestone"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "friction",
-      "pos": "noun",
-      "level": "B2",
-      "topic": "Design",
-      "phonetic": "/\u02c8fr\u026ak\u0283n/",
-      "meaning": "hambatan / gesekan",
-      "example": "Good UX removes user friction.",
-      "collocations": [
-        "reduce friction"
-      ],
-      "wordFamily": [
-        "frictional"
-      ]
-    },
-    {
-      "word": "momentum",
-      "pos": "noun",
-      "level": "B2",
-      "topic": "Growth",
-      "phonetic": "/mo\u028a\u02c8ment\u0259m/",
-      "meaning": "momentum / dorongan",
-      "example": "Keep your learning momentum alive.",
-      "collocations": [
-        "gain momentum"
-      ],
-      "wordFamily": [
-        "momentous"
-      ]
-    },
-    {
-      "word": "stamina",
-      "pos": "noun",
-      "level": "B1",
-      "topic": "Sports",
-      "phonetic": "/\u02c8st\u00e6m\u026an\u0259/",
-      "meaning": "daya tahan tubuh",
-      "example": "Running builds mental stamina.",
-      "collocations": [
-        "build stamina"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "endurance",
-      "pos": "noun",
-      "level": "B2",
-      "topic": "Sports",
-      "phonetic": "/\u026an\u02c8d\u028ar\u0259ns/",
-      "meaning": "ketahanan fisik & mental",
-      "example": "Marathons test pure endurance.",
-      "collocations": [
-        "endurance training"
-      ],
-      "wordFamily": [
-        "endure"
-      ]
-    },
-    {
-      "word": "itinerary",
-      "pos": "noun",
-      "level": "B1",
-      "topic": "Travel",
-      "phonetic": "/a\u026a\u02c8t\u026an\u0259reri/",
-      "meaning": "rencana perjalanan",
-      "example": "Check our flight itinerary first.",
-      "collocations": [
-        "travel itinerary"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "beverage",
-      "pos": "noun",
-      "level": "A2",
-      "topic": "Food",
-      "phonetic": "/\u02c8bev\u0259r\u026ad\u0292/",
-      "meaning": "minuman",
-      "example": "Would you like a hot beverage?",
-      "collocations": [
-        "cold beverage"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "ingredient",
-      "pos": "noun",
-      "level": "A2",
-      "topic": "Food",
-      "phonetic": "/\u026an\u02c8\u0261ri\u02d0di\u0259nt/",
-      "meaning": "bahan masakan",
-      "example": "Fresh ingredients make better food.",
-      "collocations": [
-        "key ingredient"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "receipt",
-      "pos": "noun",
-      "level": "A1",
-      "topic": "Shopping",
-      "phonetic": "/r\u026a\u02c8si\u02d0t/",
-      "meaning": "struk / tanda terima",
-      "example": "Keep the receipt for warranty.",
-      "collocations": [
-        "sales receipt"
-      ],
-      "wordFamily": [
-        "receive"
-      ]
-    },
-    {
-      "word": "refund",
-      "pos": "noun",
-      "level": "A2",
-      "topic": "Shopping",
-      "phonetic": "/\u02c8ri\u02d0f\u028cnd/",
-      "meaning": "pengembalian dana",
-      "example": "You can request a full refund.",
-      "collocations": [
-        "full refund"
-      ],
-      "wordFamily": [
-        "refundable"
-      ]
-    },
-    {
-      "word": "commute",
-      "pos": "noun",
-      "level": "B1",
-      "topic": "Daily",
-      "phonetic": "/k\u0259\u02c8mju\u02d0t/",
-      "meaning": "perjalanan pulang-pergi",
-      "example": "I listen to podcasts on my commute.",
-      "collocations": [
-        "daily commute"
-      ],
-      "wordFamily": [
-        "commuter"
-      ]
-    },
-    {
-      "word": "pedestrian",
-      "pos": "noun",
-      "level": "B1",
-      "topic": "City",
-      "phonetic": "/p\u0259\u02c8destri\u0259n/",
-      "meaning": "pejalan kaki",
-      "example": "Pedestrians have the right of way.",
-      "collocations": [
-        "pedestrian zone"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "luggage",
-      "pos": "noun",
-      "level": "A2",
-      "topic": "Travel",
-      "phonetic": "/\u02c8l\u028c\u0261\u026ad\u0292/",
-      "meaning": "bagasi / koper",
-      "example": "Pack light luggage for short trips.",
-      "collocations": [
-        "carry-on luggage"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "currency",
-      "pos": "noun",
-      "level": "A2",
-      "topic": "Finance",
-      "phonetic": "/\u02c8k\u025c\u02d0r\u0259nsi/",
-      "meaning": "mata uang",
-      "example": "Exchange currency before flying.",
-      "collocations": [
-        "foreign currency"
-      ],
-      "wordFamily": [
-        "current"
-      ]
-    },
-    {
-      "word": "budget",
-      "pos": "noun",
-      "level": "A2",
-      "topic": "Finance",
-      "phonetic": "/\u02c8b\u028cd\u0292\u026at/",
-      "meaning": "anggaran",
-      "example": "Stick to your monthly budget.",
-      "collocations": [
-        "tight budget"
-      ],
-      "wordFamily": [
-        "budgetary"
-      ]
-    },
-    {
-      "word": "deadline",
-      "pos": "noun",
-      "level": "B1",
-      "topic": "Work",
-      "phonetic": "/\u02c8dedla\u026an/",
-      "meaning": "batas waktu",
-      "example": "We met the project deadline.",
-      "collocations": [
-        "tight deadline"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "feedback",
-      "pos": "noun",
-      "level": "B1",
-      "topic": "Work",
-      "phonetic": "/\u02c8fi\u02d0db\u00e6k/",
-      "meaning": "umpan balik / masukan",
-      "example": "Honest feedback accelerates growth.",
-      "collocations": [
-        "constructive feedback"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "bottleneck",
-      "pos": "noun",
-      "level": "B2",
-      "topic": "Tech",
-      "phonetic": "/\u02c8b\u0251\u02d0tlnek/",
-      "meaning": "titik penghambat",
-      "example": "Slow queries caused a bottleneck.",
-      "collocations": [
-        "major bottleneck"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "vulnerability",
-      "pos": "noun",
-      "level": "C1",
-      "topic": "Security",
-      "phonetic": "/\u02ccv\u028cln\u0259r\u0259\u02c8b\u026al\u0259ti/",
-      "meaning": "celah keamanan",
-      "example": "Patch the security vulnerability fast.",
-      "collocations": [
-        "critical vulnerability"
-      ],
-      "wordFamily": [
-        "vulnerable"
-      ]
-    },
-    {
-      "word": "encryption",
-      "pos": "noun",
-      "level": "B2",
-      "topic": "Security",
-      "phonetic": "/\u026an\u02c8kr\u026ap\u0283n/",
-      "meaning": "enkripsi data",
-      "example": "End-to-end encryption protects chats.",
-      "collocations": [
-        "strong encryption"
-      ],
-      "wordFamily": [
-        "encrypt"
-      ]
-    },
-    {
-      "word": "bandwidth",
-      "pos": "noun",
-      "level": "B2",
-      "topic": "Tech",
-      "phonetic": "/\u02c8b\u00e6ndw\u026ad\u03b8/",
-      "meaning": "kapasitas jalur data",
-      "example": "Caching saves server bandwidth.",
-      "collocations": [
-        "high bandwidth"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "algorithm",
-      "pos": "noun",
-      "level": "B1",
-      "topic": "Tech",
-      "phonetic": "/\u02c8\u00e6l\u0261\u0259r\u026a\u00f0\u0259m/",
-      "meaning": "algoritma",
-      "example": "The search algorithm runs locally.",
-      "collocations": [
-        "smart algorithm"
-      ],
-      "wordFamily": [
-        "algorithmic"
-      ]
-    },
-    {
-      "word": "nuance",
-      "pos": "noun",
-      "level": "C1",
-      "topic": "Language",
-      "phonetic": "/\u02c8nu\u02d0\u0251\u02d0ns/",
-      "meaning": "nuansa makna halus",
-      "example": "Context reveals subtle nuances.",
-      "collocations": [
-        "subtle nuance"
-      ],
-      "wordFamily": [
-        "nuanced"
-      ]
-    },
-    {
-      "word": "paradox",
-      "pos": "noun",
-      "level": "C1",
-      "topic": "Logic",
-      "phonetic": "/\u02c8p\u00e6r\u0259d\u0251\u02d0ks/",
-      "meaning": "paradoks",
-      "example": "Choice overload is a modern paradox.",
-      "collocations": [
-        "interesting paradox"
-      ],
-      "wordFamily": [
-        "paradoxical"
-      ]
-    },
-    {
-      "word": "resilience",
-      "pos": "noun",
-      "level": "B2",
-      "topic": "Mindset",
-      "phonetic": "/r\u026a\u02c8z\u026ali\u0259ns/",
-      "meaning": "ketangguhan mental",
-      "example": "Resilience helps you bounce back.",
-      "collocations": [
-        "build resilience"
-      ],
-      "wordFamily": [
-        "resilient"
-      ]
-    },
-    {
-      "word": "empathy",
-      "pos": "noun",
-      "level": "B2",
-      "topic": "Social",
-      "phonetic": "/\u02c8emp\u0259\u03b8i/",
-      "meaning": "empati",
-      "example": "Empathy improves communication.",
-      "collocations": [
-        "deep empathy"
-      ],
-      "wordFamily": [
-        "empathetic"
-      ]
-    },
-    {
-      "word": "curiosity",
-      "pos": "noun",
-      "level": "B1",
-      "topic": "Mindset",
-      "phonetic": "/\u02cckj\u028ari\u02c8\u0251\u02d0s\u0259ti/",
-      "meaning": "rasa ingin tahu",
-      "example": "Curiosity fuels lifelong learning.",
-      "collocations": [
-        "natural curiosity"
-      ],
-      "wordFamily": [
-        "curious"
-      ]
-    },
-    {
-      "word": "clarity",
-      "pos": "noun",
-      "level": "B2",
-      "topic": "Mindset",
-      "phonetic": "/\u02c8kl\u00e6r\u0259ti/",
-      "meaning": "kejernihan pikiran",
-      "example": "Writing brings clarity of thought.",
-      "collocations": [
-        "mental clarity"
-      ],
-      "wordFamily": [
-        "clarify"
-      ]
-    },
-    {
-      "word": "outcome",
-      "pos": "noun",
-      "level": "B2",
-      "topic": "Work",
-      "phonetic": "/\u02c8a\u028atk\u028cm/",
-      "meaning": "hasil akhir",
-      "example": "Focus on the long-term outcome.",
-      "collocations": [
-        "positive outcome"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "setback",
-      "pos": "noun",
-      "level": "B2",
-      "topic": "Growth",
-      "phonetic": "/\u02c8setb\u00e6k/",
-      "meaning": "kemunduran sementara",
-      "example": "Every setback teaches a lesson.",
-      "collocations": [
-        "minor setback"
-      ],
-      "wordFamily": [
-        "set back"
-      ]
-    },
-    {
-      "word": "accomplish",
-      "pos": "verb",
-      "level": "B1",
-      "topic": "Actions",
-      "phonetic": "/\u0259\u02c8k\u0251\u02d0mpl\u026a\u0283/",
-      "meaning": "menyelesaikan / mencapai",
-      "example": "You can accomplish big goals.",
-      "collocations": [
-        "accomplish a goal"
-      ],
-      "wordFamily": [
-        "accomplishment"
-      ]
-    },
-    {
-      "word": "adapt",
-      "pos": "verb",
-      "level": "B1",
-      "topic": "Growth",
-      "phonetic": "/\u0259\u02c8d\u00e6pt/",
-      "meaning": "beradaptasi",
-      "example": "Great teams adapt to change.",
-      "collocations": [
-        "adapt quickly"
-      ],
-      "wordFamily": [
-        "adaptation"
-      ]
-    },
-    {
-      "word": "clarify",
-      "pos": "verb",
-      "level": "B2",
-      "topic": "Speech",
-      "phonetic": "/\u02c8kl\u00e6r\u0259fa\u026a/",
-      "meaning": "memperjelas",
-      "example": "Let me clarify my main point.",
-      "collocations": [
-        "clarify a point"
-      ],
-      "wordFamily": [
-        "clarity"
-      ]
-    },
-    {
-      "word": "accelerate",
-      "pos": "verb",
-      "level": "B2",
-      "topic": "Growth",
-      "phonetic": "/\u0259k\u02c8sel\u0259re\u026at/",
-      "meaning": "mempercepat",
-      "example": "Practice accelerates fluency.",
-      "collocations": [
-        "accelerate growth"
-      ],
-      "wordFamily": [
-        "acceleration"
-      ]
-    },
-    {
-      "word": "negotiate",
-      "pos": "verb",
-      "level": "B2",
-      "topic": "Work",
-      "phonetic": "/n\u026a\u02c8\u0261o\u028a\u0283ie\u026at/",
-      "meaning": "bernegosiasi",
-      "example": "Learn to negotiate calmly.",
-      "collocations": [
-        "negotiate terms"
-      ],
-      "wordFamily": [
-        "negotiation"
-      ]
-    },
-    {
-      "word": "prioritize",
-      "pos": "verb",
-      "level": "B1",
-      "topic": "Work",
-      "phonetic": "/pra\u026a\u02c8\u0254\u02d0r\u0259ta\u026az/",
-      "meaning": "memprioritaskan",
-      "example": "Prioritize high-impact habits.",
-      "collocations": [
-        "prioritize tasks"
-      ],
-      "wordFamily": [
-        "priority"
-      ]
-    },
-    {
-      "word": "consolidate",
-      "pos": "verb",
-      "level": "C1",
-      "topic": "Science",
-      "phonetic": "/k\u0259n\u02c8s\u0251\u02d0l\u026ade\u026at/",
-      "meaning": "memperkuat / menyatukan",
-      "example": "Sleep consolidates new memories.",
-      "collocations": [
-        "consolidate memory"
-      ],
-      "wordFamily": [
-        "consolidation"
-      ]
-    },
-    {
-      "word": "implement",
-      "pos": "verb",
-      "level": "B2",
-      "topic": "Tech",
-      "phonetic": "/\u02c8\u026ampl\u026ament/",
-      "meaning": "menerapkan",
-      "example": "Implement offline caching first.",
-      "collocations": [
-        "implement a plan"
-      ],
-      "wordFamily": [
-        "implementation"
-      ]
-    },
-    {
-      "word": "diagnose",
-      "pos": "verb",
-      "level": "B2",
-      "topic": "Tech",
-      "phonetic": "/\u02ccda\u026a\u0259\u0261\u02c8no\u028as/",
-      "meaning": "mendiagnosis masalah",
-      "example": "Logs help diagnose errors fast.",
-      "collocations": [
-        "diagnose an issue"
-      ],
-      "wordFamily": [
-        "diagnosis"
-      ]
-    },
-    {
-      "word": "overcome",
-      "pos": "verb",
-      "level": "B1",
-      "topic": "Growth",
-      "phonetic": "/\u02cco\u028av\u0259r\u02c8k\u028cm/",
-      "meaning": "mengatasi",
-      "example": "Overcome speaking anxiety daily.",
-      "collocations": [
-        "overcome fear"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "persist",
-      "pos": "verb",
-      "level": "B2",
-      "topic": "Mindset",
-      "phonetic": "/p\u0259r\u02c8s\u026ast/",
-      "meaning": "bertahan / gigih",
-      "example": "Persist even when progress feels slow.",
-      "collocations": [
-        "persist in"
-      ],
-      "wordFamily": [
-        "persistence"
-      ]
-    },
-    {
-      "word": "articulate",
-      "pos": "verb",
-      "level": "C1",
-      "topic": "Speech",
-      "phonetic": "/\u0251\u02d0r\u02c8t\u026akjule\u026at/",
-      "meaning": "mengungkapkan dengan jelas",
-      "example": "Articulate your thoughts concisely.",
-      "collocations": [
-        "clearly articulate"
-      ],
-      "wordFamily": [
-        "articulation"
-      ]
-    },
-    {
-      "word": "scrutinize",
-      "pos": "verb",
-      "level": "C1",
-      "topic": "Logic",
-      "phonetic": "/\u02c8skru\u02d0t\u0259na\u026az/",
-      "meaning": "meneliti dengan cermat",
-      "example": "Scrutinize every line of code.",
-      "collocations": [
-        "closely scrutinize"
-      ],
-      "wordFamily": [
-        "scrutiny"
-      ]
-    },
-    {
-      "word": "streamline",
-      "pos": "verb",
-      "level": "B2",
-      "topic": "Work",
-      "phonetic": "/\u02c8stri\u02d0mla\u026an/",
-      "meaning": "menyederhanakan alur",
-      "example": "Streamline your daily workflow.",
-      "collocations": [
-        "streamline process"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "leverage",
-      "pos": "verb",
-      "level": "C1",
-      "topic": "Business",
-      "phonetic": "/\u02c8lev\u0259r\u026ad\u0292/",
-      "meaning": "memanfaatkan secara maksimal",
-      "example": "Leverage small tools for big wins.",
-      "collocations": [
-        "leverage technology"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "mitigate",
-      "pos": "verb",
-      "level": "C1",
-      "topic": "Risk",
-      "phonetic": "/\u02c8m\u026at\u026a\u0261e\u026at/",
-      "meaning": "mengurangi risiko",
-      "example": "Backups mitigate data loss.",
-      "collocations": [
-        "mitigate risk"
-      ],
-      "wordFamily": [
-        "mitigation"
-      ]
-    },
-    {
-      "word": "foster",
-      "pos": "verb",
-      "level": "C1",
-      "topic": "Social",
-      "phonetic": "/\u02c8f\u0251\u02d0st\u0259r/",
-      "meaning": "menumbuhkan / mendorong",
-      "example": "Good leaders foster trust.",
-      "collocations": [
-        "foster growth"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "anticipate",
-      "pos": "verb",
-      "level": "B2",
-      "topic": "Planning",
-      "phonetic": "/\u00e6n\u02c8t\u026as\u026ape\u026at/",
-      "meaning": "mengantisipasi",
-      "example": "Anticipate edge cases early.",
-      "collocations": [
-        "anticipate needs"
-      ],
-      "wordFamily": [
-        "anticipation"
-      ]
-    },
-    {
-      "word": "hesitate",
-      "pos": "verb",
-      "level": "B1",
-      "topic": "Actions",
-      "phonetic": "/\u02c8hez\u026ate\u026at/",
-      "meaning": "ragu-ragu",
-      "example": "Do not hesitate to speak up.",
-      "collocations": [
-        "hesitate to ask"
-      ],
-      "wordFamily": [
-        "hesitation"
-      ]
-    },
-    {
-      "word": "comprehend",
-      "pos": "verb",
-      "level": "B2",
-      "topic": "Learning",
-      "phonetic": "/\u02cck\u0251\u02d0mpr\u026a\u02c8hend/",
-      "meaning": "memahami sepenuhnya",
-      "example": "Read slowly to comprehend context.",
-      "collocations": [
-        "fully comprehend"
-      ],
-      "wordFamily": [
-        "comprehension"
-      ]
-    },
-    {
-      "word": "retain",
-      "pos": "verb",
-      "level": "B2",
-      "topic": "Memory",
-      "phonetic": "/r\u026a\u02c8te\u026an/",
-      "meaning": "mengingat / menyimpan",
-      "example": "Active recall helps retain words.",
-      "collocations": [
-        "retain knowledge"
-      ],
-      "wordFamily": [
-        "retention"
-      ]
-    },
-    {
-      "word": "collaborate",
-      "pos": "verb",
-      "level": "B1",
-      "topic": "Work",
-      "phonetic": "/k\u0259\u02c8l\u00e6b\u0259re\u026at/",
-      "meaning": "berkolaborasi",
-      "example": "Collaborate across time zones.",
-      "collocations": [
-        "collaborate closely"
-      ],
-      "wordFamily": [
-        "collaboration"
-      ]
-    },
-    {
-      "word": "refuel",
-      "pos": "verb",
-      "level": "B1",
-      "topic": "Sports",
-      "phonetic": "/\u02ccri\u02d0\u02c8fju\u02d0\u0259l/",
-      "meaning": "mengisi ulang energi",
-      "example": "Athletes refuel right after training.",
-      "collocations": [
-        "refuel energy"
-      ],
-      "wordFamily": [
-        "fuel"
-      ]
-    },
-    {
-      "word": "improvise",
-      "pos": "verb",
-      "level": "B2",
-      "topic": "Speech",
-      "phonetic": "/\u02c8\u026ampr\u0259va\u026az/",
-      "meaning": "berimprovisasi",
-      "example": "Speakers learn to improvise smoothly.",
-      "collocations": [
-        "improvise replies"
-      ],
-      "wordFamily": [
-        "improvisation"
-      ]
-    },
-    {
-      "word": "thrive",
-      "pos": "verb",
-      "level": "B2",
-      "topic": "Growth",
-      "phonetic": "/\u03b8ra\u026av/",
-      "meaning": "berkembang pesat",
-      "example": "Curious minds thrive on challenges.",
-      "collocations": [
-        "thrive under pressure"
-      ],
-      "wordFamily": [
-        "thriving"
-      ]
-    },
-    {
-      "word": "resilient",
+      "word": "vital",
       "pos": "adjective",
       "level": "B2",
-      "topic": "Character",
-      "phonetic": "/r\u026a\u02c8z\u026ali\u0259nt/",
-      "meaning": "tangguh / cepat bangkit",
-      "example": "Remain resilient after mistakes.",
+      "topic": "Importance",
+      "phonetic": "/ˈvaɪtəl/",
+      "meaning": "sangat penting / vital",
+      "example": "Listening comprehension is vital for real conversations.",
       "collocations": [
-        "remarkably resilient"
-      ],
-      "wordFamily": [
-        "resilience"
-      ]
-    },
-    {
-      "word": "concise",
-      "pos": "adjective",
-      "level": "B2",
-      "topic": "Speech",
-      "phonetic": "/k\u0259n\u02c8sa\u026as/",
-      "meaning": "ringkas dan padat",
-      "example": "Keep explanations clear and concise.",
-      "collocations": [
-        "clear and concise"
-      ],
-      "wordFamily": [
-        "concisely"
-      ]
-    },
-    {
-      "word": "reliable",
-      "pos": "adjective",
-      "level": "A2",
-      "topic": "Tech",
-      "phonetic": "/r\u026a\u02c8la\u026a\u0259bl/",
-      "meaning": "dapat diandalkan",
-      "example": "Offline apps feel super reliable.",
-      "collocations": [
-        "highly reliable"
-      ],
-      "wordFamily": [
-        "reliability"
-      ]
-    },
-    {
-      "word": "curious",
-      "pos": "adjective",
-      "level": "A2",
-      "topic": "Character",
-      "phonetic": "/\u02c8kj\u028ari\u0259s/",
-      "meaning": "penasaran / ingin tahu",
-      "example": "Stay curious every single day.",
-      "collocations": [
-        "genuinely curious"
-      ],
-      "wordFamily": [
-        "curiosity"
-      ]
-    },
-    {
-      "word": "versatile",
-      "pos": "adjective",
-      "level": "B2",
-      "topic": "Skills",
-      "phonetic": "/\u02c8v\u025c\u02d0rs\u0259tl/",
-      "meaning": "serba bisa",
-      "example": "Python is a versatile language.",
-      "collocations": [
-        "highly versatile"
-      ],
-      "wordFamily": [
-        "versatility"
-      ]
-    },
-    {
-      "word": "pragmatic",
-      "pos": "adjective",
-      "level": "C1",
-      "topic": "Mindset",
-      "phonetic": "/pr\u00e6\u0261\u02c8m\u00e6t\u026ak/",
-      "meaning": "praktis & realistis",
-      "example": "Take a pragmatic approach first.",
-      "collocations": [
-        "pragmatic solution"
-      ],
-      "wordFamily": [
-        "pragmatically"
-      ]
-    },
-    {
-      "word": "seamless",
-      "pos": "adjective",
-      "level": "B2",
-      "topic": "Design",
-      "phonetic": "/\u02c8si\u02d0ml\u0259s/",
-      "meaning": "mulus tanpa jeda",
-      "example": "Aim for a seamless user flow.",
-      "collocations": [
-        "seamless experience"
-      ],
-      "wordFamily": [
-        "seamlessly"
-      ]
-    },
-    {
-      "word": "ambiguous",
-      "pos": "adjective",
-      "level": "C1",
-      "topic": "Logic",
-      "phonetic": "/\u00e6m\u02c8b\u026a\u0261ju\u0259s/",
-      "meaning": "bermakna ganda / kabur",
-      "example": "Avoid ambiguous instructions.",
-      "collocations": [
-        "slightly ambiguous"
-      ],
-      "wordFamily": [
-        "ambiguity"
-      ]
-    },
-    {
-      "word": "pivotal",
-      "pos": "adjective",
-      "level": "C1",
-      "topic": "History",
-      "phonetic": "/\u02c8p\u026av\u0259tl/",
-      "meaning": "sangat menentukan",
-      "example": "That match was a pivotal moment.",
-      "collocations": [
-        "pivotal role"
-      ],
-      "wordFamily": [
-        "pivot"
-      ]
-    },
-    {
-      "word": "meticulous",
-      "pos": "adjective",
-      "level": "C1",
-      "topic": "Character",
-      "phonetic": "/m\u0259\u02c8t\u026akj\u0259l\u0259s/",
-      "meaning": "sangat teliti",
-      "example": "Meticulous notes aid revision.",
-      "collocations": [
-        "meticulous attention"
-      ],
-      "wordFamily": [
-        "meticulously"
-      ]
-    },
-    {
-      "word": "spontaneous",
-      "pos": "adjective",
-      "level": "B2",
-      "topic": "Social",
-      "phonetic": "/sp\u0251\u02d0n\u02c8te\u026ani\u0259s/",
-      "meaning": "spontan",
-      "example": "Spontaneous chats build fluency.",
-      "collocations": [
-        "spontaneous reply"
-      ],
-      "wordFamily": [
-        "spontaneously"
-      ]
-    },
-    {
-      "word": "authentic",
-      "pos": "adjective",
-      "level": "B2",
-      "topic": "Character",
-      "phonetic": "/\u0254\u02d0\u02c8\u03b8ent\u026ak/",
-      "meaning": "asli / tulus",
-      "example": "Speak in an authentic voice.",
-      "collocations": [
-        "authentic tone"
-      ],
-      "wordFamily": [
-        "authenticity"
-      ]
-    },
-    {
-      "word": "inevitable",
-      "pos": "adjective",
-      "level": "B2",
-      "topic": "Logic",
-      "phonetic": "/\u026an\u02c8ev\u026at\u0259bl/",
-      "meaning": "tak terhindarkan",
-      "example": "Mistakes are inevitable when learning.",
-      "collocations": [
-        "almost inevitable"
-      ],
-      "wordFamily": [
-        "inevitably"
-      ]
-    },
-    {
-      "word": "profound",
-      "pos": "adjective",
-      "level": "C1",
-      "topic": "Mindset",
-      "phonetic": "/pr\u0259\u02c8fa\u028and/",
-      "meaning": "mendalam",
-      "example": "Small habits have profound impact.",
-      "collocations": [
-        "profound impact"
-      ],
-      "wordFamily": [
-        "profoundly"
-      ]
-    },
-    {
-      "word": "agile",
-      "pos": "adjective",
-      "level": "B2",
-      "topic": "Work",
-      "phonetic": "/\u02c8\u00e6d\u0292l/",
-      "meaning": "lincah / cepat bergerak",
-      "example": "Small teams stay agile.",
-      "collocations": [
-        "agile mindset"
-      ],
-      "wordFamily": [
-        "agility"
-      ]
-    },
-    {
-      "word": "coherent",
-      "pos": "adjective",
-      "level": "C1",
-      "topic": "Speech",
-      "phonetic": "/ko\u028a\u02c8h\u026ar\u0259nt/",
-      "meaning": "runtut & masuk akal",
-      "example": "Build a coherent argument.",
-      "collocations": [
-        "coherent story"
-      ],
-      "wordFamily": [
-        "coherence"
+        "vital role",
+        "vital part"
       ]
     },
     {
@@ -1748,7 +4923,7 @@
       "pos": "adjective",
       "level": "B2",
       "topic": "Memory",
-      "phonetic": "/\u02c8v\u026av\u026ad/",
+      "phonetic": "/ˈvɪvɪd/",
       "meaning": "jelas terbayang",
       "example": "Use vivid examples to remember.",
       "collocations": [
@@ -1759,498 +4934,137 @@
       ]
     },
     {
-      "word": "reluctant",
+      "word": "voluntary",
       "pos": "adjective",
       "level": "B2",
-      "topic": "Emotion",
-      "phonetic": "/r\u026a\u02c8l\u028ckt\u0259nt/",
-      "meaning": "enggan / ragu",
-      "example": "Many are reluctant to speak aloud.",
+      "topic": "Choices",
+      "phonetic": "/ˈvɒlənteri/",
+      "meaning": "sukarela",
+      "example": "Adding personal examples is voluntary, yet super helpful.",
       "collocations": [
-        "reluctant to try"
-      ],
-      "wordFamily": [
-        "reluctance"
+        "voluntary work",
+        "purely voluntary"
       ]
     },
     {
-      "word": "subtle",
-      "pos": "adjective",
+      "word": "vulnerability",
+      "pos": "noun",
       "level": "C1",
-      "topic": "Detail",
-      "phonetic": "/\u02c8s\u028ctl/",
-      "meaning": "halus / tipis",
-      "example": "Notice the subtle tone shift.",
+      "topic": "Security",
+      "phonetic": "/ˌvʌlnərəˈbɪləti/",
+      "meaning": "celah keamanan",
+      "example": "Patch the security vulnerability fast.",
       "collocations": [
-        "subtle difference"
+        "critical vulnerability"
       ],
       "wordFamily": [
-        "subtly"
+        "vulnerable"
       ]
     },
     {
-      "word": "essential",
-      "pos": "adjective",
-      "level": "A2",
-      "topic": "Core",
-      "phonetic": "/\u026a\u02c8sen\u0283l/",
-      "meaning": "sangat penting",
-      "example": "Listening is essential for accent.",
-      "collocations": [
-        "absolutely essential"
-      ],
-      "wordFamily": [
-        "essentially"
-      ]
-    },
-    {
-      "word": "fluent",
-      "pos": "adjective",
+      "word": "wander",
+      "pos": "verb",
       "level": "B1",
-      "topic": "Language",
-      "phonetic": "/\u02c8flu\u02d0\u0259nt/",
-      "meaning": "fasih / lancar",
-      "example": "Become fluent through daily reps.",
-      "collocations": [
-        "fluent speaker"
-      ],
-      "wordFamily": [
-        "fluency"
-      ]
-    },
-    {
-      "word": "gritty",
-      "pos": "adjective",
-      "level": "C1",
-      "topic": "Sports",
-      "phonetic": "/\u02c8\u0261r\u026ati/",
-      "meaning": "penuh daya juang",
-      "example": "The team won a gritty comeback.",
-      "collocations": [
-        "gritty performance"
-      ],
-      "wordFamily": [
-        "grit"
-      ]
-    },
-    {
-      "word": "tranquil",
-      "pos": "adjective",
-      "level": "B2",
-      "topic": "Mood",
-      "phonetic": "/\u02c8tr\u00e6\u014bkw\u026al/",
-      "meaning": "tenang & damai",
-      "example": "A tranquil space helps focus.",
-      "collocations": [
-        "tranquil environment"
-      ],
-      "wordFamily": [
-        "tranquility"
-      ]
-    },
-    {
-      "word": "intuitive",
-      "pos": "adjective",
-      "level": "B2",
-      "topic": "Design",
-      "phonetic": "/\u026an\u02c8tu\u02d0\u026at\u026av/",
-      "meaning": "mudah dipahami",
-      "example": "Clean UI feels intuitive.",
-      "collocations": [
-        "intuitive design"
-      ],
-      "wordFamily": [
-        "intuitively"
-      ]
-    },
-    {
-      "word": "compelling",
-      "pos": "adjective",
-      "level": "C1",
-      "topic": "Speech",
-      "phonetic": "/k\u0259m\u02c8pel\u026a\u014b/",
-      "meaning": "menarik & meyakinkan",
-      "example": "Tell a compelling story.",
-      "collocations": [
-        "compelling reason"
-      ],
-      "wordFamily": [
-        "compel"
-      ]
-    },
-    {
-      "word": "effortlessly",
-      "pos": "adverb",
-      "level": "B2",
-      "topic": "Manner",
-      "phonetic": "/\u02c8ef\u0259rtl\u0259sli/",
-      "meaning": "dengan mudah",
-      "example": "Words will flow effortlessly.",
-      "collocations": [
-        "flow effortlessly"
-      ],
-      "wordFamily": [
-        "effortless"
-      ]
-    },
-    {
-      "word": "gradually",
-      "pos": "adverb",
-      "level": "B1",
-      "topic": "Time",
-      "phonetic": "/\u02c8\u0261r\u00e6d\u0292u\u0259li/",
-      "meaning": "secara bertahap",
-      "example": "Fluency builds gradually.",
-      "collocations": [
-        "gradually improve"
-      ],
-      "wordFamily": [
-        "gradual"
-      ]
-    },
-    {
-      "word": "consistently",
-      "pos": "adverb",
-      "level": "B1",
-      "topic": "Habit",
-      "phonetic": "/k\u0259n\u02c8s\u026ast\u0259ntli/",
-      "meaning": "secara konsisten",
-      "example": "Practice consistently every day.",
-      "collocations": [
-        "consistently deliver"
-      ],
-      "wordFamily": [
-        "consistent"
-      ]
-    },
-    {
-      "word": "deliberately",
-      "pos": "adverb",
-      "level": "B2",
       "topic": "Focus",
-      "phonetic": "/d\u026a\u02c8l\u026ab\u0259r\u0259tli/",
-      "meaning": "secara sengaja & sadar",
-      "example": "Practice deliberately, not blindly.",
+      "phonetic": "/ˈwɒndər/",
+      "meaning": "melantur / berjalan-jalan santai",
+      "example": "When your mind starts to wander, take a two-minute break.",
       "collocations": [
-        "deliberately slow"
-      ],
-      "wordFamily": [
-        "deliberate"
+        "mind wanders",
+        "wander around"
       ]
     },
     {
-      "word": "remarkably",
-      "pos": "adverb",
+      "word": "widespread",
+      "pos": "adjective",
       "level": "B2",
-      "topic": "Degree",
-      "phonetic": "/r\u026a\u02c8m\u0251\u02d0rk\u0259bli/",
-      "meaning": "luar biasa",
-      "example": "The app loads remarkably fast.",
+      "topic": "Society",
+      "phonetic": "/ˈwaɪdspred/",
+      "meaning": "meluas / tersebar luas",
+      "example": "English is used for widespread international collaboration.",
       "collocations": [
-        "remarkably well"
-      ],
-      "wordFamily": [
-        "remarkable"
+        "widespread use",
+        "widespread support"
       ]
     },
     {
-      "word": "simultaneously",
-      "pos": "adverb",
-      "level": "C1",
-      "topic": "Time",
-      "phonetic": "/\u02ccsa\u026aml\u02c8te\u026ani\u0259sli/",
-      "meaning": "secara bersamaan",
-      "example": "Listen and read simultaneously.",
-      "collocations": [
-        "happen simultaneously"
-      ],
-      "wordFamily": [
-        "simultaneous"
-      ]
-    },
-    {
-      "word": "ultimately",
-      "pos": "adverb",
-      "level": "B2",
-      "topic": "Logic",
-      "phonetic": "/\u02c8\u028clt\u026am\u0259tli/",
-      "meaning": "pada akhirnya",
-      "example": "Ultimately, action beats theory.",
-      "collocations": [
-        "ultimately leads"
-      ],
-      "wordFamily": [
-        "ultimate"
-      ]
-    },
-    {
-      "word": "genuinely",
-      "pos": "adverb",
-      "level": "B2",
-      "topic": "Emotion",
-      "phonetic": "/\u02c8d\u0292enju\u026anli/",
-      "meaning": "sungguh-sungguh",
-      "example": "Stay genuinely interested.",
-      "collocations": [
-        "genuinely curious"
-      ],
-      "wordFamily": [
-        "genuine"
-      ]
-    },
-    {
-      "word": "roughly",
-      "pos": "adverb",
+      "word": "willing",
+      "pos": "adjective",
       "level": "B1",
-      "topic": "Estimate",
-      "phonetic": "/\u02c8r\u028cfli/",
-      "meaning": "kira-kira / sekitar",
-      "example": "It takes roughly five minutes.",
+      "topic": "Attitude",
+      "phonetic": "/ˈwɪlɪŋ/",
+      "meaning": "bersedia / rela",
+      "example": "Growth happens when you are willing to practice daily.",
       "collocations": [
-        "roughly speaking"
-      ],
-      "wordFamily": [
-        "rough"
+        "willing to learn",
+        "more than willing"
       ]
     },
     {
-      "word": "seldom",
-      "pos": "adverb",
+      "word": "wing it",
+      "pos": "slang",
       "level": "B2",
-      "topic": "Frequency",
-      "phonetic": "/\u02c8seld\u0259m/",
-      "meaning": "jarang sekali",
-      "example": "Cramming seldom works long term.",
-      "collocations": [
-        "very seldom"
-      ],
-      "wordFamily": [
-        "\u2014"
-      ]
-    },
-    {
-      "word": "thoroughly",
-      "pos": "adverb",
-      "level": "B2",
-      "topic": "Manner",
-      "phonetic": "/\u02c8\u03b8\u025c\u02d0ro\u028ali/",
-      "meaning": "secara menyeluruh",
-      "example": "Review each unit thoroughly.",
-      "collocations": [
-        "thoroughly check"
-      ],
-      "wordFamily": [
-        "thorough"
-      ]
-    },
-    {
-      "word": "instinctively",
-      "pos": "adverb",
-      "level": "C1",
       "topic": "Action",
-      "phonetic": "/\u026an\u02c8st\u026a\u014bkt\u026avli/",
-      "meaning": "secara naluriah",
-      "example": "You will reply instinctively.",
+      "phonetic": "/wɪŋ ɪt/",
+      "meaning": "jalanin spontan tanpa persiapan panjang",
+      "example": "I did not prepare a script, so I will just wing it.",
       "collocations": [
-        "react instinctively"
+        "just wing it"
       ],
       "wordFamily": [
-        "instinct"
+        "—"
       ]
     },
     {
-      "word": "predominantly",
-      "pos": "adverb",
-      "level": "C1",
-      "topic": "Degree",
-      "phonetic": "/pr\u026a\u02c8d\u0251\u02d0m\u026an\u0259ntli/",
-      "meaning": "sebagian besar",
-      "example": "Focus predominantly on speaking.",
-      "collocations": [
-        "predominantly used"
-      ],
-      "wordFamily": [
-        "predominant"
-      ]
-    },
-    {
-      "word": "briefly",
-      "pos": "adverb",
+      "word": "wise",
+      "pos": "adjective",
       "level": "A2",
-      "topic": "Time",
-      "phonetic": "/\u02c8bri\u02d0fli/",
-      "meaning": "secara singkat",
-      "example": "Summarize the news briefly.",
+      "topic": "Character",
+      "phonetic": "/waɪz/",
+      "meaning": "bijaksana / pintar memilih",
+      "example": "Reviewing weak words first is a wise use of time.",
       "collocations": [
-        "speak briefly"
-      ],
-      "wordFamily": [
-        "brief"
+        "wise choice",
+        "wise decision"
       ]
     },
     {
-      "word": "steadily",
-      "pos": "adverb",
-      "level": "B1",
-      "topic": "Growth",
-      "phonetic": "/\u02c8sted\u0259li/",
-      "meaning": "dengan stabil",
-      "example": "Your vocabulary grows steadily.",
+      "word": "withstand",
+      "pos": "verb",
+      "level": "C1",
+      "topic": "Strength",
+      "phonetic": "/wɪðˈstænd/",
+      "meaning": "bertahan menghadapi / tahan banting",
+      "example": "An offline-first app can withstand poor network connections.",
       "collocations": [
-        "grow steadily"
-      ],
-      "wordFamily": [
-        "steady"
+        "withstand pressure",
+        "withstand test"
       ]
     },
     {
-      "word": "figure out",
+      "word": "work out",
       "pos": "phrasal verb",
-      "level": "B1",
-      "topic": "Logic",
-      "phonetic": "/\u02c8f\u026a\u0261j\u0259r a\u028at/",
-      "meaning": "menemukan solusi",
-      "example": "Figure out the root cause.",
+      "level": "A2",
+      "topic": "Lifestyle",
+      "phonetic": "/wɜːrk aʊt/",
+      "meaning": "berolahraga / berhasil berjalan lancar",
+      "example": "Everything worked out smoothly after the patch.",
       "collocations": [
-        "figure out how"
-      ],
-      "wordFamily": [
-        "figure"
+        "work out well",
+        "work out regularly"
       ]
     },
     {
-      "word": "bring up",
-      "pos": "phrasal verb",
-      "level": "B1",
-      "topic": "Speech",
-      "phonetic": "/br\u026a\u014b \u028cp/",
-      "meaning": "mengangkat topik",
-      "example": "Glad you brought up that point.",
-      "collocations": [
-        "bring up a topic"
-      ],
-      "wordFamily": [
-        "bring"
-      ]
-    },
-    {
-      "word": "break down",
-      "pos": "phrasal verb",
-      "level": "B1",
-      "topic": "Learning",
-      "phonetic": "/bre\u026ak da\u028an/",
-      "meaning": "memecah jadi bagian kecil",
-      "example": "Break down complex sentences.",
-      "collocations": [
-        "break down steps"
-      ],
-      "wordFamily": [
-        "break"
-      ]
-    },
-    {
-      "word": "keep up",
-      "pos": "phrasal verb",
-      "level": "B1",
-      "topic": "Habit",
-      "phonetic": "/ki\u02d0p \u028cp/",
-      "meaning": "mempertahankan ritme",
-      "example": "Keep up the daily streak!",
-      "collocations": [
-        "keep up with"
-      ],
-      "wordFamily": [
-        "keep"
-      ]
-    },
-    {
-      "word": "pull off",
-      "pos": "phrasal verb",
+      "word": "worthwhile",
+      "pos": "adjective",
       "level": "B2",
-      "topic": "Sports",
-      "phonetic": "/p\u028al \u0254\u02d0f/",
-      "meaning": "berhasil melakukan hal sulit",
-      "example": "They pulled off a huge comeback.",
+      "topic": "Value",
+      "phonetic": "/ˌwɜːrθˈwaɪl/",
+      "meaning": "sepadan / layak diperjuangkan",
+      "example": "Mastering a second language is always worthwhile.",
       "collocations": [
-        "pull off a win"
-      ],
-      "wordFamily": [
-        "pull"
-      ]
-    },
-    {
-      "word": "run into",
-      "pos": "phrasal verb",
-      "level": "B1",
-      "topic": "Daily",
-      "phonetic": "/r\u028cn \u02c8\u026antu\u02d0/",
-      "meaning": "menemui kendala / bertemu",
-      "example": "I ran into a minor bug.",
-      "collocations": [
-        "run into trouble"
-      ],
-      "wordFamily": [
-        "run"
-      ]
-    },
-    {
-      "word": "point out",
-      "pos": "phrasal verb",
-      "level": "B1",
-      "topic": "Speech",
-      "phonetic": "/p\u0254\u026ant a\u028at/",
-      "meaning": "menunjukkan / menyoroti",
-      "example": "Thanks for pointing that out.",
-      "collocations": [
-        "point out details"
-      ],
-      "wordFamily": [
-        "point"
-      ]
-    },
-    {
-      "word": "follow through",
-      "pos": "phrasal verb",
-      "level": "B2",
-      "topic": "Habit",
-      "phonetic": "/\u02c8f\u0251\u02d0lo\u028a \u03b8ru\u02d0/",
-      "meaning": "menuntaskan komitmen",
-      "example": "Follow through on your goals.",
-      "collocations": [
-        "follow through with"
-      ],
-      "wordFamily": [
-        "follow"
-      ]
-    },
-    {
-      "word": "cut back on",
-      "pos": "phrasal verb",
-      "level": "B1",
-      "topic": "Health",
-      "phonetic": "/k\u028ct b\u00e6k \u0251\u02d0n/",
-      "meaning": "mengurangi",
-      "example": "Cut back on late-night scrolling.",
-      "collocations": [
-        "cut back on sugar"
-      ],
-      "wordFamily": [
-        "cut"
-      ]
-    },
-    {
-      "word": "bounce back",
-      "pos": "phrasal verb",
-      "level": "B2",
-      "topic": "Mindset",
-      "phonetic": "/ba\u028ans b\u00e6k/",
-      "meaning": "bangkit kembali",
-      "example": "Champions bounce back quickly.",
-      "collocations": [
-        "bounce back fast"
-      ],
-      "wordFamily": [
-        "bounce"
+        "worthwhile effort",
+        "make it worthwhile"
       ]
     },
     {
@@ -2258,7 +5072,7 @@
       "pos": "phrasal verb",
       "level": "B1",
       "topic": "Work",
-      "phonetic": "/r\u00e6p \u028cp/",
+      "phonetic": "/ræp ʌp/",
       "meaning": "menyelesaikan / menutup",
       "example": "Let us wrap up this session.",
       "collocations": [
@@ -2269,33 +5083,29 @@
       ]
     },
     {
-      "word": "look into",
-      "pos": "phrasal verb",
-      "level": "B1",
-      "topic": "Research",
-      "phonetic": "/l\u028ak \u02c8\u026antu\u02d0/",
-      "meaning": "menyelidiki / mendalami",
-      "example": "I will look into that topic.",
+      "word": "yield",
+      "pos": "verb",
+      "level": "C1",
+      "topic": "Results",
+      "phonetic": "/jiːld/",
+      "meaning": "menghasilkan / membuahkan",
+      "example": "Consistent daily habits yield impressive long-term results.",
       "collocations": [
-        "look into details"
-      ],
-      "wordFamily": [
-        "look"
+        "yield results",
+        "high yield"
       ]
     },
     {
-      "word": "take off",
-      "pos": "phrasal verb",
-      "level": "A2",
-      "topic": "Growth",
-      "phonetic": "/te\u026ak \u0254\u02d0f/",
-      "meaning": "lepas landas / melesat",
-      "example": "Her podcast really took off.",
+      "word": "zeal",
+      "pos": "noun",
+      "level": "C1",
+      "topic": "Motivation",
+      "phonetic": "/ziːl/",
+      "meaning": "semangat yang berkobar / antusiasme tinggi",
+      "example": "She approached every English lesson with genuine zeal.",
       "collocations": [
-        "take off quickly"
-      ],
-      "wordFamily": [
-        "take"
+        "with great zeal",
+        "missionary zeal"
       ]
     },
     {
@@ -2303,7 +5113,7 @@
       "pos": "phrasal verb",
       "level": "C1",
       "topic": "Focus",
-      "phonetic": "/\u02c8z\u026a\u0259ro\u028a \u026an \u0251\u02d0n/",
+      "phonetic": "/ˈzɪəroʊ ɪn ɑːn/",
       "meaning": "fokus penuh pada",
       "example": "Zero in on pronunciation.",
       "collocations": [
@@ -2311,21 +5121,6 @@
       ],
       "wordFamily": [
         "zero"
-      ]
-    },
-    {
-      "word": "brush up on",
-      "pos": "phrasal verb",
-      "level": "B2",
-      "topic": "Learning",
-      "phonetic": "/br\u028c\u0283 \u028cp \u0251\u02d0n/",
-      "meaning": "mengasah kembali",
-      "example": "Brush up on your English daily.",
-      "collocations": [
-        "brush up on skills"
-      ],
-      "wordFamily": [
-        "brush"
       ]
     }
   ]

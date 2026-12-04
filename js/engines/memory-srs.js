@@ -209,23 +209,24 @@ export function recordWordReview(wordObj, quality, mode = 'flashcard') {
 export function savePersonalExample(wordObj, rawSentence) {
   const key = normalizeWordKey(wordObj?.word);
   if (!key) return '';
-  const sanitized = escapeHTML(String(rawSentence || '').trim()).slice(0, 220);
+  const cleaned = String(rawSentence || '').replace(/[<>]/g, '').trim().slice(0, 220);
 
   Store.updateMemory((memoryMap) => {
     const prev = getWordRecord(wordObj);
     memoryMap[key] = {
       ...prev,
-      word: escapeHTML(wordObj.word || prev.word).slice(0, 80),
-      meaning: escapeHTML(wordObj.meaning || prev.meaning).slice(0, 160),
-      phonetic: escapeHTML(wordObj.phonetic || prev.phonetic).slice(0, 80),
-      category: escapeHTML(wordObj.category || prev.category).slice(0, 40),
-      level: escapeHTML(wordObj.level || prev.level).slice(0, 12),
-      example: escapeHTML(wordObj.example || prev.example).slice(0, 240),
-      personalExample: sanitized
+      word: String(wordObj.word || prev.word).trim().slice(0, 80),
+      meaning: String(wordObj.meaning || prev.meaning).trim().slice(0, 160),
+      phonetic: String(wordObj.phonetic || prev.phonetic).trim().slice(0, 80),
+      category: String(wordObj.category || prev.category).trim().slice(0, 40),
+      level: String(wordObj.level || prev.level).trim().slice(0, 12),
+      example: String(wordObj.example || prev.example).trim().slice(0, 240),
+      personalExample: cleaned,
+      masteryLevel: cleaned && prev.masteryLevel === 0 ? 1 : prev.masteryLevel
     };
   });
 
-  return sanitized;
+  return cleaned;
 }
 
 /**

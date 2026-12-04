@@ -1,7 +1,7 @@
 import { Store } from '../core/store.js';
 import { escapeHTML } from '../core/security.js';
-import { evaluateSpeechAttempt, AudioRecorderController } from '../engines/speech-eval.js?v=35';
-import { getDifficultSentences } from '../engines/smart-engine.js?v=35';
+import { evaluateSpeechAttempt, AudioRecorderController } from '../engines/speech-eval.js?v=36';
+import { getDifficultSentences } from '../engines/smart-engine.js?v=36';
 
 const PRACTICE_DRILLS = [
   { id: 'd1', level: 'A1', topic: 'Perkenalan', target: 'I want to learn English every day.', idHint: 'Saya ingin belajar bahasa Inggris setiap hari.' },
@@ -54,14 +54,19 @@ const SITUATION_CHALLENGES = [
 const recorder = new AudioRecorderController();
 let activeRecognition = null;
 
+const sessionAudioByKey = new Map();
+let activeAudioPlayer = null;
+
 const spkState = {
   tab: 'drill', // 'drill' | 'situation' | 'history'
   drillIndex: 0,
   situationIndex: 0,
   customTarget: '',
   isListening: false,
+  isPlayingUser: false,
   liveTranscript: '',
   lastAudioUrl: '',
+  lastSpokenText: '',
   lastResult: null,
   statusMsg: '',
   manualDraft: ''
@@ -83,12 +88,53 @@ function speakReference(text) {
   } catch {}
 }
 
-function playUserRecording(url) {
-  if (!url) return;
-  try {
-    const audio = new Audio(url);
-    audio.play();
-  } catch {}
+function playUserRecording(url, fallbackTranscript = '', root = null) {
+  if (activeAudioPlayer) {
+    try { activeAudioPlayer.pause(); } catch {}
+    activeAudioPlayer = null;
+  }
+  stopSpeech();
+
+  const onDone = () => {
+    spkState.isPlayingUser = false;
+    if (root) renderSpeak(root);
+  };
+
+  if (url) {
+    try {
+      const audio = new Audio(url);
+      activeAudioPlayer = audio;
+      spkState.isPlayingUser = true;
+      if (root) renderSpeak(root);
+      audio.onended = onDone;
+      audio.onerror = () => {
+        if (fallbackTranscript) {
+          spkState.statusMsg = 'Memutar transkrip rekamanmu dengan suara sintesis...';
+          speakText(fallbackTranscript, null, onDone);
+        } else {
+          onDone();
+        }
+      };
+      const p = audio.play();
+      if (p && typeof p.catch === 'function') {
+        p.catch(() => {
+          if (fallbackTranscript) {
+            speakText(fallbackTranscript, null, onDone);
+          } else {
+            onDone();
+          }
+        });
+      }
+      return;
+    } catch {}
+  }
+
+  if (fallbackTranscript) {
+    spkState.isPlayingUser = true;
+    spkState.statusMsg = 'Memutar ulang hasil ucapanmu yang terekam...';
+    if (root) renderSpeak(root);
+    speakText(fallbackTranscript, null, onDone);
+  }
 }
 
 function scoreToneClass(val) {
@@ -131,10 +177,18 @@ function finalizeSpeechEvaluation(targetObj, transcript, confidence, root) {
     transcript,
     confidence
   });
+  spkState.lastSpokenText = transcript;
   spkState.lastResult = {
     transcript,
+    audioUrl: spkState.lastAudioUrl || '',
     ...evalRes
   };
+
+  const sessionKey = `${targetObj.target.toLowerCase()}::${transcript.toLowerCase()}`;
+  sessionAudioByKey.set(sessionKey, {
+    audioUrl: spkState.lastAudioUrl || '',
+    transcript
+  });
 
   Store.recordSpeechAttempt({
     id: targetObj.id,
@@ -168,13 +222,14 @@ async function toggleRecording(root) {
     if (activeRecognition) {
       try { activeRecognition.stop(); } catch {}
     }
-    spkState.lastAudioUrl = await recorder.stop();
+    const audioUrl = await recorder.stop();
+    if (audioUrl) spkState.lastAudioUrl = audioUrl;
     renderSpeak(root);
     return;
   }
 
-  if (!SpeechRec) {
-    spkState.statusMsg = 'Browser ini belum mendukung Speech Recognition langsung — gunakan kolom uji transkrip di bawah.';
+  if (!SpeechRec && !AudioRecorderController.isSupported()) {
+    spkState.statusMsg = 'Perangkat ini belum mendukung mikrofon langsung — gunakan kolom uji transkrip di bawah.';
     renderSpeak(root);
     return;
   }
@@ -182,10 +237,21 @@ async function toggleRecording(root) {
   spkState.isListening = true;
   spkState.liveTranscript = '';
   spkState.lastResult = null;
+  spkState.lastAudioUrl = '';
+  spkState.lastSpokenText = '';
   spkState.statusMsg = 'Mendengarkan & merekam suaramu... Ucapkan kalimat target dengan jelas.';
   renderSpeak(root);
 
-  await recorder.start();
+  const recRes = await recorder.start();
+
+  if (!SpeechRec) {
+    if (!recRes.ok) {
+      spkState.isListening = false;
+      spkState.statusMsg = 'Izin mikrofon ditolak browser. Aktifkan izin mikrofon di pengaturan situs.';
+      renderSpeak(root);
+    }
+    return;
+  }
 
   try {
     const rec = new SpeechRec();
@@ -217,7 +283,8 @@ async function toggleRecording(root) {
 
     rec.onerror = async (err) => {
       spkState.isListening = false;
-      spkState.lastAudioUrl = await recorder.stop();
+      const audioUrl = await recorder.stop();
+      if (audioUrl) spkState.lastAudioUrl = audioUrl;
       spkState.statusMsg = err.error === 'not-allowed'
         ? 'Izin mikrofon ditolak browser. Aktifkan izin mikrofon di pengaturan situs.'
         : 'Suara tidak tertangkap jelas. Coba rekam ulang di tempat lebih tenang.';
@@ -226,11 +293,17 @@ async function toggleRecording(root) {
 
     rec.onend = async () => {
       spkState.isListening = false;
-      spkState.lastAudioUrl = await recorder.stop();
+      const audioUrl = await recorder.stop();
+      if (audioUrl) spkState.lastAudioUrl = audioUrl;
       const spoken = (finalTranscript || spkState.liveTranscript).trim();
       if (spoken) {
-        spkState.statusMsg = '';
+        spkState.statusMsg = audioUrl
+          ? 'Rekaman suara tersimpan. Ketuk "Rekaman Kamu" untuk mendengar ulang.'
+          : 'Ucapan terekam! Ketuk "Rekaman Kamu" untuk memutar ulang hasil ucapanmu.';
         finalizeSpeechEvaluation(targetObj, spoken, finalConfidence, root);
+      } else if (audioUrl) {
+        spkState.statusMsg = 'Audio terekam, namun kata belum terbaca. Putar rekamanmu atau coba ucapkan lebih dekat ke mikrofon.';
+        renderSpeak(root);
       } else {
         spkState.statusMsg = 'Tidak ada ucapan terdeteksi. Tekan tombol rekam dan coba lagi.';
         renderSpeak(root);
@@ -464,7 +537,16 @@ function bindSpeakEvents(root) {
       return;
     }
 
-    const refBtn = e.target.closest('[data-spk-ref]');
+    const histPlayBtn = e.target.closest('[data-spk-play-hist]');
+      if (histPlayBtn) {
+        const rawPair = histPlayBtn.getAttribute('data-spk-play-hist') || '';
+        const [tTarget = '', tSpoken = ''] = rawPair.split('||');
+        const cached = sessionAudioByKey.get(`${tTarget.toLowerCase()}::${tSpoken.toLowerCase()}`);
+        playUserRecording(cached?.audioUrl || '', tSpoken, root);
+        return;
+      }
+
+      const refBtn = e.target.closest('[data-spk-ref]');
     if (refBtn) {
       speakReference(refBtn.getAttribute('data-spk-ref'));
       return;
