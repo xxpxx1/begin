@@ -351,10 +351,6 @@ export function renderBrief(containerEl) {
           `;
           })
           .join('')}
-            </div>
-          `
-          )
-          .join('')}
 
         <button type="button" class="mem-btn mem-btn-primary" style="width:100%;" data-brf-action="submit-quiz">
           Periksa Pemahaman &amp; Selesaikan Cerita
